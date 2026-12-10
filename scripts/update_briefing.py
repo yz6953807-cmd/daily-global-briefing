@@ -32,7 +32,7 @@ TZ = ZoneInfo("Asia/Shanghai")
 RUN_STARTED_AT = datetime.now(TZ)
 TODAY = RUN_STARTED_AT.date()
 DATE_STR = TODAY.isoformat()
-USER_AGENT = "daily-global-briefing/1.0 (+https://yz6953807-cmd.github.io/daily-global-briefing/)"
+USER_AGENT = "daily-global-briefing/1.0 (contact: yz6953807@gmail.com; +https://yz6953807-cmd.github.io/daily-global-briefing/)"
 ARK_ENDPOINT = os.environ.get("ARK_ENDPOINT", "https://ark.cn-beijing.volces.com/api/v3/chat/completions")
 ARK_MODEL = os.environ.get("ARK_MODEL") or "doubao-seed-1-6-250615"
 RECENT_DATES = {TODAY, TODAY - timedelta(days=1)}
@@ -44,6 +44,8 @@ NOT_INTEGRATED_SOURCES = {
     "PBOC": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未使用第三方替代接口", "url": "http://www.pbc.gov.cn/"},
     "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/"},
     "White House": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.whitehouse.gov/"},
+    "IMF": {"status": "not_integrated", "reason": "已验证的旧 RSS 地址返回 HTTP 404；暂未找到可确认的直接订阅地址", "url": "https://www.imf.org/en/Social-Hub"},
+    "US Treasury": {"status": "not_integrated", "reason": "TreasuryDirect RSS 响应不是可解析的 RSS/Atom，不能作为有效来源", "url": "https://www.treasurydirect.gov/rss/"},
 }
 
 
@@ -110,13 +112,10 @@ FEEDS = [
     ("SEC Press Releases", "https://www.sec.gov/news/pressreleases.rss", "财经"),
     ("HKEX News Releases", "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en", "财经"),
     ("European Commission Press Releases", "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "政策"),
-    ("TreasuryDirect", "https://www.treasurydirect.gov/rss/", "财经"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "政策"),
     ("Bank of Japan", "https://www.boj.or.jp/en/rss/whatsnew.xml", "财经"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "财经"),
     ("ECB", "https://www.ecb.europa.eu/rss/press.html", "财经"),
-    ("IMF", "https://www.imf.org/en/News/RSS", "财经"),
-    ("Nature", "https://www.nature.com/nature.rss", "科技"),
     ("STAT News", "https://www.statnews.com/feed/", "科技"),
     ("NASA News", "https://www.nasa.gov/news-release/feed/", "科技"),
     ("arXiv AI", "https://rss.arxiv.org/rss/cs.AI", "AI"),
@@ -343,7 +342,7 @@ def parse_date(value: str) -> datetime | None:
     try:
         parsed = parsedate_to_datetime(value)
         if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=timezone.utc)
+            return None
         return parsed.astimezone(timezone.utc)
     except Exception:
         pass
@@ -360,14 +359,14 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
     try:
         raw = fetch_url(url)
         root = ET.fromstring(raw)
-        if not (root.findall(".//item") or any(n.tag.endswith("entry") for n in root.iter())):
+        if not any(n.tag.split("}")[-1] in {"item", "entry"} for n in root.iter()):
             raise ValueError("valid XML response contains no RSS/Atom entries")
     except Exception as exc:
         SOURCE_STATES[source] = {"status": "error", "items": 0, "error": str(exc)[:300], "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": url}
         log(f"feed failed: {source}: {exc}")
         return []
 
-    nodes = root.findall(".//item") or [n for n in root.iter() if n.tag.endswith("entry")]
+    nodes = [n for n in root.iter() if n.tag.split("}")[-1] in {"item", "entry"}]
     items: list[FeedItem] = []
     for node in nodes[:24]:
         title = clean_text(first_text(node, ["title"]), 180)
@@ -384,32 +383,40 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
 
 OFFICIAL_SOURCES = {
     "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases",
-    "UN News", "ECB", "IMF", "TreasuryDirect", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
+    "UN News", "ECB", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
 }
 
 
 def collect_gdelt() -> list[FeedItem]:
     """Use the free GDELT DOC article index for selected global financial outlets."""
-    query = "(domainis:bloomberg.com OR domainis:reuters.com OR domainis:ft.com OR domainis:wsj.com)"
-    url = "https://api.gdeltproject.org/api/v2/doc/doc?" + __import__("urllib.parse", fromlist=["urlencode"]).urlencode({
-        "query": query, "mode": "artlist", "format": "json", "maxrecords": 75,
-        "sort": "datedesc", "timespan": "1d",
-    })
+    from urllib.parse import urlencode
+    outlets = [("bloomberg.com", "Bloomberg (GDELT)"), ("reuters.com", "Reuters (GDELT)"), ("ft.com", "Financial Times (GDELT)"), ("wsj.com", "WSJ (GDELT)")]
+    endpoint = "https://api.gdeltproject.org/api/v2/doc/doc"
     try:
-        payload = json.loads(fetch_url(url, timeout=25))
-        articles = payload.get("articles", [])
         result = []
-        for article in articles:
-            title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
-            domain = (article.get("domain") or "").lower()
-            source = next((name for host, name in [("bloomberg.com", "Bloomberg (GDELT)"), ("reuters.com", "Reuters (GDELT)"), ("ft.com", "Financial Times (GDELT)"), ("wsj.com", "WSJ (GDELT)")] if domain.endswith(host)), "GDELT indexed media")
-            if title and link:
-                # GDELT seendate means indexed/observed by GDELT; it is not publisher time.
-                result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", collected_at=datetime.now(TZ)))
-        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "ok", "items": len(result), "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+        by_outlet = {}
+        for index, (host, source) in enumerate(outlets):
+            if index:
+                time.sleep(5)
+            query = f"(market OR inflation OR finance OR economy OR company OR policy) domainis:{host}"
+            url = endpoint + "?" + urlencode({
+                "query": query, "mode": "artlist", "format": "json", "maxrecords": 20,
+                "sort": "DateDesc", "timespan": "1d",
+            })
+            payload = json.loads(fetch_url(url, timeout=25))
+            articles = payload.get("articles", [])
+            count = 0
+            for article in articles:
+                title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
+                if title and link:
+                    # GDELT seendate is index observation time, not publisher time.
+                    result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", collected_at=datetime.now(TZ)))
+                    count += 1
+            by_outlet[source] = count
+        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "ok" if result else "empty", "items": len(result), "byOutlet": by_outlet, "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": endpoint}
         return result
     except Exception as exc:
-        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "error", "error": str(exc)[:300], "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "error", "items": len(result) if "result" in locals() else 0, "error": str(exc)[:300], "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": endpoint}
         log(f"GDELT DOC failed: {exc}")
         return []
 
@@ -470,7 +477,7 @@ def score_item(item: FeedItem) -> float:
     score += impact_hits * 3.5
     if any(word in text for word in ["breaking", "tariff", "central bank", "ai", "chip", "oil", "sanction", "inflation", "growth", "ipo", "fraud", "antitrust"]):
         score += 5
-    if item.source in {"Federal Reserve", "ECB", "IMF", "SEC Press Releases", "UN News", "OpenAI News", "NASA News", "Nature"}:
+    if item.source in {"Federal Reserve", "ECB", "SEC Press Releases", "UN News", "OpenAI News", "NASA News"}:
         score += 2.5
     if item.source in {"Financial Times", "WSJ Markets", "WSJ Technology", "CNBC Top News", "CNBC World News", "Nikkei Asia"}:
         score += 2.0
