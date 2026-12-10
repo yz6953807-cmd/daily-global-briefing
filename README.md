@@ -31,13 +31,13 @@ https://yz6953807-cmd.github.io/daily-global-briefing/
 
 ## 每天更新逻辑
 
-GitHub Actions 云端任务每天会在北京时间 08:20、08:50、10:30 多次尝试自动更新，避免单次定时任务被 GitHub 队列延迟或跳过。任务会抓取公开来源、生成新的报告，把最新版写成 `index.html`，把当天数据写入 `data/latest-news.json` 和 `data/YYYY-MM-DD-news.json`，并把运行状态写入 `data/status.json`。当天背景继续使用 `images/today-bg.png`，并保留日期归档图。
+GitHub Actions 云端任务每 30 分钟运行一次；其中北京时间 08:30、12:30、18:30、23:30 的运行标记为重点简报，其余用于滚动新闻更新。每次运行写入 `index.html`、`data/latest-news.json`、`data/YYYY-MM-DD-news.json`、`data/status.json` 与 `data/source-health.json`，并保存当天 HTML 归档。采集失败按源重试，手动运行入口位于页面“手动更新”链接。
 
 https://github.com/yz6953807-cmd/daily-global-briefing
 
 GitHub Pages 更新后，朋友继续打开同一个固定链接即可看到最新版。
 
-如果固定链接看起来没有变，先打开 `data/status.json` 或页面底部的“云端更新时间”。它们会显示最近一次云端任务的北京时间、运行编号和生成日期。
+如果固定链接看起来没有变，先打开 `data/status.json` 或页面底部的“云端更新时间”。它们会显示最近一次云端任务的北京时间、运行编号、生成日期和逐源状态。
 
 ## 手动推送
 

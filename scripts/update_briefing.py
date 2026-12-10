@@ -39,6 +39,12 @@ RECENT_DATES = {TODAY, TODAY - timedelta(days=1)}
 MAX_ARTICLES = 8
 MAX_SOURCE_ITEMS = 2
 MAX_GROUP_ITEMS = 4
+SOURCE_STATES: dict[str, dict[str, object]] = {}
+NOT_INTEGRATED_SOURCES = {
+    "PBOC": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未使用第三方替代接口", "url": "http://www.pbc.gov.cn/"},
+    "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/"},
+    "White House": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.whitehouse.gov/"},
+}
 
 
 def run_metadata(article_count: int | None = None, source_count: int | None = None) -> dict[str, object]:
@@ -46,6 +52,7 @@ def run_metadata(article_count: int | None = None, source_count: int | None = No
     status: dict[str, object] = {
         "date": DATE_STR,
         "generatedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
+        "websiteUpdatedAt": datetime.now(TZ).isoformat(timespec="seconds"),
         "timezone": "Asia/Shanghai",
         "trigger": os.environ.get("DAILY_BRIEFING_TRIGGER", "local"),
         "runId": os.environ.get("DAILY_BRIEFING_RUN_ID", ""),
@@ -56,6 +63,9 @@ def run_metadata(article_count: int | None = None, source_count: int | None = No
         status["articleCount"] = article_count
     if source_count is not None:
         status["sourceItemCount"] = source_count
+    status["sourceStatuses"] = {**SOURCE_STATES, **NOT_INTEGRATED_SOURCES}
+    local_time = RUN_STARTED_AT.strftime("%H:%M")
+    status["updateType"] = "重点简报" if local_time in {"08:30", "12:30", "18:30", "23:30"} else "滚动新闻流"
     return status
 
 
@@ -95,8 +105,14 @@ FEEDS = [
     ("DW News", "https://rss.dw.com/rdf/rss-en-all", "政策"),
     ("France 24", "https://www.france24.com/en/rss", "政策"),
     ("Euronews", "https://www.euronews.com/rss?level=theme&name=news", "政策"),
+    ("BLS News Releases", "https://www.bls.gov/feed/bls_latest.rss", "财经"),
+    ("BEA News Releases", "https://apps.bea.gov/rss/rss.xml", "财经"),
     ("SEC Press Releases", "https://www.sec.gov/news/pressreleases.rss", "财经"),
+    ("HKEX News Releases", "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en", "财经"),
+    ("European Commission Press Releases", "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "政策"),
+    ("TreasuryDirect", "https://www.treasurydirect.gov/rss/", "财经"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "政策"),
+    ("Bank of Japan", "https://www.boj.or.jp/en/rss/whatsnew.xml", "财经"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "财经"),
     ("ECB", "https://www.ecb.europa.eu/rss/press.html", "财经"),
     ("IMF", "https://www.imf.org/en/News/RSS", "财经"),
@@ -197,6 +213,13 @@ SOURCE_CN = {
     "Federal Reserve": "美联储",
     "ECB": "欧洲央行",
     "IMF": "国际货币基金组织",
+    "BLS News Releases": "美国劳工统计局",
+    "BEA News Releases": "美国经济分析局",
+    "HKEX News Releases": "香港交易所",
+    "HKMA Press Releases": "香港金融管理局",
+    "European Commission Press Releases": "欧盟委员会",
+    "Bank of Japan": "日本银行",
+    "TreasuryDirect": "美国财政部（TreasuryDirect 国债发行）",
     "Nature": "Nature 期刊",
     "STAT News": "STAT 医药科技新闻",
     "NASA News": "NASA 官方新闻",
@@ -234,6 +257,13 @@ SOURCE_GROUP = {
     "Federal Reserve": "official-institutions",
     "ECB": "official-institutions",
     "IMF": "official-institutions",
+    "BLS News Releases": "official-institutions",
+    "BEA News Releases": "official-institutions",
+    "HKEX News Releases": "official-institutions",
+    "HKMA Press Releases": "official-institutions",
+    "European Commission Press Releases": "official-institutions",
+    "TreasuryDirect": "official-institutions",
+    "Bank of Japan": "official-institutions",
     "NASA News": "official-institutions",
     "Nature": "science-research",
     "STAT News": "science-research",
@@ -249,8 +279,11 @@ class FeedItem:
     source: str
     category: str
     summary: str
-    published: datetime
+    published: datetime | None
     score: float = 0.0
+    source_type: str = "media"
+    event_time: datetime | None = None
+    collected_at: datetime = RUN_STARTED_AT
 
 
 def log(message: str) -> None:
@@ -266,9 +299,18 @@ def clean_text(value: str, limit: int | None = None) -> str:
 
 
 def fetch_url(url: str, timeout: int = 18) -> bytes:
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=timeout) as response:
-        return response.read()
+    last_error: Exception | None = None
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/json, */*"})
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                return response.read()
+        except Exception as exc:
+            last_error = exc
+            if attempt < 2:
+                time.sleep((attempt + 1) * 2)
+    assert last_error is not None
+    raise last_error
 
 
 def first_text(node: ET.Element, names: list[str]) -> str:
@@ -294,9 +336,9 @@ def first_link(node: ET.Element) -> str:
     return ""
 
 
-def parse_date(value: str) -> datetime:
+def parse_date(value: str) -> datetime | None:
     if not value:
-        return datetime.now(timezone.utc)
+        return None
     value = value.strip()
     try:
         parsed = parsedate_to_datetime(value)
@@ -306,16 +348,22 @@ def parse_date(value: str) -> datetime:
     except Exception:
         pass
     try:
-        return datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            return None
+        return parsed.astimezone(timezone.utc)
     except Exception:
-        return datetime.now(timezone.utc)
+        return None
 
 
 def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
     try:
         raw = fetch_url(url)
         root = ET.fromstring(raw)
+        if not (root.findall(".//item") or any(n.tag.endswith("entry") for n in root.iter())):
+            raise ValueError("valid XML response contains no RSS/Atom entries")
     except Exception as exc:
+        SOURCE_STATES[source] = {"status": "error", "items": 0, "error": str(exc)[:300], "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": url}
         log(f"feed failed: {source}: {exc}")
         return []
 
@@ -325,11 +373,73 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
         title = clean_text(first_text(node, ["title"]), 180)
         link = first_link(node)
         summary = clean_text(first_text(node, ["description", "summary", "content", "{http://www.w3.org/2005/Atom}summary"]), 520)
-        published = parse_date(first_text(node, ["pubDate", "published", "updated"]))
+        published = parse_date(first_text(node, ["pubDate", "published", "updated", "date"]))
         if not title or not link:
             continue
-        items.append(FeedItem(title=title, link=link, source=source, category=category, summary=summary, published=published))
+        source_type = "official" if source in OFFICIAL_SOURCES else "media"
+        items.append(FeedItem(title=title, link=link, source=source, category=category, summary=summary, published=published, source_type=source_type, collected_at=datetime.now(TZ)))
+    SOURCE_STATES[source] = {"status": "ok", "items": len(items), "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": url}
     return items
+
+
+OFFICIAL_SOURCES = {
+    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases",
+    "UN News", "ECB", "IMF", "TreasuryDirect", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
+}
+
+
+def collect_gdelt() -> list[FeedItem]:
+    """Use the free GDELT DOC article index for selected global financial outlets."""
+    query = "(domainis:bloomberg.com OR domainis:reuters.com OR domainis:ft.com OR domainis:wsj.com)"
+    url = "https://api.gdeltproject.org/api/v2/doc/doc?" + __import__("urllib.parse", fromlist=["urlencode"]).urlencode({
+        "query": query, "mode": "artlist", "format": "json", "maxrecords": 75,
+        "sort": "datedesc", "timespan": "1d",
+    })
+    try:
+        payload = json.loads(fetch_url(url, timeout=25))
+        articles = payload.get("articles", [])
+        result = []
+        for article in articles:
+            title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
+            domain = (article.get("domain") or "").lower()
+            source = next((name for host, name in [("bloomberg.com", "Bloomberg (GDELT)"), ("reuters.com", "Reuters (GDELT)"), ("ft.com", "Financial Times (GDELT)"), ("wsj.com", "WSJ (GDELT)")] if domain.endswith(host)), "GDELT indexed media")
+            if title and link:
+                # GDELT seendate means indexed/observed by GDELT; it is not publisher time.
+                result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", collected_at=datetime.now(TZ)))
+        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "ok", "items": len(result), "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+        return result
+    except Exception as exc:
+        SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "error", "error": str(exc)[:300], "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": "https://api.gdeltproject.org/api/v2/doc/doc"}
+        log(f"GDELT DOC failed: {exc}")
+        return []
+
+
+def collect_hkma() -> list[FeedItem]:
+    url = "https://api.hkma.gov.hk/public/press-releases?lang=en&offset=0"
+    try:
+        payload = json.loads(fetch_url(url))
+        result = payload.get("result", {})
+        rows = result.get("records") or result.get("data") or result.get("items") or []
+        if isinstance(rows, dict):
+            rows = rows.get("records", [])
+        items = []
+        for row in rows:
+            title = clean_text(str(row.get("title", "")), 180)
+            link = str(row.get("link", ""))
+            published = parse_date(str(row.get("date", "")))
+            if published and published.hour == 0 and published.minute == 0 and len(str(row.get("date", ""))) == 10:
+                # HKMA provides a date only; retain midnight as date precision in the source record.
+                pass
+            if title and link:
+                if link.startswith("/"):
+                    link = "https://www.hkma.gov.hk" + link
+                items.append(FeedItem(title, link, "HKMA Press Releases", "财经", "", published, source_type="official", collected_at=datetime.now(TZ)))
+        SOURCE_STATES["HKMA Press Releases"] = {"status": "ok", "items": len(items), "checkedAt": datetime.now(TZ).isoformat(timespec="seconds"), "url": url}
+        return items
+    except Exception as exc:
+        SOURCE_STATES["HKMA Press Releases"] = {"status": "error", "items": 0, "error": str(exc)[:300], "checkedAt": datetime.now(TZ).isoformat(timespec="seconds"), "url": url}
+        log(f"HKMA API failed: {exc}")
+        return []
 
 
 def infer_categories(item: FeedItem) -> list[str]:
@@ -353,7 +463,7 @@ def score_item(item: FeedItem) -> float:
         return -20
     if impact_hits == 0 and item.source in {"BBC World", "UN News"}:
         return -12
-    age_hours = max(0.0, (datetime.now(timezone.utc) - item.published).total_seconds() / 3600)
+    age_hours = max(0.0, (datetime.now(timezone.utc) - item.published).total_seconds() / 3600) if item.published else 24.0
     score = max(0, 72 - age_hours) / 8
     for words in KEYWORDS.values():
         score += sum(1.2 for word in words if word in text)
@@ -370,11 +480,11 @@ def score_item(item: FeedItem) -> float:
 
 
 def published_local_date(item: FeedItem):
-    return item.published.astimezone(TZ).date()
+    return item.published.astimezone(TZ).date() if item.published else None
 
 
 def is_recent_publication(item: FeedItem) -> bool:
-    return published_local_date(item) in RECENT_DATES
+    return published_local_date(item) in RECENT_DATES or item.published is None
 
 
 def source_group(source: str) -> str:
@@ -450,6 +560,8 @@ def collect_items() -> list[FeedItem]:
     for source, url, category in FEEDS:
         all_items.extend(parse_feed(source, url, category))
         time.sleep(0.2)
+    all_items.extend(collect_gdelt())
+    all_items.extend(collect_hkma())
 
     recent_items = [item for item in all_items if is_recent_publication(item)]
     seen: set[str] = set()
@@ -463,7 +575,7 @@ def collect_items() -> list[FeedItem]:
         if item.score > 6:
             deduped.append(item)
 
-    deduped.sort(key=lambda item: (item.score, item.published), reverse=True)
+    deduped.sort(key=lambda item: (item.score, item.published or datetime.min.replace(tzinfo=timezone.utc)), reverse=True)
     selected = diversify_items(deduped, 12)
     log(
         f"collected {len(all_items)} feed items, "
@@ -482,12 +594,24 @@ def item_payload(items: list[FeedItem]) -> list[dict[str, str]]:
                 "source": item.source,
                 "category": item.category,
                 "categories": " · ".join(infer_categories(item)),
-                "published": item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M"),
+                "layer": info_layer(item),
+                "eventTime": item.event_time.astimezone(TZ).isoformat(timespec="minutes") if item.event_time else None,
+                "publishedAt": item.published.astimezone(TZ).isoformat(timespec="minutes") if item.published else None,
+                "published": item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M") if item.published else "未知",
+                "collectedAt": item.collected_at.astimezone(TZ).isoformat(timespec="seconds"),
                 "summary": item.summary,
                 "url": item.link,
             }
         )
     return payload
+
+
+def info_layer(item: FeedItem) -> str:
+    if item.source_type == "official":
+        return "official_raw"
+    headline = item.title.lower()
+    view_terms = ("opinion", "analysis", "outlook", "forecast", "analyst", "strategist", "market view", "investors expect")
+    return "market_view" if any(term in headline for term in view_terms) else "media_report"
 
 
 def ask_ark(items: list[FeedItem]) -> dict | None:
@@ -616,6 +740,7 @@ def topic_key(item: FeedItem) -> str:
 
 
 def fallback_cn_title(index: int, item: FeedItem, categories: list[str]) -> str:
+    return f"{index}. 原文标题（未翻译）：{item.title}"
     text = f"{item.title} {item.summary}".lower()
     cases = [
         (["ai stock sell-off", "ai stock sell off"], "AI 科技股抛售扩散，市场重新审视算力投资回报"),
@@ -769,30 +894,15 @@ def fallback_cn_context(item: FeedItem, categories: list[str]) -> tuple[str, str
 
 
 def fallback_report(items: list[FeedItem]) -> dict:
-    if not items:
-        now_label = datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
-        items = [
-            FeedItem(
-                title="Public-source collection did not return enough items",
-                link="https://yz6953807-cmd.github.io/daily-global-briefing/",
-                source="Daily briefing system",
-                category="政策",
-                summary="The scheduled workflow ran, but public feeds were temporarily unavailable. The page was still refreshed so readers can see the update status.",
-                published=datetime.now(timezone.utc),
-            )
-        ]
-        log(f"fallback report has no feed data at {now_label}")
-
     selected = items[:MAX_ARTICLES]
     source_count = len({source_family(item.source) for item in selected})
     articles = []
     for index, item in enumerate(selected, 1):
         cats = infer_categories(item)
-        published = item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M")
-        summary = item.summary or item.title
+        published = item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M") if item.published else "未知"
+        summary = item.summary or "来源未提供摘要；请打开原文核对。"
         title_cn = fallback_cn_title(index, item, cats)
         title_en = f"{index}. {item.title}"
-        cn_first, cn_second, readout_label, why_text = fallback_cn_context(item, cats)
         source_cn = source_cn_name(item.source)
         articles.append(
             {
@@ -801,36 +911,36 @@ def fallback_report(items: list[FeedItem]) -> dict:
                 "tag_cn": zh_category(cats),
                 "tag_en": en_category(cats),
                 "points": [
-                    {"value": source_cn, "value_en": item.source, "cn": "权威公开来源", "en": "public source"},
-                    {"value": published.split()[0], "cn": "发布时间", "en": "published date"},
+                    {"value": source_cn, "value_en": item.source, "cn": "信息层级：" + {"official_raw": "官方原始信息", "media_report": "媒体报道", "market_view": "市场观点"}[info_layer(item)], "en": "information layer"},
+                    {"value": published, "cn": "原始发布时间（北京时间）", "en": "original publication time (Beijing)"},
                     {"value": cats[0] if cats else "全球", "cn": "主要主题", "en": "primary theme"},
                 ],
                 "readouts": [
                     {
-                        "label_cn": readout_label,
-                        "text_cn": "该条目被选入今日简报，是因为它可能影响市场定价、政策变化、科技基础设施或全球风险传导。",
+                        "label_cn": "原始信息",
+                        "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
                         "label_en": "Signal",
                         "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission.",
                     },
                     {
                         "label_cn": "阅读方式",
-                        "text_cn": "先看来源、发布时间和影响链条，再判断它是否会改变资产价格、企业决策或政策预期。",
+                        "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
                         "label_en": "How to read it",
                         "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations.",
                     },
                 ],
                 "paragraphs_cn": [
-                    f"{source_cn}在 {published} 发布或更新了这条公开信息。{cn_first}",
-                    cn_second,
+                    f"原文标题：{item.title}",
+                    f"来源摘要：{summary}",
                 ],
                 "paragraphs_en": [
-                    f"{item.source} published or updated this item at {published}: {item.title}. The public summary says: {summary}",
-                    "The value of the item is not only the headline, but how it may change expectations. If it touches central banks, fiscal policy, energy, supply chains, AI, chips, or geopolitics, it can still transmit into rates, inflation, corporate capex, trade flows, and risk appetite. Because this is an automated public-source edition, readers should open the original source to verify details and later revisions.",
+                    f"Original headline: {item.title}. Publisher timestamp (Asia/Shanghai): {published}. Summary: {summary}",
+                    "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details.",
                 ],
-                "why_cn": f"为什么重要：{why_text}",
-                "why_en": "Why it matters: It may affect market expectations, policy judgment, or supply-chain decisions, especially if it introduces new data, regulatory action, or supply constraints.",
-                "watch_cn": "继续观察：原始来源后续更新、相关机构表态、市场价格反应、企业公告和监管细则。",
-                "watch_en": "Watch: updates from the original source, official responses, market-price reactions, company disclosures, and regulatory details.",
+                "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+                "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+                "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+                "watch_en": "Watch: updates to the original source, related official notices, and market data.",
                 "source": source_cn,
                 "source_en": item.source,
                 "url": item.link,
@@ -838,17 +948,17 @@ def fallback_report(items: list[FeedItem]) -> dict:
         )
 
     return {
-        "summary_cn": f"今日简报只纳入发布日期为 {date_window_cn()} 的公开信息，并优先从全球财经媒体、国际新闻机构、官方机构、科技专业源和研究来源中筛选真正可能影响市场、政策和产业方向的重磅消息。",
-        "summary_en": f"This briefing only includes public items published or updated on {date_window_en()}, prioritizing globally relevant market, policy, technology, energy, AI, regulatory, and research signals from diverse authoritative sources.",
+        "summary_cn": f"展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。{('目前没有可用新闻数据。' if not selected else 'AI 分析未启用时不改写或推断新闻内容。')}",
+        "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
         "metrics": [
             {"value": str(len(selected)), "cn": "今日入选重点条目", "en": "selected items"},
             {"value": str(source_count), "cn": "覆盖公开来源数量", "en": "public sources covered"},
-            {"value": date_window_cn(), "cn": "发布日期硬门槛", "en": "publication-date gate"},
-            {"value": "08:30", "cn": "北京时间定时更新", "en": "Beijing scheduled update"},
+            {"value": "Asia/Shanghai", "cn": "统一显示时区", "en": "display timezone"},
+            {"value": "原始链接", "cn": "逐条可追溯", "en": "source traceability"},
         ],
         "articles": articles,
-        "footnote_cn": f"来源与不确定性：本页由 GitHub Actions 云端任务根据公开 RSS/API 信息自动生成；当前规则只保留 {date_window_cn()} 发布或更新的条目，并对单一来源设置上限。若未配置豆包/方舟密钥，摘要会更偏事实摘录和影响框架。请以原始来源链接和后续官方更新为准。",
-        "footnote_en": f"Sources and caveats: This page is generated by a GitHub Actions cloud job from public RSS/API information. The current rule keeps only items published or updated on {date_window_en()} and caps repeated use of a single source. Always verify against original links and later official updates.",
+        "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+        "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown.",
     }
 
 
@@ -863,7 +973,7 @@ def normalize_report(report: dict, items: list[FeedItem]) -> dict:
     articles = report.get("articles") if isinstance(report.get("articles"), list) else []
     if item_by_url:
         articles = [article for article in articles if str(article.get("url", "")).strip() in item_by_url]
-    if len(articles) < 5:
+    if len(articles) < 1:
         return fallback
     report["summary_cn"] = clean_text(report.get("summary_cn") or fallback["summary_cn"], 260)
     report["summary_en"] = clean_text(report.get("summary_en") or fallback["summary_en"], 360)
@@ -960,6 +1070,7 @@ def build_body(report: dict) -> str:
         <button type="button" class="is-active" data-font="cn" aria-pressed="true">中文</button>
         <button type="button" data-font="en" aria-pressed="false">EN</button>
       </div>
+      <a class="font-switch" href="https://github.com/yz6953807-cmd/daily-global-briefing/actions/workflows/daily-briefing.yml" target="_blank" rel="noopener">手动更新</a>
       <div class="briefing-count" id="briefingCount" aria-live="polite">{count} 条</div>
     </section>
   </header>
@@ -1040,6 +1151,8 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
     data_dir.mkdir(exist_ok=True)
     payload = {
         "generatedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
+        "websiteUpdatedAt": datetime.now(TZ).isoformat(timespec="seconds"),
+        "timezone": "Asia/Shanghai",
         "date": DATE_STR,
         "report": report,
         "sourceItems": item_payload(items),
@@ -1048,6 +1161,7 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
     (data_dir / f"{DATE_STR}-news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     status = run_metadata(article_count=len(report["articles"]), source_count=len(items))
     (data_dir / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
+    (data_dir / "source-health.json").write_text(json.dumps({"checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "timezone": "Asia/Shanghai", "sources": {**SOURCE_STATES, **NOT_INTEGRATED_SOURCES}}, ensure_ascii=False, indent=2), encoding="utf-8")
 
     images_dir = ROOT / "images"
     today_bg = images_dir / "today-bg.png"

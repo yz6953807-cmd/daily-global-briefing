@@ -2,11 +2,9 @@ name: Daily global briefing update
 
 on:
   schedule:
-    # Multiple UTC runs give GitHub's scheduled-job queue room to recover.
-    # 00:20/00:50/02:30 UTC = 08:20/08:50/10:30 Asia/Shanghai.
-    - cron: "20 0 * * *"
-    - cron: "50 0 * * *"
-    - cron: "30 2 * * *"
+    # GitHub cron uses UTC. Runs every 30 minutes; four runs align with
+    # 08:30, 12:30, 18:30 and 23:30 Asia/Shanghai.
+    - cron: "0,30 * * * *"
   workflow_dispatch:
     inputs:
       reason:
@@ -45,6 +43,11 @@ jobs:
           echo "run_id=${{ github.run_id }}"
           echo "reason=${{ github.event.inputs.reason || 'scheduled refresh' }}"
 
+      - name: Sync latest main before generating files
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
       - name: Generate briefing
         env:
           ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
@@ -59,11 +62,23 @@ jobs:
         run: |
           git config user.name "daily-briefing-bot"
           git config user.email "actions@github.com"
-          git pull --rebase origin main
           git add index.html archive data images
           if git diff --cached --quiet; then
             echo "No briefing changes to commit."
           else
             git commit -m "Update daily global briefing $(TZ=Asia/Shanghai date +%Y-%m-%d)"
-            git push || (git pull --rebase origin main && git push)
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt ${attempt} failed; syncing and retrying."
+              git fetch origin main
+              git rebase origin/main || {
+                git rebase --abort || true
+                echo "Generated files conflict with a newer main commit; failing for a clean rerun."
+                exit 1
+              }
+              sleep $((attempt * 3))
+            done
+            exit 1
           fi
