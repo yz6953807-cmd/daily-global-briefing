@@ -1,6 +1,13 @@
 name: Daily global briefing update
 
 on:
+  # A code/workflow change also runs immediately, which recovers the pipeline
+  # after GitHub automatically pauses an inactive schedule.
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/daily-briefing.yml"
+      - "scripts/update_briefing.py"
   schedule:
     # GitHub cron uses UTC. Runs every 30 minutes; four runs align with
     # 08:30, 12:30, 18:30 and 23:30 Asia/Shanghai.
