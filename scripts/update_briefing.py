@@ -10,19 +10,18 @@ If the model is unavailable, it still updates the page from public feeds.
 from __future__ import annotations
 
 import json
+import gzip
 import os
 import re
-import shutil
 import sys
-import textwrap
 import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from html import escape, unescape
+from html import unescape
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -41,11 +40,9 @@ MAX_SOURCE_ITEMS = 2
 MAX_GROUP_ITEMS = 4
 SOURCE_STATES: dict[str, dict[str, object]] = {}
 NOT_INTEGRATED_SOURCES = {
-    "PBOC": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未使用第三方替代接口", "url": "http://www.pbc.gov.cn/"},
-    "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/"},
-    "White House": {"status": "not_integrated", "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址", "url": "https://www.whitehouse.gov/"},
-    "IMF": {"status": "not_integrated", "reason": "已验证的旧 RSS 地址返回 HTTP 404；暂未找到可确认的直接订阅地址", "url": "https://www.imf.org/en/Social-Hub"},
-    "US Treasury": {"status": "not_integrated", "reason": "TreasuryDirect RSS 响应不是可解析的 RSS/Atom，不能作为有效来源", "url": "https://www.treasurydirect.gov/rss/"},
+    "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "检查官方英文新闻页未发现可确认的 RSS/Atom/API；不猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/wjdt_665385/"},
+    "IMF News": {"status": "not_integrated", "reason": "已找到 IMF 官方 RSS，但它发布的是 SDMX 数据结构/登记变更，不是新闻稿；保留原始更新流，避免当作新闻", "url": "https://sdmxcentral.imf.org/rss.xml"},
+    "US Treasury News": {"status": "not_integrated", "reason": "已检查财政部官方新闻页，未找到可验证的免费新闻 RSS/API；TreasuryDirect RSS 不能解析为新闻流", "url": "https://home.treasury.gov/news/press-releases"},
 }
 
 
@@ -112,6 +109,9 @@ FEEDS = [
     ("SEC Press Releases", "https://www.sec.gov/news/pressreleases.rss", "财经"),
     ("HKEX News Releases", "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en", "财经"),
     ("European Commission Press Releases", "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "政策"),
+    ("White House Releases", "https://www.whitehouse.gov/releases/feed/", "政策"),
+    ("IMF SDMX Updates", "https://sdmxcentral.imf.org/rss.xml", "财经"),
+    ("PBOC", "https://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html", "财经"),
     ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "政策"),
     ("Bank of Japan", "https://www.boj.or.jp/en/rss/whatsnew.xml", "财经"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml", "财经"),
@@ -211,12 +211,15 @@ SOURCE_CN = {
     "UN News": "联合国新闻",
     "Federal Reserve": "美联储",
     "ECB": "欧洲央行",
+    "PBOC": "中国人民银行",
     "IMF": "国际货币基金组织",
     "BLS News Releases": "美国劳工统计局",
     "BEA News Releases": "美国经济分析局",
     "HKEX News Releases": "香港交易所",
     "HKMA Press Releases": "香港金融管理局",
     "European Commission Press Releases": "欧盟委员会",
+    "White House Releases": "白宫公告",
+    "IMF SDMX Updates": "IMF 数据结构更新",
     "Bank of Japan": "日本银行",
     "TreasuryDirect": "美国财政部（TreasuryDirect 国债发行）",
     "Nature": "Nature 期刊",
@@ -255,12 +258,15 @@ SOURCE_GROUP = {
     "UN News": "official-institutions",
     "Federal Reserve": "official-institutions",
     "ECB": "official-institutions",
+    "PBOC": "official-institutions",
     "IMF": "official-institutions",
     "BLS News Releases": "official-institutions",
     "BEA News Releases": "official-institutions",
     "HKEX News Releases": "official-institutions",
     "HKMA Press Releases": "official-institutions",
     "European Commission Press Releases": "official-institutions",
+    "White House Releases": "official-institutions",
+    "IMF SDMX Updates": "official-institutions",
     "TreasuryDirect": "official-institutions",
     "Bank of Japan": "official-institutions",
     "NASA News": "official-institutions",
@@ -282,6 +288,8 @@ class FeedItem:
     score: float = 0.0
     source_type: str = "media"
     event_time: datetime | None = None
+    event_location: dict[str, object] | None = None
+    connections: list[dict[str, object]] = field(default_factory=list)
     collected_at: datetime = RUN_STARTED_AT
 
 
@@ -303,7 +311,13 @@ def fetch_url(url: str, timeout: int = 18) -> bytes:
         try:
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/json, */*"})
             with urllib.request.urlopen(request, timeout=timeout) as response:
-                return response.read()
+                raw = response.read()
+                # Some public feeds (including UN News) send a gzip body even
+                # when the client did not ask for compression. Decode by magic
+                # bytes so valid RSS is not mistaken for malformed XML.
+                if raw.startswith(b"\x1f\x8b"):
+                    raw = gzip.decompress(raw)
+                return raw
         except Exception as exc:
             last_error = exc
             if attempt < 2:
@@ -333,6 +347,42 @@ def first_link(node: ET.Element) -> str:
             if href:
                 return href.strip()
     return ""
+
+
+def parse_event_location(node: ET.Element) -> dict[str, object] | None:
+    """Accept coordinates explicitly supplied inside a source item only."""
+    values = {child.tag.split("}")[-1].lower(): (child.text or "").strip() for child in node.iter() if child.text}
+    lat = lon = None
+    point = values.get("point", "").split()
+    if len(point) == 2:
+        try:
+            lat, lon = map(float, point)
+        except ValueError:
+            lat = lon = None
+    if lat is None or lon is None:
+        try:
+            lat = float(values.get("lat", ""))
+            lon = float(values.get("long", values.get("lon", "")))
+        except ValueError:
+            return None
+    if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        return None
+    label = values.get("featurename") or values.get("location") or ""
+    return {"lat": lat, "lng": lon, "name": clean_text(label, 100) or "来源提供的 GeoRSS 坐标", "basis": "source-provided GeoRSS/geo coordinates"}
+
+
+def parse_json_event_location(record: dict) -> dict[str, object] | None:
+    """Use only coordinates explicitly present in a JSON source record."""
+    raw = record.get("eventLocation") or record.get("location")
+    if not isinstance(raw, dict):
+        return None
+    try:
+        lat, lon = float(raw.get("lat")), float(raw.get("lng", raw.get("lon")))
+    except (TypeError, ValueError):
+        return None
+    if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        return None
+    return {"lat": lat, "lng": lon, "name": clean_text(str(raw.get("name", "")), 100) or "来源提供的坐标", "basis": "source-provided location fields"}
 
 
 def parse_date(value: str) -> datetime | None:
@@ -376,7 +426,8 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
         if not title or not link:
             continue
         source_type = "official" if source in OFFICIAL_SOURCES else "media"
-        items.append(FeedItem(title=title, link=link, source=source, category=category, summary=summary, published=published, source_type=source_type, collected_at=datetime.now(TZ)))
+        location = parse_event_location(node)
+        items.append(FeedItem(title=title, link=link, source=source, category=category, summary=summary, published=published, source_type=source_type, event_location=location, collected_at=datetime.now(TZ)))
     SOURCE_STATES[source] = {"status": "ok", "items": len(items), "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": url}
     return items
 
@@ -384,6 +435,7 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
 OFFICIAL_SOURCES = {
     "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases",
     "UN News", "ECB", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
+    "White House Releases", "IMF SDMX Updates", "PBOC",
 }
 
 
@@ -397,20 +449,27 @@ def collect_gdelt() -> list[FeedItem]:
         by_outlet = {}
         for index, (host, source) in enumerate(outlets):
             if index:
-                time.sleep(5)
-            query = f"(market OR inflation OR finance OR economy OR company OR policy) domainis:{host}"
+                # DOC currently throttles rapid calls. Leave headroom above its
+                # documented one-request-per-five-seconds guidance.
+                time.sleep(7)
+            # Query the outlet directly first. A broad OR term block can return an
+            # apparently valid but empty result from DOC when the outlet reuses
+            # headline tokens outside the indexed body. Topic ranking happens later.
+            query = f"domainis:{host}"
             url = endpoint + "?" + urlencode({
-                "query": query, "mode": "artlist", "format": "json", "maxrecords": 20,
+                "query": query, "mode": "ArtList", "format": "json", "maxrecords": 20,
                 "sort": "DateDesc", "timespan": "1d",
             })
             payload = json.loads(fetch_url(url, timeout=25))
+            if not isinstance(payload, dict):
+                raise ValueError("GDELT response was not a JSON object")
             articles = payload.get("articles", [])
             count = 0
             for article in articles:
                 title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
                 if title and link:
                     # GDELT seendate is index observation time, not publisher time.
-                    result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", collected_at=datetime.now(TZ)))
+                    result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", event_location=parse_json_event_location(article), collected_at=datetime.now(TZ)))
                     count += 1
             by_outlet[source] = count
         SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "ok" if result else "empty", "items": len(result), "byOutlet": by_outlet, "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": endpoint}
@@ -440,7 +499,7 @@ def collect_hkma() -> list[FeedItem]:
             if title and link:
                 if link.startswith("/"):
                     link = "https://www.hkma.gov.hk" + link
-                items.append(FeedItem(title, link, "HKMA Press Releases", "财经", "", published, source_type="official", collected_at=datetime.now(TZ)))
+                items.append(FeedItem(title, link, "HKMA Press Releases", "财经", "", published, source_type="official", event_location=parse_json_event_location(row), collected_at=datetime.now(TZ)))
         SOURCE_STATES["HKMA Press Releases"] = {"status": "ok", "items": len(items), "checkedAt": datetime.now(TZ).isoformat(timespec="seconds"), "url": url}
         return items
     except Exception as exc:
@@ -592,11 +651,10 @@ def collect_items() -> list[FeedItem]:
     return selected
 
 
-def item_payload(items: list[FeedItem]) -> list[dict[str, str]]:
+def item_payload(items: list[FeedItem]) -> list[dict[str, object]]:
     payload = []
     for item in items:
-        payload.append(
-            {
+        record: dict[str, object] = {
                 "title": item.title,
                 "source": item.source,
                 "category": item.category,
@@ -609,7 +667,11 @@ def item_payload(items: list[FeedItem]) -> list[dict[str, str]]:
                 "summary": item.summary,
                 "url": item.link,
             }
-        )
+        if item.event_location:
+            record["eventLocation"] = item.event_location
+        if item.connections:
+            record["connections"] = item.connections
+        payload.append(record)
     return payload
 
 
@@ -1011,149 +1073,8 @@ def normalize_report(report: dict, items: list[FeedItem]) -> dict:
     return report
 
 
-def h(text: object) -> str:
-    return escape(str(text or ""), quote=True)
-
-
-def article_html(article: dict) -> str:
-    points = "\n".join(
-        f'        <div class="point"><b>{h(point.get("value", ""))}</b><span>{h(point.get("cn", ""))}</span></div>'
-        for point in article.get("points", [])
-    )
-    readouts = "\n".join(
-        f'        <div><b>{h(readout.get("label_cn", ""))}</b>{h(readout.get("text_cn", ""))}</div>'
-        for readout in article.get("readouts", [])
-    )
-    paragraphs = "\n".join(f"      <p>{h(paragraph)}</p>" for paragraph in article.get("paragraphs_cn", []))
-    url = h(article.get("url", ""))
-    source = h(article.get("source", "Public source"))
-    return f"""    <article>
-      <div class="article-top">
-        <h2>{h(article.get("title_cn", ""))}</h2>
-        <div class="tag">{h(article.get("tag_cn", "全球"))}</div>
-      </div>
-      <div class="points">
-{points}
-      </div>
-      <div class="readout">
-{readouts}
-      </div>
-{paragraphs}
-      <div class="why">{h(article.get("why_cn", ""))}</div>
-      <div class="watch"><b>继续观察：</b>{h(str(article.get("watch_cn", "")).replace("继续观察：", ""))}</div>
-      <div class="source">来源：<a href="{url}">{source}</a></div>
-    </article>"""
-
-
-def build_body(report: dict) -> str:
-    metrics = "\n".join(
-        f'      <div class="metric"><strong>{h(metric.get("value", ""))}</strong><span>{h(metric.get("cn", ""))}</span></div>'
-        for metric in report["metrics"][:4]
-    )
-    articles = "\n\n".join(article_html(article) for article in report["articles"])
-    count = len(report["articles"])
-    return f"""  <header class="wrap">
-    <section class="hero">
-      <div class="hero-inner">
-        <div class="eyebrow">GLOBAL BRIEFING · DAILY INTELLIGENCE</div>
-        <h1>今日全球资讯简报</h1>
-        <div class="meta">生成日期：{DATE_STR} · 发布时间：仅 {date_window_cn()} 发布或更新</div>
-        <div class="summary">{h(report["summary_cn"])}</div>
-      </div>
-    </section>
-    <section class="dashboard" aria-label="今日关键数字">
-{metrics}
-    </section>
-    <section class="briefing-tools" aria-label="简报阅读工具">
-      <div class="tool-filter" id="briefingFilters" aria-label="按主题筛选">
-        <button type="button" class="is-active" data-filter="all" aria-pressed="true">全部</button>
-        <button type="button" data-filter="财经" aria-pressed="false">财经</button>
-        <button type="button" data-filter="科技" aria-pressed="false">科技</button>
-        <button type="button" data-filter="政策" aria-pressed="false">政策</button>
-        <button type="button" data-filter="能源" aria-pressed="false">能源</button>
-        <button type="button" data-filter="ai" aria-pressed="false">AI</button>
-      </div>
-      <div class="font-switch" aria-label="字体模式">
-        <button type="button" class="is-active" data-font="cn" aria-pressed="true">中文</button>
-        <button type="button" data-font="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="font-switch" href="https://github.com/yz6953807-cmd/daily-global-briefing/actions/workflows/daily-briefing.yml" target="_blank" rel="noopener">手动更新</a>
-      <div class="briefing-count" id="briefingCount" aria-live="polite">{count} 条</div>
-    </section>
-  </header>
-
-  <main class="wrap">
-{articles}
-  </main>
-
-  <footer class="wrap">
-    <div class="footnote">
-      {h(report["footnote_cn"])}
-    </div>
-    <div class="update-status">{h(status_line_cn())}</div>
-  </footer>
-"""
-
-
-def english_copy(report: dict) -> dict:
-    return {
-        "en": {
-            "hero": {
-                "eyebrow": "GLOBAL BRIEFING · DAILY INTELLIGENCE",
-                "h1": "Daily Global Briefing",
-                "meta": f"Generated: {TODAY.strftime('%B %-d, %Y') if sys.platform != 'win32' else TODAY.strftime('%B %d, %Y')} · Publication dates: {date_window_en()} only",
-                "summary": report["summary_en"],
-            },
-            "metrics": [[metric.get("value", ""), metric.get("en", metric.get("cn", ""))] for metric in report["metrics"][:4]],
-            "filters": {"all": "All", "财经": "Markets", "科技": "Tech", "政策": "Policy", "能源": "Energy", "ai": "AI"},
-            "toggle": {"collapse": "Collapse", "expand": "Expand"},
-            "articles": [
-                {
-                    "title": article.get("title_en", article.get("title_cn", "")),
-                    "tag": article.get("tag_en", article.get("tag_cn", "")),
-                    "points": [[p.get("value_en", p.get("value", "")), p.get("en", p.get("cn", ""))] for p in article.get("points", [])],
-                    "readouts": [[r.get("label_en", r.get("label_cn", "")), r.get("text_en", r.get("text_cn", ""))] for r in article.get("readouts", [])],
-                    "paragraphs": article.get("paragraphs_en", article.get("paragraphs_cn", [])),
-                    "why": article.get("why_en", article.get("why_cn", "")),
-                    "watch": article.get("watch_en", article.get("watch_cn", "")),
-                    "source": article.get("source_en", article.get("source", "")),
-                    "url": article.get("url", ""),
-                }
-                for article in report["articles"]
-            ],
-            "footnote": report["footnote_en"],
-            "status": status_line_en(),
-        }
-    }
-
-
-def replace_body(html: str, body: str) -> str:
-    body_tag = '<body data-font-mode="cn">'
-    start = html.index(body_tag) + len(body_tag)
-    anchor = '  <div class="briefing-bunny"'
-    end = html.index(anchor, start)
-    return html[:start] + "\n" + body + html[end:]
-
-
-def replace_english_copy(html: str, report: dict) -> str:
-    start = html.index("      const briefingCopy = ")
-    end = html.index("\n\n      function rememberHtml", start)
-    js = json.dumps(english_copy(report), ensure_ascii=False, indent=8)
-    js = textwrap.indent(js, "      ").lstrip()
-    return html[:start] + "      const briefingCopy = " + js + ";\n" + html[end:]
-
-
 def write_outputs(report: dict, items: list[FeedItem]) -> None:
-    index_path = ROOT / "index.html"
-    html = index_path.read_text(encoding="utf-8")
-    html = replace_body(html, build_body(report))
-    html = replace_english_copy(html, report)
-    index_path.write_text(html, encoding="utf-8")
-
-    archive_dir = ROOT / "archive"
-    archive_dir.mkdir(exist_ok=True)
-    (archive_dir / f"{DATE_STR}.html").write_text(html, encoding="utf-8")
-
+    """Write content data only; the static interface and its modules stay stable."""
     data_dir = ROOT / "data"
     data_dir.mkdir(exist_ok=True)
     payload = {
@@ -1164,17 +1085,21 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
         "report": report,
         "sourceItems": item_payload(items),
     }
-    (data_dir / "latest-news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    (data_dir / f"{DATE_STR}-news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2)
+    (data_dir / "latest-news.json").write_text(serialized, encoding="utf-8")
+    (data_dir / f"{DATE_STR}-news.json").write_text(serialized, encoding="utf-8")
+
+    dates = sorted(path.stem.removesuffix("-news") for path in data_dir.glob("????-??-??-news.json"))
+    (data_dir / "archive-index.json").write_text(
+        json.dumps({"timezone": "Asia/Shanghai", "updatedAt": datetime.now(TZ).isoformat(timespec="seconds"), "dates": dates}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
     status = run_metadata(article_count=len(report["articles"]), source_count=len(items))
     (data_dir / "status.json").write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding="utf-8")
-    (data_dir / "source-health.json").write_text(json.dumps({"checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "timezone": "Asia/Shanghai", "sources": {**SOURCE_STATES, **NOT_INTEGRATED_SOURCES}}, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    images_dir = ROOT / "images"
-    today_bg = images_dir / "today-bg.png"
-    archive_bg = images_dir / f"{DATE_STR}-bg.png"
-    if today_bg.exists() and not archive_bg.exists():
-        shutil.copyfile(today_bg, archive_bg)
+    (data_dir / "source-health.json").write_text(
+        json.dumps({"checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "timezone": "Asia/Shanghai", "sources": {**SOURCE_STATES, **NOT_INTEGRATED_SOURCES}}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
 
 
 def main() -> int:

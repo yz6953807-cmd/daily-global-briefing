@@ -1,0 +1,653 @@
+.briefing-bunny{
+      position: fixed;
+      left: calc(100vw - 176px);
+      top: calc(100vh - 190px);
+      width: 128px;
+      z-index: 80;
+      user-select: none;
+      touch-action: none;
+      filter: drop-shadow(0 16px 24px rgba(16, 28, 34, 0.24));
+    }
+body.bunny-carrot-mode,
+    body.bunny-carrot-mode *{
+      cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Cpath d='M22 5c3 0 6-2 8-4-1 5-3 8-7 10z' fill='%232d8b57'/%3E%3Cpath d='M20 6c-2-2-4-3-7-3 2 3 4 5 7 6z' fill='%2350a86b'/%3E%3Cpath d='M6 28c-3-3 1-12 10-21 3-3 9 3 6 6C13 23 9 31 6 28z' fill='%23f28c28' stroke='%232d2a2a' stroke-width='1.5'/%3E%3Cpath d='M9 23l5 3M12 18l6 3M15 13l5 3' stroke='%23b95d1c' stroke-width='1.4' stroke-linecap='round'/%3E%3C/svg%3E") 7 27, auto !important;
+    }
+.briefing-bunny.is-hopping .bunny-body{
+      animation: bunny-hop 1.2s ease-in-out;
+    }
+.briefing-bunny.is-lured .bunny-body{
+      animation: bunny-hop 0.9s ease-in-out infinite;
+    }
+.briefing-bunny.is-dragging .bunny-body{
+      animation: bunny-struggle 0.28s linear infinite;
+      cursor: grabbing;
+    }
+.briefing-bunny.is-eating .bunny-body{
+      animation: bunny-chew-body 0.34s ease-in-out infinite;
+    }
+.bunny-body{
+      position: relative;
+      width: 96px;
+      height: 112px;
+      margin: 30px auto 0;
+      cursor: grab;
+    }
+.bunny-ear{
+      position: absolute;
+      width: 24px;
+      height: 58px;
+      top: -26px;
+      background: #fff9f0;
+      border: 3px solid #2d2a2a;
+      border-radius: 50% 50% 44% 44%;
+      transform-origin: bottom center;
+    }
+.bunny-ear::after{
+      content: "";
+      position: absolute;
+      inset: 8px 6px 10px;
+      background: #f6b6bd;
+      border-radius: 999px;
+    }
+.bunny-ear.left{
+      left: 18px;
+      transform: rotate(-14deg);
+    }
+.bunny-ear.right{
+      right: 18px;
+      transform: rotate(14deg);
+    }
+.bunny-head{
+      position: absolute;
+      left: 8px;
+      top: 8px;
+      width: 80px;
+      height: 76px;
+      background: #fffaf2;
+      border: 3px solid #2d2a2a;
+      border-radius: 48% 48% 44% 44%;
+    }
+.bunny-face{
+      position: absolute;
+      inset: 0;
+    }
+.bunny-eye{
+      position: absolute;
+      top: 28px;
+      width: 8px;
+      height: 12px;
+      background: #221d1b;
+      border-radius: 999px;
+    }
+.bunny-eye.left{ left: 23px; }
+.bunny-eye.right{ right: 23px; }
+.bunny-brow{
+      position: absolute;
+      top: 22px;
+      width: 17px;
+      height: 3px;
+      background: #221d1b;
+      border-radius: 999px;
+    }
+.bunny-brow.left{
+      left: 18px;
+      transform: rotate(16deg);
+    }
+.bunny-brow.right{
+      right: 18px;
+      transform: rotate(-16deg);
+    }
+.bunny-cheek{
+      position: absolute;
+      top: 43px;
+      width: 14px;
+      height: 8px;
+      background: rgba(240, 126, 137, 0.55);
+      border-radius: 999px;
+    }
+.bunny-cheek.left{ left: 13px; }
+.bunny-cheek.right{ right: 13px; }
+.bunny-mouth{
+      position: absolute;
+      left: 36px;
+      top: 43px;
+      width: 12px;
+      height: 7px;
+      border-bottom: 3px solid #221d1b;
+      border-radius: 0 0 999px 999px;
+      transform: rotate(-7deg);
+    }
+.briefing-bunny.is-eating .bunny-mouth{
+      left: 32px;
+      top: 40px;
+      width: 20px;
+      height: 17px;
+      border: 3px solid #221d1b;
+      border-top: 0;
+      border-radius: 0 0 999px 999px;
+      background: #221d1b;
+      transform: rotate(0deg) scaleY(1);
+      animation: bunny-mouth-chomp 0.18s steps(2, end) infinite;
+    }
+.bunny-tie{
+      position: absolute;
+      left: 36px;
+      top: 77px;
+      width: 24px;
+      height: 18px;
+      background: #b54232;
+      border: 2px solid #2d2a2a;
+      border-radius: 7px 7px 10px 10px;
+      transform: rotate(4deg);
+    }
+.bunny-paw{
+      position: absolute;
+      top: 78px;
+      width: 20px;
+      height: 18px;
+      background: #fffaf2;
+      border: 3px solid #2d2a2a;
+      border-radius: 999px;
+    }
+.bunny-paw.left{
+      left: 12px;
+      transform: rotate(24deg);
+    }
+.bunny-paw.right{
+      right: 12px;
+      transform: rotate(-24deg);
+    }
+.bunny-shadow{
+      width: 74px;
+      height: 15px;
+      margin: -4px auto 0;
+      background: rgba(17, 31, 44, 0.18);
+      border-radius: 999px;
+      filter: blur(2px);
+    }
+.bunny-bubble{
+      position: absolute;
+      right: 88px;
+      bottom: 86px;
+      width: 250px;
+      max-width: min(250px, calc(100vw - 28px));
+      padding: 12px 14px;
+      border: 1px solid rgba(16, 28, 34, 0.16);
+      border-radius: 12px;
+      background: rgba(255, 255, 252, 0.94);
+      color: #17212b;
+      font-size: 14px;
+      line-height: 1.48;
+      box-shadow: 0 12px 34px rgba(9, 24, 38, 0.18);
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+.bunny-bubble.is-visible{
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+.bunny-bubble::after{
+      content: "";
+      position: absolute;
+      right: -9px;
+      bottom: 20px;
+      width: 16px;
+      height: 16px;
+      background: rgba(255, 255, 252, 0.94);
+      border-top: 1px solid rgba(16, 28, 34, 0.16);
+      border-right: 1px solid rgba(16, 28, 34, 0.16);
+      transform: rotate(45deg);
+    }
+.bunny-actions{
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+.bunny-actions button,
+    .bunny-chat button{
+      border: 1px solid rgba(19, 32, 42, 0.14);
+      border-radius: 8px;
+      background: #fff;
+      color: #19372f;
+      font: inherit;
+      font-size: 13px;
+      padding: 6px 9px;
+      cursor: pointer;
+    }
+.bunny-actions button:hover,
+    .bunny-chat button:hover{
+      background: #eef6f2;
+    }
+.bunny-chat{
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      width: min(340px, calc(100vw - 24px));
+      border: 1px solid rgba(16, 28, 34, 0.16);
+      border-radius: 14px;
+      background: rgba(255, 255, 252, 0.96);
+      box-shadow: 0 18px 48px rgba(9, 24, 38, 0.20);
+      z-index: 81;
+      overflow: hidden;
+      display: none;
+    }
+.bunny-chat.is-open{
+      display: block;
+    }
+.bunny-chat-header{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 12px;
+      background: #f0f6f2;
+      border-bottom: 1px solid rgba(19, 32, 42, 0.10);
+      font-weight: 700;
+      color: #14362d;
+    }
+.bunny-chat-log{
+      max-height: 220px;
+      overflow: auto;
+      padding: 12px;
+      display: grid;
+      gap: 8px;
+    }
+.bunny-chat-log div{
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.45;
+      white-space: pre-line;
+    }
+.bunny-chat-log .bot{
+      background: #eef6f2;
+      color: #18372f;
+    }
+.bunny-chat-log .bot.is-thinking{
+      color: #59746d;
+      font-style: italic;
+    }
+.bunny-chat-log a{
+      display: inline-flex;
+      margin-top: 7px;
+      color: #0e5c49;
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+.bunny-chat-log .user{
+      background: #f7efe7;
+      color: #3b2d24;
+      justify-self: end;
+    }
+.bunny-chat-form{
+      display: flex;
+      gap: 8px;
+      padding: 10px;
+      border-top: 1px solid rgba(19, 32, 42, 0.10);
+    }
+.bunny-chat-form input{
+      min-width: 0;
+      flex: 1;
+      border: 1px solid rgba(19, 32, 42, 0.16);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font: inherit;
+    }
+.bunny-basket{
+      position: fixed;
+      right: 18px;
+      bottom: 146px;
+      width: 184px;
+      padding: 10px;
+      z-index: 79;
+      border: 1px solid rgba(72, 50, 25, 0.22);
+      border-radius: 14px 14px 18px 18px;
+      background:
+        linear-gradient(145deg, rgba(142, 96, 47, 0.88), rgba(101, 67, 35, 0.92)),
+        repeating-linear-gradient(45deg, rgba(255,255,255,0.12) 0 8px, transparent 8px 16px);
+      color: #fffaf0;
+      box-shadow: 0 14px 32px rgba(36, 25, 17, 0.25);
+      user-select: none;
+      transition: width 0.22s ease, padding 0.22s ease, bottom 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+    }
+.bunny-basket-title{
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+.bunny-panel-toggle{
+      border: 1px solid rgba(255, 248, 224, 0.34);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      color: inherit;
+      cursor: pointer;
+      font: inherit;
+      font-size: 11px;
+      font-weight: 850;
+      line-height: 1;
+      padding: 5px 7px;
+      white-space: nowrap;
+    }
+.bunny-panel-toggle:hover{
+      background: rgba(255, 255, 255, 0.28);
+    }
+.bunny-basket-progress{
+      height: 6px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(255, 247, 218, 0.28);
+      margin-bottom: 8px;
+    }
+.bunny-basket-progress span{
+      display: block;
+      width: 0;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #f9d35d, #7fd17a);
+      transition: width 0.3s ease;
+    }
+.bunny-basket.is-rewarded{
+      animation: basket-pop 0.8s ease;
+    }
+.bunny-basket.is-collapsed{
+      bottom: 90px;
+      width: 92px;
+      padding: 8px;
+      box-shadow: 0 10px 22px rgba(36, 25, 17, 0.20);
+    }
+.bunny-basket.is-collapsed .bunny-basket-title{
+      margin-bottom: 0;
+    }
+.bunny-basket.is-collapsed #basketStatus,
+    .bunny-basket.is-collapsed .bunny-basket-progress,
+    .bunny-basket.is-collapsed .bunny-food-list{
+      display: none;
+    }
+.bunny-food-list{
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+.bunny-food{
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 6px 7px;
+      border: 1px solid rgba(255, 248, 224, 0.34);
+      border-radius: 10px;
+      background: rgba(255, 249, 230, 0.18);
+      color: #fffbe7;
+      cursor: grab;
+      touch-action: none;
+    }
+.bunny-food[aria-disabled="true"]{
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+.bunny-food.is-dragging{
+      opacity: 0.35;
+    }
+.bunny-food-ghost{
+      position: fixed;
+      left: 0;
+      top: 0;
+      z-index: 120;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 12px 26px rgba(21, 28, 33, 0.24);
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      font-size: 24px;
+    }
+.briefing-bunny.is-fed .bunny-body{
+      animation: bunny-hop 0.62s ease-in-out 2;
+    }
+.briefing-bunny.is-hungry .bunny-body{
+      animation: bunny-struggle 0.18s linear infinite;
+    }
+.briefing-bunny.is-in-house{
+      filter: drop-shadow(0 8px 12px rgba(16, 28, 34, 0.16));
+    }
+.briefing-bunny.is-in-house .bunny-body{
+      animation: none;
+      transform: scale(0.82);
+    }
+.briefing-bunny.is-in-house .bunny-ear,
+    .briefing-bunny.is-in-house .bunny-paw,
+    .briefing-bunny.is-in-house .bunny-tie,
+    .briefing-bunny.is-in-house .bunny-shadow{
+      opacity: 0.72;
+    }
+.bunny-house{
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      width: 212px;
+      z-index: 78;
+      padding: 40px 12px 12px;
+      border: 1px solid rgba(83, 61, 37, 0.18);
+      border-radius: 8px;
+      background:
+        linear-gradient(145deg, rgba(255, 250, 240, 0.92), rgba(241, 249, 243, 0.82)),
+        radial-gradient(circle at 15% 20%, rgba(189, 87, 96, 0.18), transparent 28%),
+        radial-gradient(circle at 88% 82%, rgba(86, 149, 113, 0.18), transparent 32%);
+      box-shadow: 0 18px 34px rgba(31, 26, 18, 0.16), inset 0 1px 0 rgba(255,255,255,0.82);
+      color: #2f3d32;
+      user-select: none;
+      transition: width 0.22s ease, padding 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+    }
+.bunny-house::before{
+      content: "";
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      top: -28px;
+      height: 58px;
+      border: 1px solid rgba(83, 61, 37, 0.18);
+      border-radius: 8px 8px 3px 3px;
+      background:
+        linear-gradient(135deg, rgba(180, 77, 58, 0.84), rgba(223, 151, 91, 0.78)),
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.32), transparent 24%);
+      transform: perspective(120px) rotateX(20deg);
+      box-shadow: 0 12px 18px rgba(63, 37, 24, 0.15);
+    }
+.bunny-house::after{
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 34px;
+      width: 54px;
+      height: 48px;
+      transform: translateX(-50%);
+      border-radius: 26px 26px 7px 7px;
+      background: rgba(80, 56, 37, 0.16);
+      box-shadow: inset 0 0 0 1px rgba(80, 56, 37, 0.12);
+      pointer-events: none;
+    }
+.bunny-house.is-hovering{
+      border-color: rgba(11, 107, 88, 0.38);
+      box-shadow: 0 20px 38px rgba(31, 26, 18, 0.20), 0 0 0 4px rgba(86,149,113,0.13), inset 0 1px 0 rgba(255,255,255,0.88);
+    }
+.bunny-house.is-active{
+      background:
+        linear-gradient(145deg, rgba(239, 250, 240, 0.94), rgba(255, 250, 238, 0.88)),
+        radial-gradient(circle at 15% 20%, rgba(86, 149, 113, 0.20), transparent 30%),
+        radial-gradient(circle at 88% 82%, rgba(213, 169, 82, 0.22), transparent 32%);
+    }
+.bunny-house-title{
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 850;
+      margin-bottom: 8px;
+    }
+.bunny-house-status{
+      position: relative;
+      z-index: 1;
+      min-height: 18px;
+      color: #58705e;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 9px;
+    }
+.bunny-house .bunny-panel-toggle{
+      border-color: rgba(83, 61, 37, 0.18);
+      background: rgba(255, 255, 255, 0.58);
+      color: #415245;
+    }
+.bunny-house.is-collapsed{
+      width: 106px;
+      padding: 10px;
+    }
+.bunny-house.is-collapsed::before,
+    .bunny-house.is-collapsed::after,
+    .bunny-house.is-collapsed .house-subtitle,
+    .bunny-house.is-collapsed .bunny-house-status{
+      display: none;
+    }
+.bunny-house.is-collapsed .bunny-house-title{
+      margin-bottom: 0;
+    }
+.bunny-bite-word{
+      display: inline-block;
+      position: relative;
+      margin: 0 0.12em;
+      min-width: 0.6em;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+.bunny-food-char{
+      display: inline-block;
+      transform-origin: center bottom;
+      transition: opacity 0.16s ease, transform 0.16s ease, width 0.16s ease;
+    }
+.bunny-food-char.is-chomped{
+      width: 0;
+      opacity: 0;
+      transform: translateY(-0.35em) scale(0.18) rotate(-24deg);
+    }
+.bunny-bite-word.is-eaten{
+      min-width: 3.4em;
+      height: 1.05em;
+      border-radius: 999px;
+      vertical-align: -0.12em;
+      background:
+        radial-gradient(circle at 16% 35%, transparent 0 5px, rgba(255, 244, 218, 0.9) 5.5px 100%),
+        linear-gradient(120deg, rgba(255, 218, 154, 0.92), rgba(255, 248, 231, 0.98));
+      box-shadow: inset 0 0 0 1px rgba(91, 60, 29, 0.16), 0 2px 7px rgba(82, 56, 34, 0.12);
+      animation: bite-wiggle 0.5s ease-in-out infinite alternate;
+    }
+.bunny-bite-word.is-eaten::after{
+      content: "被吃掉";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -52%);
+      white-space: nowrap;
+      color: rgba(89, 59, 31, 0.72);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+@keyframes bunny-hop{
+      0%, 100% { transform: translateY(0) rotate(0); }
+      35% { transform: translateY(-14px) rotate(-4deg); }
+      68% { transform: translateY(-6px) rotate(4deg); }
+    }
+@keyframes bunny-struggle{
+      0%, 100% { transform: rotate(0deg) translateY(0); }
+      25% { transform: rotate(-7deg) translateY(-2px); }
+      75% { transform: rotate(7deg) translateY(2px); }
+    }
+@keyframes bunny-chew-body{
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      45% { transform: translateY(2px) rotate(-2deg); }
+      70% { transform: translateY(-1px) rotate(2deg); }
+    }
+@keyframes bunny-mouth-chomp{
+      0% { transform: scaleY(1) translateY(0); }
+      100% { transform: scaleY(0.48) translateY(3px); }
+    }
+@media (max-width: 860px){
+.briefing-bunny{
+        width: 110px;
+        left: calc(100vw - 138px);
+        top: calc(100vh - 164px);
+      }
+.bunny-bubble{
+        right: 56px;
+        bottom: 74px;
+        width: 220px;
+      }
+.bunny-basket{
+        right: 12px;
+        bottom: 126px;
+        transform: scale(0.94);
+        transform-origin: bottom right;
+      }
+.bunny-house{
+        left: 12px;
+        bottom: 12px;
+        transform: scale(0.94);
+        transform-origin: bottom left;
+      }
+}
+@media (max-width: 620px){
+.briefing-bunny{
+        transform: scale(0.88);
+        transform-origin: bottom right;
+      }
+.bunny-basket{
+        width: 164px;
+        bottom: 112px;
+      }
+.bunny-house{
+        width: 178px;
+        padding-left: 10px;
+        padding-right: 10px;
+      }
+.bunny-basket-title{
+        display: grid;
+        gap: 2px;
+      }
+}
+@media (max-width: 620px){
+  .bunny-basket.is-collapsed { width: 92px; bottom: 12px; }
+  .bunny-house.is-collapsed { width: 104px; bottom: 10px; }
+  .bunny-bubble { top: 150px; bottom: auto; right: 8px; width: min(182px, calc(100vw - 48px)); }
+}
+.bunny-season-accessory {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: -4px;
+  transform: translateX(-50%) rotate(-8deg);
+  color: #e5be73;
+  font: 18px/1 "Songti SC", serif;
+  text-shadow: 0 2px 8px rgba(25, 19, 12, .3);
+  pointer-events: none;
+}
+.briefing-bunny[data-season-theme="spring"] .bunny-season-accessory { color: #96cfaa; }
+.briefing-bunny[data-season-theme="summer"] .bunny-season-accessory { color: #8ad2d5; }
+.briefing-bunny[data-season-theme="autumn"] .bunny-season-accessory { color: #dfad69; }
+.briefing-bunny[data-season-theme="winter"] .bunny-season-accessory { color: #b9d7ef; }
+.briefing-bunny[data-season-theme="christmas"] .bunny-season-accessory,
+.briefing-bunny[data-season-theme="spring-festival"] .bunny-season-accessory { font-size: 21px; }
+.briefing-bunny[data-season-theme="halloween"] .bunny-season-accessory { color: #d8a46b; }

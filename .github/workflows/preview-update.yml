@@ -1,0 +1,63 @@
+name: Update immersive preview data
+
+on:
+  push:
+    branches: [preview/immersive-globe]
+    paths:
+      - ".github/workflows/preview-update.yml"
+      - "scripts/update_briefing.py"
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: "Why this preview data run is being triggered"
+        required: false
+        default: "preview refresh test"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: immersive-preview-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update-preview-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync preview branch before generating data
+        run: |
+          git fetch origin "${GITHUB_REF_NAME}"
+          git reset --hard "origin/${GITHUB_REF_NAME}"
+      - name: Generate briefing data
+        env:
+          ARK_API_KEY: ${{ secrets.ARK_API_KEY }}
+          ARK_MODEL: ${{ secrets.ARK_MODEL }}
+          DAILY_BRIEFING_TRIGGER: ${{ github.event_name }}
+          DAILY_BRIEFING_RUN_ID: ${{ github.run_id }}
+          DAILY_BRIEFING_RUN_ATTEMPT: ${{ github.run_attempt }}
+          DAILY_BRIEFING_REASON: ${{ github.event.inputs.reason || 'preview branch update' }}
+        run: python scripts/update_briefing.py
+      - name: Commit and push data only
+        run: |
+          git config user.name "daily-briefing-bot"
+          git config user.email "actions@github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No preview data changes."
+            exit 0
+          fi
+          git commit -m "Refresh immersive preview data $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+            git fetch origin "${GITHUB_REF_NAME}"
+            git rebase "origin/${GITHUB_REF_NAME}" || { git rebase --abort || true; exit 1; }
+            sleep $((attempt * 3))
+          done
+          exit 1

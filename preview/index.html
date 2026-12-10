@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN" data-news-root="../data" data-theme="winter" data-decor="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#071723">
+  <title>全球 · 市场在发生</title>
+  <link rel="stylesheet" href="./styles/app.css?v=20261210-preview3">
+  <link rel="stylesheet" href="./styles/bunny.css?v=20261210-preview3">
+</head>
+<body>
+  <a class="skip-link" href="#news-list">跳到新闻列表</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="全球资讯简报首页"><span class="wordmark-mark" aria-hidden="true">◎</span><span>全球<br>资讯</span></a>
+    <p class="masthead-note">在世界的坐标里<br>读懂资本与变化</p>
+    <div class="live-time"><span class="live-pulse" aria-hidden="true"></span><span id="beijing-clock">北京时间 —</span><span id="site-update">页面更新时间 —</span></div>
+    <nav class="masthead-nav" aria-label="主导航"><a href="#news-list">新闻索引</a><a href="#time-dial">历史回溯</a><a href="https://github.com/yz6953807-cmd/daily-global-briefing/actions/workflows/preview-update.yml" target="_blank" rel="noopener">手动更新</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="explorer" aria-labelledby="explorer-title">
+      <canvas class="environment-canvas" id="seasonal-particles" aria-hidden="true"></canvas>
+      <div class="sky-grain" aria-hidden="true"></div>
+      <div class="orbit-label orbit-label-north">全球脉动 <span id="located-count">等待可核验地点</span></div>
+      <div class="map-key" aria-label="新闻类别图例">
+        <button class="key-filter is-active" data-filter="all" aria-pressed="true"><i class="key-dot key-all"></i>全部</button>
+        <button class="key-filter" data-filter="official_raw" aria-pressed="false"><i class="key-dot key-official"></i>官方原始信息</button>
+        <button class="key-filter" data-filter="media_report" aria-pressed="false"><i class="key-dot key-media"></i>媒体报道</button>
+        <button class="key-filter" data-filter="market_view" aria-pressed="false"><i class="key-dot key-view"></i>市场观点</button>
+      </div>
+
+      <div class="globe-frame" id="globe-frame" aria-label="可拖动缩放的全球新闻地球">
+        <div id="globe-mount" role="img" aria-label="地球仪。新闻光点仅显示来源给出可验证经纬度的事件。"></div>
+        <div id="globe-fallback" class="globe-fallback" aria-hidden="true"><div class="fallback-map"></div><div class="fallback-wire fallback-wire-a"></div><div class="fallback-wire fallback-wire-b"></div><div class="fallback-pin fallback-pin-ny">纽约</div><div class="fallback-pin fallback-pin-ldn">伦敦</div><div class="fallback-pin fallback-pin-hk">香港</div><div class="fallback-pin fallback-pin-tokyo">东京</div></div>
+        <div class="globe-vignette" aria-hidden="true"></div>
+        <div class="globe-sheen" aria-hidden="true"></div>
+        <div class="hub-label hub-ny"><b>纽约</b><span>NYSE · NASDAQ</span></div>
+        <div class="hub-label hub-lon"><b>伦敦</b><span>LSE</span></div>
+        <div class="hub-label hub-hk"><b>香港</b><span>HKEX</span></div>
+        <div class="hub-label hub-tokyo"><b>东京</b><span>TSE</span></div>
+        <div class="globe-empty" id="globe-empty" hidden><span class="empty-mark">⌁</span><p>本期新闻来源未提供可核验的事件坐标。</p><small>点位和关联线只在原始数据含有地点或关系信息时出现。</small></div>
+        <div class="globe-caption"><span>地球昼夜 <i aria-hidden="true"></i> 即时</span><span>拖动旋转 · 滚轮缩放</span></div>
+      </div>
+
+      <div class="topline-story" id="topline-story" aria-live="polite">
+        <p class="topline-kicker"><span id="story-layer">全球观察</span><span id="story-time">—</span></p>
+        <h1 id="explorer-title">正在连接世界新闻……</h1>
+        <p class="topline-summary" id="story-summary">原始标题与摘要保留来源表述；缺失的发布时间会标为未知。</p>
+        <div class="topline-actions"><button class="text-action" id="read-story">展开阅读 <span aria-hidden="true">↗</span></button><button class="text-action subdued" id="random-story">随便看看 <span aria-hidden="true">⤨</span></button><a class="source-link" id="story-source" href="#news-list">打开原文</a></div>
+      </div>
+
+      <div class="explorer-controls">
+        <div class="time-instrument">
+          <label for="time-dial"><span class="instrument-label">时间回溯</span><span class="time-date" id="timeline-label">当前新闻</span></label>
+          <input id="time-dial" type="range" min="0" max="1000" value="1000" aria-label="回溯历史新闻时间">
+          <div class="time-ends"><span id="timeline-start">更早</span><span id="timeline-end">最新</span></div>
+        </div>
+        <div class="market-ring" aria-label="主要金融市场本地时间">
+          <span class="instrument-label">市场时钟 · 北京时间</span>
+          <div class="market-clocks">
+            <span><b>东京 <small>JPX</small></b><time data-market="tokyo">—</time><i data-market-state="tokyo">—</i></span><span><b>香港 <small>HKEX</small></b><time data-market="hongkong">—</time><i data-market-state="hongkong">—</i></span><span><b>伦敦 <small>LSE</small></b><time data-market="london">—</time><i data-market-state="london">—</i></span><span><b>纽约 <small>NYSE 核心</small></b><time data-market="newyork">—</time><i data-market-state="newyork">—</i></span>
+          </div>
+          <small>当地常规交易时间；不含临时休市判断</small>
+        </div>
+      </div>
+
+      <div class="edge-tools" aria-label="探索选项">
+        <button id="theme-button" type="button" aria-expanded="false" aria-controls="theme-menu">季节与节日</button>
+        <div id="theme-menu" class="theme-menu" hidden>
+          <label>场景<select id="theme-select"><option value="auto">按北京时间自动</option><option value="spring">春 · 雾青</option><option value="summer">夏 · 深海</option><option value="autumn">秋 · 铜金</option><option value="winter">冬 · 静夜</option><option value="christmas">圣诞 · 星灯</option><option value="newyear">元旦 · 微光</option><option value="spring-festival">春节 · 灯火</option><option value="lantern">元宵 · 月灯</option><option value="mid-autumn">中秋 · 月潮</option><option value="halloween">万圣 · 暮紫</option></select></label>
+          <label class="setting-row"><input id="decor-toggle" type="checkbox" checked> 环境装饰</label>
+          <label class="setting-row"><input id="sound-toggle" type="checkbox"> 交互音效</label>
+          <label class="setting-row"><input id="motion-toggle" type="checkbox"> 减少动态效果</label>
+          <label class="setting-row"><input id="lightweight-toggle" type="checkbox"> 轻量地球渲染</label>
+        </div>
+        <button id="list-jump" type="button">打开新闻索引</button>
+        <span class="feed-state" id="feed-state"><i aria-hidden="true"></i><span>正在读取来源状态</span></span>
+      </div>
+      <p class="event-legend" id="event-legend">光点：官方公告　● 媒体报道　● 市场观点　　弧线只表示来源明确记录的跨境关系</p>
+    </section>
+
+    <section class="reader" id="reader" aria-label="沉浸式文章阅读" hidden>
+      <button id="reader-close" class="reader-close" type="button" aria-label="关闭阅读">收起阅读 <span aria-hidden="true">×</span></button>
+      <div class="reader-content" id="reader-content"></div>
+    </section>
+
+    <section class="news-index" id="news-list" aria-labelledby="index-title">
+      <div class="index-heading">
+        <div><p class="section-whisper">没有地图也能找到新闻</p><h2 id="index-title">新闻索引</h2></div>
+        <p id="index-count">读取中…</p>
+      </div>
+      <div class="index-filters" role="group" aria-label="按主题筛选新闻">
+        <button data-category="all" aria-pressed="true">全部</button><button data-category="财经" aria-pressed="false">财经</button><button data-category="科技" aria-pressed="false">科技</button><button data-category="政策" aria-pressed="false">政策</button><button data-category="能源" aria-pressed="false">能源</button><button data-category="AI" aria-pressed="false">AI</button>
+        <button id="language-toggle" class="language-toggle" aria-label="切换中英文界面" aria-pressed="false">中 / EN</button>
+      </div>
+      <ol class="story-list" id="story-list" aria-live="polite"></ol>
+      <p class="index-note" id="history-note">新闻保留原始标题和原文链接。没有坐标的事件仍可从列表阅读。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span id="status-footer">新闻内容来自公开来源。发布时间未知时不以采集时间代替。</span><a href="../data/source-health.json">数据源状态</a><a href="https://github.com/yz6953807-cmd/daily-global-briefing/actions/workflows/preview-update.yml" target="_blank" rel="noopener">失败重试 / 手动更新</a></footer>
+  <template id="news-entry-template"><article class="news-entry" tabindex="-1"><div class="entry-meta"><span class="entry-layer"></span><time class="entry-time"></time><span class="entry-source"></span></div><h3 class="entry-title"></h3><p class="entry-summary"></p><div class="entry-times"></div><a class="entry-link" target="_blank" rel="noopener">查看原文 <span aria-hidden="true">↗</span></a></article></template>
+
+  <!-- 小兔原始角色 DOM 与事件由保留快照迁移，外部定位属性为 fixed，与页面变换隔离。 -->
+  <div id="bunny-mount"></div>
+  <script type="module" src="./assets/app.js?v=20261210-preview2"></script>
+</body>
+</html>

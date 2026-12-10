@@ -1,0 +1,9 @@
+Globe.gl 2.46.2
+- Bundled UMD build: globe.gl.min.js
+- License: MIT (see GLOBE-LICENSE.txt)
+- Project: https://github.com/vasturiano/globe.gl
+
+Earth texture
+- earth-blue-marble.jpg is bundled from the three-globe example assets.
+- Upstream asset: https://cdn.jsdelivr.net/npm/three-globe@2.45.0/example/img/earth-blue-marble.jpg
+- It is resized locally to 2048 px wide for static-site transfer efficiency.
