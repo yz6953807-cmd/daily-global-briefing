@@ -1,267 +1,269 @@
 {
-  "checkedAt": "2026-12-10T20:09:31+08:00",
+  "checkedAt": "2026-12-10T23:12:21+08:00",
   "timezone": "Asia/Shanghai",
   "sources": {
     "Financial Times": {
       "status": "ok",
-      "items": 10,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "items": 9,
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.ft.com/rss/home"
     },
     "WSJ Markets": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
     },
     "WSJ Technology": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.a.dj.com/rss/RSSWSJD.xml"
     },
     "CNBC Top News": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
     },
     "CNBC World News": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
     },
     "CNBC Technology": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"
     },
     "Nikkei Asia": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://asia.nikkei.com/rss/feed/nar"
     },
     "The Guardian Business": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.theguardian.com/business/rss"
     },
     "The Guardian Technology": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.theguardian.com/technology/rss"
     },
     "The Guardian Environment": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.theguardian.com/environment/rss"
     },
     "The Guardian Science": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.theguardian.com/science/rss"
     },
     "BBC Business": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
     },
     "BBC Technology": {
       "status": "ok",
       "items": 21,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
     },
     "BBC World": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
     },
     "TechCrunch": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://techcrunch.com/feed/"
     },
     "MIT Technology Review": {
       "status": "ok",
       "items": 10,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.technologyreview.com/feed/"
     },
     "The Verge": {
       "status": "ok",
       "items": 10,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.theverge.com/rss/index.xml"
     },
     "Ars Technica": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://feeds.arstechnica.com/arstechnica/index"
     },
     "OpenAI News": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://openai.com/news/rss.xml"
     },
     "Al Jazeera": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.aljazeera.com/xml/rss/all.xml"
     },
     "DW News": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://rss.dw.com/rdf/rss-en-all"
     },
     "France 24": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.france24.com/en/rss"
     },
     "Euronews": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.euronews.com/rss?level=theme&name=news"
     },
     "BLS News Releases": {
       "status": "error",
       "items": 0,
       "error": "HTTP Error 403: Forbidden",
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.bls.gov/feed/bls_latest.rss"
     },
     "BEA News Releases": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://apps.bea.gov/rss/rss.xml"
     },
     "SEC Press Releases": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.sec.gov/news/pressreleases.rss"
     },
     "HKEX News Releases": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en"
     },
     "European Commission Press Releases": {
       "status": "ok",
       "items": 10,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en"
     },
+    "White House Releases": {
+      "status": "ok",
+      "items": 24,
+      "checkedAt": "2026-12-10T23:12:21+08:00",
+      "url": "https://www.whitehouse.gov/releases/feed/"
+    },
+    "IMF SDMX Updates": {
+      "status": "ok",
+      "items": 24,
+      "checkedAt": "2026-12-10T23:12:21+08:00",
+      "url": "https://sdmxcentral.imf.org/rss.xml"
+    },
+    "PBOC": {
+      "status": "ok",
+      "items": 6,
+      "checkedAt": "2026-12-10T23:12:21+08:00",
+      "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/2986536/index.html"
+    },
     "UN News": {
-      "status": "error",
-      "items": 0,
-      "error": "not well-formed (invalid token): line 1, column 0",
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "status": "ok",
+      "items": 24,
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
     },
     "Bank of Japan": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.boj.or.jp/en/rss/whatsnew.xml"
     },
     "Federal Reserve": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml"
     },
     "ECB": {
       "status": "ok",
       "items": 15,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.ecb.europa.eu/rss/press.html"
     },
     "STAT News": {
       "status": "ok",
       "items": 20,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.statnews.com/feed/"
     },
     "NASA News": {
       "status": "ok",
       "items": 10,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://www.nasa.gov/news-release/feed/"
     },
     "arXiv AI": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://rss.arxiv.org/rss/cs.AI"
     },
     "arXiv Machine Learning": {
       "status": "ok",
       "items": 24,
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://rss.arxiv.org/rss/cs.LG"
     },
     "GDELT DOC (Bloomberg/Reuters/FT/WSJ)": {
-      "status": "empty",
+      "status": "error",
       "items": 0,
-      "byOutlet": {
-        "Bloomberg (GDELT)": 0,
-        "Reuters (GDELT)": 0,
-        "Financial Times (GDELT)": 0,
-        "WSJ (GDELT)": 0
-      },
-      "checkedAt": "2026-12-10T20:09:31+08:00",
+      "error": "HTTP Error 429: Too Many Requests",
+      "checkedAt": "2026-12-10T23:12:21+08:00",
       "url": "https://api.gdeltproject.org/api/v2/doc/doc"
     },
     "HKMA Press Releases": {
       "status": "ok",
       "items": 100,
-      "checkedAt": "2026-12-10T20:11:28+08:00",
+      "checkedAt": "2026-12-10T23:13:28+08:00",
       "url": "https://api.hkma.gov.hk/public/press-releases?lang=en&offset=0"
-    },
-    "PBOC": {
-      "status": "not_integrated",
-      "reason": "本次未核实可公开、稳定的官方 RSS/API；未使用第三方替代接口",
-      "url": "http://www.pbc.gov.cn/"
     },
     "China Ministry of Foreign Affairs": {
       "status": "not_integrated",
-      "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址",
-      "url": "https://www.mfa.gov.cn/eng/"
+      "reason": "检查官方英文新闻页未发现可确认的 RSS/Atom/API；不猜测 feed 地址",
+      "url": "https://www.mfa.gov.cn/eng/wjdt_665385/"
     },
-    "White House": {
+    "IMF News": {
       "status": "not_integrated",
-      "reason": "本次未核实可公开、稳定的官方 RSS/API；未猜测 feed 地址",
-      "url": "https://www.whitehouse.gov/"
+      "reason": "已找到 IMF 官方 RSS，但它发布的是 SDMX 数据结构/登记变更，不是新闻稿；保留原始更新流，避免当作新闻",
+      "url": "https://sdmxcentral.imf.org/rss.xml"
     },
-    "IMF": {
+    "US Treasury News": {
       "status": "not_integrated",
-      "reason": "已验证的旧 RSS 地址返回 HTTP 404；暂未找到可确认的直接订阅地址",
-      "url": "https://www.imf.org/en/Social-Hub"
-    },
-    "US Treasury": {
-      "status": "not_integrated",
-      "reason": "TreasuryDirect RSS 响应不是可解析的 RSS/Atom，不能作为有效来源",
-      "url": "https://www.treasurydirect.gov/rss/"
+      "reason": "已检查财政部官方新闻页，未找到可验证的免费新闻 RSS/API；TreasuryDirect RSS 不能解析为新闻流",
+      "url": "https://home.treasury.gov/news/press-releases"
     }
   }
 }
