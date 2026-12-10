@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T19:59:00+08:00",
-  "websiteUpdatedAt": "2026-12-10T19:59:54+08:00",
+  "generatedAt": "2026-12-10T20:09:31+08:00",
+  "websiteUpdatedAt": "2026-12-10T20:11:28+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-10",
   "report": {
@@ -136,8 +136,61 @@
         "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
-        "title_en": "3. Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+        "title_cn": "3. 原文标题（未翻译）：Trump lashes out at Fed after US interest rate hike",
+        "title_en": "3. Trump lashes out at Fed after US interest rate hike",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-10 08:39",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump lashes out at Fed after US interest rate hike",
+          "来源摘要：Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump lashes out at Fed after US interest rate hike. Publisher timestamp (Asia/Shanghai): 2026-12-10 08:39. Summary: Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+        "title_en": "4. Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -189,8 +242,8 @@
         "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "title_en": "4. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "title_cn": "5. 原文标题（未翻译）：Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "title_en": "5. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -242,8 +295,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-        "title_en": "5. Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "title_cn": "6. 原文标题（未翻译）：Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+        "title_en": "6. Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -293,59 +346,6 @@
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
         "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-        "title_en": "6. Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-10 19:49",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-          "来源摘要：Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees."
-        ],
-        "paragraphs_en": [
-          "Original headline: Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin. Publisher timestamp (Asia/Shanghai): 2026-12-10 19:49. Summary: Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
       },
       {
         "title_cn": "7. 原文标题（未翻译）：DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
@@ -401,19 +401,19 @@
         "url": "https://arxiv.org/abs/2612.14029"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-        "title_en": "8. OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+        "title_cn": "8. 原文标题（未翻译）：Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+        "title_en": "8. Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "The Verge 科技媒体",
-            "value_en": "The Verge",
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 07:19",
+            "value": "2026-12-10 18:35",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,20 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-          "来源摘要：OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]"
+          "原文标题：Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+          "来源摘要：The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives."
         ],
         "paragraphs_en": [
-          "Original headline: OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others. Publisher timestamp (Asia/Shanghai): 2026-12-10 07:19. Summary: OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+          "Original headline: Nvidia cuts Jensen Huang’s salary to $1: How will he get by?. Publisher timestamp (Asia/Shanghai): 2026-12-10 18:35. Summary: The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "The Verge 科技媒体",
-        "source_en": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T05:50+08:00",
       "published": "2026-12-10 05:50",
-      "collectedAt": "2026-12-10T19:59:07+08:00",
+      "collectedAt": "2026-12-10T20:09:37+08:00",
       "summary": "The US Federal Reserve has defied President Donald Trump and raised its key interest rate for the second time this year, to 4-4.25 percent. The central bank is facing pressure to tackle high inflation. But the administration has publicly and repeatedly called for rates to be lowered, threatening the Fed's independence. Also in the show: The European Union outlines new trade plans, described by some as a \"kill switch\", to protect domestic industries and reduce reliance on countries like China.",
       "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
     },
@@ -480,9 +480,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T18:00+08:00",
       "published": "2026-12-10 18:00",
-      "collectedAt": "2026-12-10T19:59:03+08:00",
+      "collectedAt": "2026-12-10T20:09:34+08:00",
       "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China Nvidia CEO Jensen Huang will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers attempt t…",
       "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+    },
+    {
+      "title": "Trump lashes out at Fed after US interest rate hike",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-10T08:39+08:00",
+      "published": "2026-12-10 08:39",
+      "collectedAt": "2026-12-10T20:09:37+08:00",
+      "summary": "Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.",
+      "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
@@ -493,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T13:27+08:00",
       "published": "2026-12-10 13:27",
-      "collectedAt": "2026-12-10T19:59:00+08:00",
+      "collectedAt": "2026-12-10T20:09:32+08:00",
       "summary": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
       "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
     },
@@ -506,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-09T02:58+08:00",
       "published": "2026-12-09 02:58",
-      "collectedAt": "2026-12-10T19:59:04+08:00",
+      "collectedAt": "2026-12-10T20:09:35+08:00",
       "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     },
@@ -519,22 +532,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T06:59+08:00",
       "published": "2026-12-10 06:59",
-      "collectedAt": "2026-12-10T19:59:01+08:00",
+      "collectedAt": "2026-12-10T20:09:33+08:00",
       "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
       "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
-    },
-    {
-      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T19:49+08:00",
-      "published": "2026-12-10 19:49",
-      "collectedAt": "2026-12-10T19:59:06+08:00",
-      "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
     },
     {
       "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
@@ -545,9 +545,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T13:00+08:00",
       "published": "2026-12-10 13:00",
-      "collectedAt": "2026-12-10T19:59:28+08:00",
+      "collectedAt": "2026-12-10T20:09:49+08:00",
       "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and…",
       "url": "https://arxiv.org/abs/2612.14029"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-10T18:35+08:00",
+      "published": "2026-12-10 18:35",
+      "collectedAt": "2026-12-10T20:09:37+08:00",
+      "summary": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss"
     },
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -558,22 +571,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T07:19+08:00",
       "published": "2026-12-10 07:19",
-      "collectedAt": "2026-12-10T19:59:05+08:00",
+      "collectedAt": "2026-12-10T20:09:36+08:00",
       "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-    },
-    {
-      "title": "Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
-      "source": "Euronews",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T19:04+08:00",
-      "published": "2026-12-10 19:04",
-      "collectedAt": "2026-12-10T19:59:08+08:00",
-      "summary": "UN Libya envoy Hanna Tetteh told Euronews that November's drone attacks on two ships off Benghazi created tensions that the UN has so far contained, but she remained unsure it could do so again. She also said the UN is working to treat Libya's rival governments equally.",
-      "url": "https://www.euronews.com/2026/12/10/russias-war-in-ukraine-may-spill-into-libya-again-un-envoy-tells-euronews"
     },
     {
       "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
@@ -584,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T06:19+08:00",
       "published": "2026-12-10 06:19",
-      "collectedAt": "2026-12-10T19:59:05+08:00",
+      "collectedAt": "2026-12-10T20:09:36+08:00",
       "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
       "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
     },
@@ -597,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-09T02:00+08:00",
       "published": "2026-12-09 02:00",
-      "collectedAt": "2026-12-10T19:59:06+08:00",
+      "collectedAt": "2026-12-10T20:09:36+08:00",
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-10T19:59:54+08:00",
+      "collectedAt": "2026-12-10T20:11:28+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     }
