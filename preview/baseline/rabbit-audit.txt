@@ -1,0 +1,17 @@
+Baseline page SHA256: f3d549b1e83f40d7593c92d1240d3c40b6d8a9e79ee939c0e2cad62e2f800a3e
+Full original page: index-before-redesign.html
+Complete original inline JavaScript: rabbit-script-before-redesign.js.txt
+
+Protected component inventory
+- CSS character drawing in original HTML: body, ears, head/face, eyes/brows/cheeks/mouth, tie, paws, shadow; lured, dragged, fed, hungry, eating, hopping and in-house animation states.
+- Floating snark bubble with chat/open-link actions.
+- Food basket, carrot/alfalfa stock, browse progress, rewards and collapsed state.
+- Quiet house: drag in/out, 2 minute countdown, persisted remaining time.
+- Pointer/touch drag, pointer capture, double-click/keyboard controls, carrot cursor lure mode.
+- Chat panel, context lookup, optional Doubao proxy URL, Wiki/API lookup, links and local briefing snippets.
+- Text eating: collect eligible text nodes, animate characters away, timed restoration and restore action.
+- Local/session storage: visits, last visit, food, fed time, house time, panel states, chat config, link counts, active seconds.
+- Snark collections: default, drag, absent, lure, bite, restore, carrot-on/off, knowledge, reward, feed and hungry.
+- Timers: bubble hide, food reward, fed animation, house countdown/release, random hop, five-minute award, hunger check, text bite scheduling and restoration.
+
+All source remains verbatim in the baseline page/script. Compare selectors, markup, named listeners, persistent keys, timers and all interaction states against this baseline when migrating.
