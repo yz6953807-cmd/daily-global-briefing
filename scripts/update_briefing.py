@@ -38,15 +38,9 @@ RECENT_DATES = {TODAY, TODAY - timedelta(days=1)}
 MAX_ARTICLES = 8
 MAX_SOURCE_ITEMS = 2
 MAX_GROUP_ITEMS = 4
-SEC_ISSUERS = [
-    ("0000320193", "AAPL"), ("0000789019", "MSFT"), ("0001045810", "NVDA"),
-    ("0001018724", "AMZN"), ("0001652044", "GOOG"), ("0001326801", "META"),
-    ("0001318605", "TSLA"), ("0000019617", "JPM"), ("0000034088", "XOM"),
-    ("0000059478", "LLY"), ("0001067983", "BRK"), ("0001730168", "AVGO"),
-]
-SEC_IMPACT_FORMS = {"8-K", "6-K", "10-K", "10-Q", "S-1", "S-3", "F-1", "F-3", "SC 13D", "SC 13D/A", "SC 13G", "SC 13G/A", "DEF 14A"}
 SOURCE_STATES: dict[str, dict[str, object]] = {}
 NOT_INTEGRATED_SOURCES = {
+    "SEC EDGAR Filings": {"status": "not_integrated", "reason": "SEC Atom 與 data.sec.gov submissions API 在 GitHub Actions runner 均返回 HTTP 403；已停用反复失败的请求。SEC 新闻稿 RSS 仍可用", "url": "https://data.sec.gov/submissions/CIK##########.json"},
     "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "检查官方英文新闻页未发现可确认的 RSS/Atom/API；不猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/wjdt_665385/"},
     "IMF News": {"status": "not_integrated", "reason": "已找到 IMF 官方 RSS，但它发布的是 SDMX 数据结构/登记变更，不是新闻稿；保留原始更新流，避免当作新闻", "url": "https://sdmxcentral.imf.org/rss.xml"},
     "US Treasury News": {"status": "not_integrated", "reason": "已检查财政部官方新闻页，未找到可验证的免费新闻 RSS/API；TreasuryDirect RSS 不能解析为新闻流", "url": "https://home.treasury.gov/news/press-releases"},
@@ -215,7 +209,6 @@ SOURCE_CN = {
     "France 24": "法国 24",
     "Euronews": "欧洲新闻台",
     "SEC Press Releases": "美国证券交易委员会",
-    "SEC EDGAR Filings": "SEC EDGAR 公司申报",
     "UN News": "联合国新闻",
     "Federal Reserve": "美联储",
     "ECB": "欧洲央行",
@@ -263,7 +256,6 @@ SOURCE_GROUP = {
     "Ars Technica": "tech-media",
     "OpenAI News": "official-institutions",
     "SEC Press Releases": "official-institutions",
-    "SEC EDGAR Filings": "official-institutions",
     "UN News": "official-institutions",
     "Federal Reserve": "official-institutions",
     "ECB": "official-institutions",
@@ -443,7 +435,7 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
 
 
 OFFICIAL_SOURCES = {
-    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases", "SEC EDGAR Filings",
+    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases",
     "UN News", "ECB", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
     "White House Releases", "IMF SDMX Updates", "PBOC",
 }
@@ -510,79 +502,19 @@ def collect_hkma() -> list[FeedItem]:
         for row in rows:
             title = clean_text(str(row.get("title", "")), 180)
             link = str(row.get("link", ""))
-            published = parse_date(str(row.get("date", "")))
-            if published and published.hour == 0 and published.minute == 0 and len(str(row.get("date", ""))) == 10:
-                # HKMA provides a date only; retain midnight as date precision in the source record.
-                pass
+            raw_date = str(row.get("date", "")).strip()
+            published_date = raw_date if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw_date) else None
+            published = parse_date(raw_date) if not published_date else None
             if title and link:
                 if link.startswith("/"):
                     link = "https://www.hkma.gov.hk" + link
-                items.append(FeedItem(title, link, "HKMA Press Releases", "财经", "", published, source_type="official", event_location=parse_json_event_location(row), collected_at=datetime.now(TZ)))
+                items.append(FeedItem(title, link, "HKMA Press Releases", "财经", "", published, source_type="official", published_date=published_date, event_location=parse_json_event_location(row), collected_at=datetime.now(TZ)))
         SOURCE_STATES["HKMA Press Releases"] = {"status": "ok", "items": len(items), "checkedAt": datetime.now(TZ).isoformat(timespec="seconds"), "url": url}
         return items
     except Exception as exc:
         SOURCE_STATES["HKMA Press Releases"] = {"status": "error", "items": 0, "error": str(exc)[:300], "checkedAt": datetime.now(TZ).isoformat(timespec="seconds"), "url": url}
         log(f"HKMA API failed: {exc}")
         return []
-
-
-def collect_sec_edgar() -> list[FeedItem]:
-    """Read recent filing metadata from the SEC's free submissions JSON API."""
-    result: list[FeedItem] = []
-    failed: list[str] = []
-    checked = 0
-    for cik, ticker in SEC_ISSUERS:
-        url = f"https://data.sec.gov/submissions/CIK{cik}.json"
-        try:
-            payload = json.loads(fetch_url(url, timeout=20))
-            checked += 1
-            recent = payload.get("filings", {}).get("recent", {})
-            company = clean_text(payload.get("name", ticker), 100)
-            forms = recent.get("form", [])
-            for index, form in enumerate(forms[:80]):
-                if form not in SEC_IMPACT_FORMS:
-                    continue
-                filing_date = recent.get("filingDate", [""])[index]
-                if not filing_date:
-                    continue
-                try:
-                    if date.fromisoformat(filing_date) not in RECENT_DATES:
-                        continue
-                except ValueError:
-                    continue
-                accession = recent.get("accessionNumber", [""])[index]
-                primary_document = recent.get("primaryDocument", [""])[index]
-                if not accession or not primary_document:
-                    continue
-                accession_path = accession.replace("-", "")
-                link = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession_path}/{primary_document}"
-                accepted = recent.get("acceptanceDateTime", [""])[index]
-                published = parse_date(accepted)
-                description = clean_text(recent.get("primaryDocDescription", [""])[index], 240)
-                title = f"{ticker}: Form {form} filing" + (f" — {description}" if description else "")
-                result.append(FeedItem(
-                    title=clean_text(title, 180), link=link, source="SEC EDGAR Filings",
-                    category="财经", summary=description, published=published,
-                    source_type="official", published_date=filing_date,
-                    collected_at=datetime.now(TZ),
-                ))
-                if sum(item.source == "SEC EDGAR Filings" and item.title.startswith(ticker + ":") for item in result) >= 2:
-                    break
-        except Exception as exc:
-            failed.append(ticker)
-            log(f"SEC EDGAR API failed: {ticker}: {exc}")
-        time.sleep(0.15)
-
-    SOURCE_STATES["SEC EDGAR Filings"] = {
-        "status": "ok" if checked == len(SEC_ISSUERS) else ("partial" if checked else "error"),
-        "items": len(result),
-        "checkedCompanies": checked,
-        "totalCompanies": len(SEC_ISSUERS),
-        "failedCompanies": failed,
-        "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
-        "url": "https://data.sec.gov/submissions/CIK##########.json",
-    }
-    return result
 
 
 def infer_categories(item: FeedItem) -> list[str]:
@@ -710,7 +642,6 @@ def collect_items() -> list[FeedItem]:
     for source, url, category in FEEDS:
         all_items.extend(parse_feed(source, url, category))
         time.sleep(0.2)
-    all_items.extend(collect_sec_edgar())
     all_items.extend(collect_gdelt())
     all_items.extend(collect_hkma())
 
