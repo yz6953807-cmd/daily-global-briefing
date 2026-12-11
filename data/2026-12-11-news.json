@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T14:59:45+08:00",
-  "websiteUpdatedAt": "2026-12-11T15:01:11+08:00",
+  "generatedAt": "2026-12-11T18:21:36+08:00",
+  "websiteUpdatedAt": "2026-12-11T18:23:31+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-11",
   "report": {
@@ -174,10 +174,10 @@
         ],
         "paragraphs_cn": [
           "原文标题：Israel's economy poised for post-Netanyahu era",
-          "来源摘要：Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced."
+          "来源摘要：Israel's economy is set for a fresh chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show: Nvidia CEO Jensen Huang apologises for his \"poor judgement about security\" in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced."
         ],
         "paragraphs_en": [
-          "Original headline: Israel's economy poised for post-Netanyahu era. Publisher timestamp (Asia/Shanghai): 2026-12-11 05:43. Summary: Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
+          "Original headline: Israel's economy poised for post-Netanyahu era. Publisher timestamp (Asia/Shanghai): 2026-12-11 05:43. Summary: Israel's economy is set for a fresh chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show: Nvidia CEO Jensen Huang apologises for his \"poor judgement about security\" in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -466,8 +466,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-10T06:49+08:00",
+      "publishedDate": "2026-12-10",
+      "publishedPrecision": "minute",
       "published": "2026-12-10 06:49",
-      "collectedAt": "2026-12-11T14:59:48+08:00",
+      "collectedAt": "2026-12-11T18:21:39+08:00",
       "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
@@ -479,8 +481,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T01:31+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 01:31",
-      "collectedAt": "2026-12-11T14:59:47+08:00",
+      "collectedAt": "2026-12-11T18:21:38+08:00",
       "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
       "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
     },
@@ -492,9 +496,11 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T05:43+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 05:43",
-      "collectedAt": "2026-12-11T14:59:53+08:00",
-      "summary": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
+      "collectedAt": "2026-12-11T18:21:43+08:00",
+      "summary": "Israel's economy is set for a fresh chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show: Nvidia CEO Jensen Huang apologises for his \"poor judgement about security\" in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
       "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
     },
     {
@@ -505,8 +511,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T04:11+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 04:11",
-      "collectedAt": "2026-12-11T14:59:54+08:00",
+      "collectedAt": "2026-12-11T18:21:43+08:00",
       "summary": "Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
       "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
     },
@@ -518,8 +526,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T10:42+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 10:42",
-      "collectedAt": "2026-12-11T14:59:49+08:00",
+      "collectedAt": "2026-12-11T18:21:40+08:00",
       "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
     },
@@ -531,8 +541,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T05:09+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 05:09",
-      "collectedAt": "2026-12-11T14:59:50+08:00",
+      "collectedAt": "2026-12-11T18:21:41+08:00",
       "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
       "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
     },
@@ -544,8 +556,10 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T13:00+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 13:00",
-      "collectedAt": "2026-12-11T15:00:51+08:00",
+      "collectedAt": "2026-12-11T18:22:03+08:00",
       "summary": "arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call True first of 32 for 1…",
       "url": "https://arxiv.org/abs/2612.15723"
     },
@@ -557,36 +571,27 @@
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-11T05:28+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 05:28",
-      "collectedAt": "2026-12-11T14:59:51+08:00",
+      "collectedAt": "2026-12-11T18:21:41+08:00",
       "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     },
     {
-      "title": "Japan plots tax breaks to kick-start corporate consolidation",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · AI",
+      "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-11T14:12+08:00",
-      "published": "2026-12-11 14:12",
-      "collectedAt": "2026-12-11T14:59:46+08:00",
-      "summary": "Move would defer bulk of charges on disposals if those gains are used to make acquisitions",
-      "url": "https://www.ft.com/content/26cd8f63-df47-4e14-81ea-c8e979149bd9?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-      "source": "Ars Technica",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T23:00+08:00",
-      "published": "2026-12-10 23:00",
-      "collectedAt": "2026-12-11T14:59:51+08:00",
-      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+      "publishedAt": "2026-12-11T15:59+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
+      "published": "2026-12-11 15:59",
+      "collectedAt": "2026-12-11T18:21:42+08:00",
+      "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -596,10 +601,27 @@
       "layer": "official_raw",
       "eventTime": null,
       "publishedAt": null,
+      "publishedDate": null,
+      "publishedPrecision": "unknown",
       "published": "未知",
-      "collectedAt": "2026-12-11T15:01:11+08:00",
+      "collectedAt": "2026-12-11T18:23:31+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "source": "Ars Technica",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-10T23:00+08:00",
+      "publishedDate": "2026-12-10",
+      "publishedPrecision": "minute",
+      "published": "2026-12-10 23:00",
+      "collectedAt": "2026-12-11T18:21:41+08:00",
+      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
     },
     {
       "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
@@ -609,8 +631,10 @@
       "layer": "official_raw",
       "eventTime": null,
       "publishedAt": "2026-12-11T04:41+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
       "published": "2026-12-11 04:41",
-      "collectedAt": "2026-12-11T15:00:26+08:00",
+      "collectedAt": "2026-12-11T18:21:54+08:00",
       "summary": "President Donald J. Trump’s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled — just as President Trump promised. Here’s what you need to know: The post Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief appeared first on The White House .",
       "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/"
     }
