@@ -1,0 +1,222 @@
+{
+  "timezone": "Asia/Shanghai",
+  "updatedAt": "2026-12-11T20:32:10+08:00",
+  "entries": [
+    {
+      "date": "2026-06-25",
+      "generatedAt": "2026-06-25T11:11:18+08:00",
+      "judgmentAvailable": false,
+      "outlook": {},
+      "evidence": [
+        {
+          "title": "Exploit last North Sea oil and gas or risk mass job losses, Andy Burnham urged",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/jun/24/exploit-last-north-sea-oil-gas-or-risk-mass-job-losses-andy-burham-urged"
+        },
+        {
+          "title": "Nvidia's Huang calls black market data centers made of smuggled parts a 'dead end'",
+          "source": "CNBC World News",
+          "url": "https://www.cnbc.com/2026/06/24/nvidia-huang-data-center-smuggled-chips.html"
+        },
+        {
+          "title": "Google is finally opening the Play Store to outside payments",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/956296/google-play-app-store-alternative-billing-fee-antitrust"
+        },
+        {
+          "title": "Trump says NATO allies ‘let down’ US by not backing Iran war",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/europe/20260624-trump-nato-allies-let-down-us-not-backing-iran-war"
+        },
+        {
+          "title": "Reinforcement Learning Towards Broadly and Persistently Beneficial Models",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2606.24014"
+        },
+        {
+          "title": "Micron posts 15-fold profit surge as AI companies clamour for chips",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/9b739203-3274-43f1-b61e-c1905061d32a"
+        },
+        {
+          "title": "Oracle’s 21,000 layoffs help drive its debt-fueled AI investments",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/06/oracles-21000-layoffs-help-drive-its-debt-fueled-ai-investments/"
+        },
+        {
+          "title": "Europe is pushing back on Washington’s chip war",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/06/24/europe-is-pushing-back-on-washingtons-chip-war/"
+        }
+      ],
+      "assumptions": [],
+      "validation": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": []
+    },
+    {
+      "date": "2026-06-26",
+      "generatedAt": "2026-06-26T10:11:29+08:00",
+      "judgmentAvailable": false,
+      "outlook": {},
+      "evidence": [
+        {
+          "title": "Oil price falls to pre-Iran war levels as more tankers exit strait of Hormuz",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/jun/25/oil-price-falls-pre-iran-war-levels-more-tankers-exit-strait-of-hormuz"
+        },
+        {
+          "title": "Warning over power bank fire risk on flights as summer holidays begin",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cly716qd146o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "SK Hynix surges 12% after Micron earnings; blockbuster Nasdaq listing",
+          "source": "CNBC World News",
+          "url": "https://www.cnbc.com/2026/06/25/chip-tech-stocks-sk-hynix-nasdaq-adr-listing-29-billion-ai-investment.html"
+        },
+        {
+          "title": "Competition intensifies for Anthropic and OpenAI ahead of IPOs",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/8c02de04-5516-405b-941d-289e586d8eb8"
+        },
+        {
+          "title": "Piero Cipollone: Central bank money for the digital era",
+          "source": "ECB",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp260625~db26a75179.en.pdf"
+        },
+        {
+          "title": "The Download: Europe’s heat wave hits the grid, and IBM’s chip targets Moore’s Law",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/06/25/1139738/the-download-europe-heat-wave-ibm-chip-moores-law/"
+        },
+        {
+          "title": "The Hitchhiker's Guide to Agentic AI: From Foundations to Systems",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2606.24937"
+        },
+        {
+          "title": "US Supreme Court sides with Bayer, blocking thousands of Roundup cancer lawsuits",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/americas/20260625-supreme-court-bayer-roundup-cancer-lawsuits"
+        }
+      ],
+      "assumptions": [],
+      "validation": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": []
+    },
+    {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T23:12:21+08:00",
+      "judgmentAvailable": false,
+      "outlook": {},
+      "evidence": [
+        {
+          "title": "Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
+        },
+        {
+          "title": "Jensen Huang to testify before House intelligence committee",
+          "source": "The Guardian Technology",
+          "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+        },
+        {
+          "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html"
+        },
+        {
+          "title": "Trump lashes out at Fed after US interest rate hike",
+          "source": "DW News",
+          "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+        },
+        {
+          "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+        },
+        {
+          "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+          "source": "arXiv AI",
+          "url": "https://arxiv.org/abs/2612.14029"
+        }
+      ],
+      "assumptions": [],
+      "validation": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": []
+    },
+    {
+      "date": "2026-12-11",
+      "generatedAt": "2026-12-11T18:27:19+08:00",
+      "judgmentAvailable": false,
+      "outlook": {},
+      "evidence": [
+        {
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+        },
+        {
+          "title": "Nvidia’s China problem: A map through the indictments",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        },
+        {
+          "title": "Israel's economy poised for post-Netanyahu era",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+        },
+        {
+          "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+        },
+        {
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+        },
+        {
+          "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.15723"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ],
+      "assumptions": [],
+      "validation": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": []
+    }
+  ]
+}

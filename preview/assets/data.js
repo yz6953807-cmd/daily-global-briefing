@@ -6,11 +6,12 @@ const getJson = async (path) => {
 };
 
 export async function loadBriefing() {
-  const [latest, status, health, index] = await Promise.all([
+  const [latest, status, health, index, outlookArchive] = await Promise.all([
     getJson("latest-news.json"),
     getJson("status.json").catch(() => null),
     getJson("source-health.json").catch(() => null),
-    getJson("archive-index.json").catch(() => ({ dates: [] }))
+    getJson("archive-index.json").catch(() => ({ dates: [] })),
+    getJson("outlook-archive.json").catch(() => ({ entries: [] }))
   ]);
   const dates = [...new Set([latest.date, ...(index.dates || [])].filter(Boolean))].sort();
   const past = await Promise.all(dates.filter(date => date !== latest.date).map(date => getJson(`${date}-news.json`).catch(() => null)));
@@ -24,7 +25,7 @@ export async function loadBriefing() {
     }
   }
   const items = [...byKey.values()].sort((a, b) => (b.publishedAt || b.collectedAt || "").localeCompare(a.publishedAt || a.collectedAt || ""));
-  return { latest, status, health, dates, items };
+  return { latest, status, health, dates, items, outlookArchive: outlookArchive.entries || [] };
 }
 
 export function getBeijingNow() {

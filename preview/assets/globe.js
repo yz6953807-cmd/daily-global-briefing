@@ -1,12 +1,8 @@
-const hubs = [
-  { lat: 40.7128, lng: -74.006, name: "纽约 · NYSE / NASDAQ" },
-  { lat: 51.5072, lng: -0.1276, name: "伦敦 · LSE" },
-  { lat: 22.3193, lng: 114.1694, name: "香港 · HKEX" },
-  { lat: 35.6762, lng: 139.6503, name: "东京 · TSE" }
-];
+import { MARKET_HUBS } from "./geo.js?v=20261211-preview2";
 
 const colorFor = layer => layer === "official_raw" ? "#82c9b1" : layer === "market_view" ? "#dbb66f" : "#78c2ce";
 const coords = item => item.eventLocation && Number.isFinite(Number(item.eventLocation.lat)) && Number.isFinite(Number(item.eventLocation.lng)) ? item.eventLocation : null;
+const hubs = MARKET_HUBS.map(hub => ({ ...hub, isReference: true }));
 
 function appendScript() {
   return new Promise((resolve, reject) => {
@@ -30,6 +26,25 @@ export async function createGlobe(onSelect) {
   let fallbackDrag = null;
   let currentItems = [];
   let currentFilter = "all";
+  let currentMode = "events";
+
+  function visibleRecords(items = currentItems, mode = currentMode) {
+    if (mode === "markets") {
+      const related = items.flatMap(item => (item.geo?.related || []).filter(location => ["finance", "exchange", "institution"].includes(location.kind)).map(location => ({ ...item, eventLocation: location, placeRelation: location.relation })));
+      return [...hubs, ...related];
+    }
+    if (mode === "capital") {
+      return items.flatMap(item => (item.connections || []).flatMap(connection => [
+        connection.from && { ...item, eventLocation: connection.from, placeRelation: "flow" },
+        connection.to && { ...item, eventLocation: connection.to, placeRelation: "flow" }
+      ].filter(Boolean)));
+    }
+    if (mode === "history") return items.flatMap(item => (item.geo?.events || []).map(location => ({ ...item, eventLocation: location, placeRelation: "event" })));
+    return items.flatMap(item => [
+      ...(item.geo?.events || []).map(location => ({ ...item, eventLocation: location, placeRelation: "event" })),
+      ...(item.geo?.related || []).map(location => ({ ...item, eventLocation: location, placeRelation: location.relation }))
+    ]);
+  }
 
   function drawFallback(items = currentItems, filter = currentFilter) {
     fallback.replaceChildren();
@@ -41,7 +56,7 @@ export async function createGlobe(onSelect) {
     map.style.transform = `translateX(${fallbackRotation}px) scale(${fallbackScale})`;
     fallback.appendChild(map);
     const size = fallback.getBoundingClientRect().width;
-    const layerItems = items.filter(item => filter === "all" || item.layer === filter);
+    const layerItems = visibleRecords(items).filter(item => item.isReference || filter === "all" || item.layer === filter);
     for (const item of layerItems) {
       const point = coords(item);
       if (!point) continue;
@@ -54,10 +69,11 @@ export async function createGlobe(onSelect) {
       dot.className = "fallback-event-point";
       dot.style.left = `${x * 100}%`;
       dot.style.top = `${y * 100}%`;
-      dot.style.setProperty("--point-color", colorFor(item.layer));
-      dot.title = `${item.title} · ${point.name || "来源坐标"}`;
-      dot.setAttribute("aria-label", `打开新闻：${item.title}`);
-      dot.addEventListener("click", () => onSelect(item));
+      dot.style.setProperty("--point-color", item.isReference ? "#d4bd82" : colorFor(item.layer));
+      dot.classList.toggle("is-reference", Boolean(item.isReference));
+      dot.title = item.isReference ? item.name : `${item.title} · ${point.name || "地点"} · ${item.placeRelation === "event" ? "事件地点" : "关联地区"}`;
+      dot.setAttribute("aria-label", item.isReference ? item.name : `打开新闻：${item.title}，${point.name}`);
+      dot.addEventListener("click", () => { if (!item.isReference) onSelect(item); });
       fallback.appendChild(dot);
     }
   }
@@ -87,17 +103,19 @@ export async function createGlobe(onSelect) {
     return { setData, setLightweight, isLightweight: () => lightweight, focus: () => {}, destroy: () => {} };
   }
 
-  function setData(items = [], filter = "all") {
+  function setData(items = [], filter = "all", mode = currentMode) {
     currentItems = items;
     currentFilter = filter;
-    const points = items.filter(item => coords(item) && (filter === "all" || item.layer === filter));
-    document.getElementById("globe-empty").hidden = points.length !== 0;
+    currentMode = mode;
+    const points = visibleRecords(items, mode).filter(item => coords(item) && (item.isReference || filter === "all" || item.layer === filter));
     if (lightweight || !globe) return drawFallback(items, filter);
     globe.pointsData(points).pointLat(item => Number(item.eventLocation.lat)).pointLng(item => Number(item.eventLocation.lng))
-      .pointAltitude(.026).pointRadius(item => item.layer === "official_raw" ? .16 : .12)
-      .pointColor(item => colorFor(item.layer)).pointLabel(item => `<strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(item.eventLocation.name || "来源提供的地点")}`);
+      .pointAltitude(item => item.isReference ? .012 : .028).pointRadius(item => item.isReference ? .09 : item.placeRelation === "event" ? .17 : .12)
+      .pointColor(item => item.isReference ? "#d4bd82" : colorFor(item.layer)).pointLabel(item => item.isReference ? `<strong>${escapeHtml(item.name)}</strong><br>金融市场参考节点` : `<strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(item.eventLocation.name || "地点")} · ${item.placeRelation === "event" ? "事件发生地" : "关联地区 / 机构"}`)
+      .onPointClick(item => { if (!item.isReference) onSelect(item); });
     const arcs = [];
     for (const item of points) {
+      if (mode !== "capital") continue;
       for (const connection of item.connections || []) {
         const from = connection.from;
         const to = connection.to;
@@ -162,7 +180,11 @@ export async function createGlobe(onSelect) {
   } catch (error) {
     document.body.dataset.globeMode = "fallback";
     document.body.dataset.globeError = error?.stack || String(error);
-    document.getElementById("feed-state").classList.toggle("is-error", error.message !== "low-resource display mode");
+    if (error.message !== "low-resource display mode") {
+      document.querySelector(".data-status-light")?.classList.add("is-error");
+      document.getElementById("data-status-short").textContent = "地球渲染已切换轻量模式";
+      document.getElementById("status-footer").textContent = `地球渲染状态：${error.message}。已切换到轻量地球。`;
+    }
     return installFallback();
   }
 }
@@ -170,5 +192,5 @@ export async function createGlobe(onSelect) {
 function escapeHtml(text) {
   return String(text || "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 }
-import { applyDaylight } from "./daynight.js";
+import { applyDaylight } from "./daynight.js?v=20261211-preview2";
 

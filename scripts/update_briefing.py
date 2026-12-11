@@ -727,6 +727,22 @@ def ask_ark(items: list[FeedItem]) -> dict | None:
         "required_json_schema": {
             "summary_cn": "一句今日主线，70-120字",
             "summary_en": "English daily thesis, 45-80 words",
+            "investmentOutlook": {
+                "available": "仅在新闻证据与市场数据足以支持时为 true；信息不足则 false",
+                "conclusion": "不强行给方向，可留空",
+                "macroEnvironment": "宏观环境判断；证据不足留空",
+                "marketExpectations": "市场预期及已观察到的定价；没有数据则留空",
+                "capitalFlows": "已报道的资本流向；不得由新闻推测",
+                "industryOpportunities": "有明确证据的行业变化；不作买入建议",
+                "earningsValuation": "企业盈利与估值传导；缺少财务证据则留空",
+                "risks": "有来源支撑的风险",
+                "shortTerm": "短期观察条件",
+                "mediumTerm": "中期观察条件",
+                "longTerm": "长期观察条件",
+                "assumptions": ["明确标注的假设"],
+                "evidence": [{"title": "必须来自所选新闻", "source": "来源", "url": "原始链接"}],
+                "validation": {"status": "待验证", "evidence": []}
+            },
             "metrics": [{"value": "短数字", "cn": "中文解释", "en": "English explanation"}],
             "articles": [
                 {
@@ -749,6 +765,7 @@ def ask_ark(items: list[FeedItem]) -> dict | None:
             "footnote_cn": "来源与不确定性说明",
             "footnote_en": "Source and caveat note",
         },
+        "investment_outlook_rule": "如果缺少正式市场定价/财务数据或新闻证据不能支持因果判断，investmentOutlook.available 必须为 false，方向性字段留空。记录宏观、市场预期、资本流、行业机会、盈利估值、风险和短中长期观察时都要附来源证据；不得把常识性推断包装成事实。",
         "items": item_payload(items),
     }
 
@@ -827,7 +844,9 @@ def topic_key(item: FeedItem) -> str:
 
 
 def fallback_cn_title(index: int, item: FeedItem, categories: list[str]) -> str:
-    return f"{index}. 原文标题（未翻译）：{item.title}"
+    # Without a model, keep the publisher's headline intact. Do not fabricate
+    # a Chinese headline or decorate the source title with a warning label.
+    return item.title
     text = f"{item.title} {item.summary}".lower()
     cases = [
         (["ai stock sell-off", "ai stock sell off"], "AI 科技股抛售扩散，市场重新审视算力投资回报"),
@@ -989,7 +1008,7 @@ def fallback_report(items: list[FeedItem]) -> dict:
         published = item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M") if item.published else "未知"
         summary = item.summary or "来源未提供摘要；请打开原文核对。"
         title_cn = fallback_cn_title(index, item, cats)
-        title_en = f"{index}. {item.title}"
+        title_en = item.title
         source_cn = source_cn_name(item.source)
         articles.append(
             {
@@ -1044,6 +1063,17 @@ def fallback_report(items: list[FeedItem]) -> dict:
             {"value": "原始链接", "cn": "逐条可追溯", "en": "source traceability"},
         ],
         "articles": articles,
+        "investmentOutlook": {
+            "available": False,
+            "conclusion": "",
+            "macroEnvironment": "", "marketExpectations": "", "capitalFlows": "",
+            "industryOpportunities": "", "earningsValuation": "", "risks": "",
+            "shortTerm": "", "mediumTerm": "", "longTerm": "",
+            "assumptions": [],
+            "evidence": [{"title": article["title_en"], "source": article["source_en"], "url": article["url"]} for article in articles],
+            "validation": {"status": "未形成方向性判断", "evidence": []},
+            "revisions": [],
+        },
         "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
         "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown.",
     }
@@ -1051,6 +1081,33 @@ def fallback_report(items: list[FeedItem]) -> dict:
 
 def safe_list(value: list, minimum: int, fallback: list) -> list:
     return value if isinstance(value, list) and len(value) >= minimum else fallback
+
+
+def normalize_investment_outlook(value: object, articles: list[dict], items: list[FeedItem]) -> dict:
+    keys = (
+        "conclusion", "macroEnvironment", "marketExpectations", "capitalFlows", "industryOpportunities",
+        "earningsValuation", "risks", "shortTerm", "mediumTerm", "longTerm",
+    )
+    raw = value if isinstance(value, dict) else {}
+    normalized = {key: clean_text(raw.get(key, ""), 900) for key in keys}
+    valid_urls = {item.link for item in items}
+    evidence = raw.get("evidence") if isinstance(raw.get("evidence"), list) else []
+    evidence = [entry for entry in evidence if isinstance(entry, dict) and entry.get("url") in valid_urls]
+    if not evidence:
+        evidence = [{"title": article.get("title_en") or article.get("title_cn") or "Source item", "source": article.get("source_en") or article.get("source") or "Public source", "url": article.get("url", "")} for article in articles if article.get("url") in valid_urls]
+    assumptions = raw.get("assumptions") if isinstance(raw.get("assumptions"), list) else []
+    normalized["assumptions"] = [clean_text(value, 400) for value in assumptions[:8] if clean_text(value, 400)]
+    normalized["evidence"] = evidence[:12]
+    available = raw.get("available") is True and bool(evidence) and any(normalized[key] for key in keys)
+    normalized["available"] = available
+    normalized["validation"] = raw.get("validation") if isinstance(raw.get("validation"), dict) else {"status": "待后续数据验证", "evidence": []}
+    normalized["revisions"] = raw.get("revisions") if isinstance(raw.get("revisions"), list) else []
+    if not available:
+        normalized["conclusion"] = ""
+        for key in keys[1:]:
+            normalized[key] = ""
+        normalized["validation"] = {"status": "未形成方向性判断", "evidence": []}
+    return normalized
 
 
 def normalize_report(report: dict, items: list[FeedItem]) -> dict:
@@ -1088,6 +1145,7 @@ def normalize_report(report: dict, items: list[FeedItem]) -> dict:
         article["source_en"] = raw_source
         article["source"] = str(article.get("source_cn") or source_cn_name(raw_source))
         article["url"] = matched_item.link if matched_item else str(article.get("url") or "https://yz6953807-cmd.github.io/daily-global-briefing/")
+    report["investmentOutlook"] = normalize_investment_outlook(report.get("investmentOutlook"), report["articles"], items)
     return report
 
 
@@ -1106,6 +1164,63 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
     serialized = json.dumps(payload, ensure_ascii=False, indent=2)
     (data_dir / "latest-news.json").write_text(serialized, encoding="utf-8")
     (data_dir / f"{DATE_STR}-news.json").write_text(serialized, encoding="utf-8")
+
+    outlook_path = data_dir / "outlook-archive.json"
+    try:
+        archive = json.loads(outlook_path.read_text(encoding="utf-8"))
+        entries = {entry.get("date"): entry for entry in archive.get("entries", []) if entry.get("date")}
+    except (OSError, json.JSONDecodeError, AttributeError):
+        entries = {}
+
+    # Seed older outlook history from the preserved daily reports before the
+    # current date is replaced. Existing records and validation notes survive.
+    for daily_path in sorted(data_dir.glob("????-??-??-news.json")):
+        try:
+            daily = json.loads(daily_path.read_text(encoding="utf-8"))
+            old_date = daily.get("date")
+            if old_date and old_date not in entries:
+                old_report = daily.get("report", {})
+                old_outlook = old_report.get("investmentOutlook") or {}
+                evidence = old_outlook.get("evidence") or [
+                    {"title": article.get("title_en") or article.get("title_cn") or "Source item", "source": article.get("source_en") or article.get("source") or "Public source", "url": article.get("url", "")}
+                    for article in old_report.get("articles", []) if article.get("url")
+                ]
+                entries[old_date] = {
+                    "date": old_date,
+                    "generatedAt": daily.get("generatedAt"),
+                    "judgmentAvailable": old_outlook.get("available") is True,
+                    "outlook": old_outlook,
+                    "evidence": evidence[:12],
+                    "assumptions": old_outlook.get("assumptions", []),
+                    "validation": old_outlook.get("validation") or {"status": "未形成方向性判断", "evidence": []},
+                    "revisions": old_outlook.get("revisions", []),
+                }
+        except (OSError, json.JSONDecodeError, AttributeError):
+            continue
+
+    current = {
+        "date": DATE_STR,
+        "generatedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
+        "judgmentAvailable": report.get("investmentOutlook", {}).get("available") is True,
+        "outlook": report.get("investmentOutlook", {}),
+        "evidence": report.get("investmentOutlook", {}).get("evidence", []),
+        "assumptions": report.get("investmentOutlook", {}).get("assumptions", []),
+        "validation": report.get("investmentOutlook", {}).get("validation", {"status": "待验证", "evidence": []}),
+        "revisions": report.get("investmentOutlook", {}).get("revisions", []),
+    }
+    prior = entries.get(DATE_STR)
+    if prior:
+        prior_view = prior.get("outlook", {})
+        if prior_view != current["outlook"] and prior.get("judgmentAvailable"):
+            current["revisions"] = [*prior.get("revisions", []), {"recordedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "previousOutlook": prior_view, "reason": "本次运行的证据或分析发生变化"}]
+        else:
+            current["validation"] = prior.get("validation", current["validation"])
+            current["revisions"] = prior.get("revisions", current["revisions"])
+    entries[DATE_STR] = current
+    (data_dir / "outlook-archive.json").write_text(
+        json.dumps({"timezone": "Asia/Shanghai", "updatedAt": datetime.now(TZ).isoformat(timespec="seconds"), "entries": sorted(entries.values(), key=lambda entry: entry["date"])}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
 
     dates = sorted(path.stem.removesuffix("-news") for path in data_dir.glob("????-??-??-news.json"))
     (data_dir / "archive-index.json").write_text(
