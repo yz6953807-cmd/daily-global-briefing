@@ -721,8 +721,11 @@ def ask_ark(items: list[FeedItem]) -> dict | None:
             "优先全球范围内真正重磅的信息：央行和财政政策、市场和通胀冲击、IPO/上市、并购融资、公司丑闻或监管调查、反垄断、重大诉讼、网络安全泄露、AI/芯片/云/数据中心、能源通道、地缘安全和关键科技突破。"
             "剔除无关痛痒的地方政治直播、体育娱乐、生活方式、职业介绍、软性人物故事和泛泛科普。"
             "中文要专业但易懂，每条两段；英文是对应真实英文版本。"
+            "title_cn 必须是来源标题的准确中文翻译；不能确认译法时留空，严禁保留英文原题或用泛化模板替代。"
             "如果条目摘要缺少数据，请用来源、时间、机构、影响链条和观察点补足，不要伪造数字。"
             "source 字段必须原样使用 items.source 的英文来源名，url 必须原样使用 items.url。"
+            "每条新闻必须生成 viewpoint_summary_cn：100-150个汉字，放在标题下方；具体说明事件证据、商业/政策传导机制和结论边界，避免复述标题、套话或无证据的方向判断。"
+            "同时生成意思相符的 viewpoint_summary_en（约60-90词）。若来源证据不足以支持具体观点，两个字段都留空，不要伪造观点；前端会改为显示来源摘要。"
         ),
         "required_json_schema": {
             "summary_cn": "一句今日主线，70-120字",
@@ -743,11 +746,29 @@ def ask_ark(items: list[FeedItem]) -> dict | None:
                 "evidence": [{"title": "必须来自所选新闻", "source": "来源", "url": "原始链接"}],
                 "validation": {"status": "待验证", "evidence": []}
             },
+            "investmentOutlookEn": {
+                "available": "Set true only when evidence and market data support a view",
+                "conclusion": "English counterpart to investmentOutlook; may be blank",
+                "macroEnvironment": "Macro environment; leave blank without evidence",
+                "marketExpectations": "Market expectations and observed pricing; leave blank without data",
+                "capitalFlows": "Reported capital flows only; do not infer",
+                "industryOpportunities": "Evidence-backed industry changes, not a buy recommendation",
+                "earningsValuation": "Earnings and valuation transmission; leave blank without financial evidence",
+                "risks": "Source-backed risks",
+                "shortTerm": "Near-term conditions to watch",
+                "mediumTerm": "Medium-term conditions to watch",
+                "longTerm": "Long-term conditions to watch",
+                "assumptions": ["Explicit assumptions in English"],
+                "evidence": [{"title": "Must be a selected source headline", "source": "Publisher", "url": "Original URL"}],
+                "validation": {"status": "Pending", "evidence": []}
+            },
             "metrics": [{"value": "短数字", "cn": "中文解释", "en": "English explanation"}],
             "articles": [
                 {
-                    "title_cn": "含序号中文标题",
+                    "title_cn": "准确的中文标题翻译；无法可靠翻译时留空",
                     "title_en": "numbered English title",
+                    "viewpoint_summary_cn": "100-150个汉字的具体观点总结；证据不足留空",
+                    "viewpoint_summary_en": "A concise 60-90 word viewpoint summary; leave blank if evidence is insufficient",
                     "tag_cn": "财经 · 科技",
                     "tag_en": "Markets · Technology",
                     "points": [{"value": "数字或关键词", "cn": "中文说明", "en": "English note"}],
@@ -766,6 +787,7 @@ def ask_ark(items: list[FeedItem]) -> dict | None:
             "footnote_en": "Source and caveat note",
         },
         "investment_outlook_rule": "如果缺少正式市场定价/财务数据或新闻证据不能支持因果判断，investmentOutlook.available 必须为 false，方向性字段留空。记录宏观、市场预期、资本流、行业机会、盈利估值、风险和短中长期观察时都要附来源证据；不得把常识性推断包装成事实。",
+        "investment_outlook_en_rule": "investmentOutlookEn must faithfully match investmentOutlook. Do not add a view that is absent from the Chinese version, and leave fields blank when evidence is insufficient.",
         "items": item_payload(items),
     }
 
@@ -844,42 +866,29 @@ def topic_key(item: FeedItem) -> str:
 
 
 def fallback_cn_title(index: int, item: FeedItem, categories: list[str]) -> str:
-    # Without a model, keep the publisher's headline intact. Do not fabricate
-    # a Chinese headline or decorate the source title with a warning label.
-    return item.title
-    text = f"{item.title} {item.summary}".lower()
-    cases = [
-        (["ai stock sell-off", "ai stock sell off"], "AI 科技股抛售扩散，市场重新审视算力投资回报"),
-        (["north sea", "oil and gas"], "北海油气开发争议升温，能源安全与就业压力重新摆上台面"),
-        (["price gouging", "oil companies"], "美国要求调查油企价格操纵，能源通胀政治压力升温"),
-        (["grid operator", "extra power", "supply crunch"], "英国电网高价采购备用电力，极端天气考验能源韧性"),
-        (["cerebras", "stock plunges"], "Cerebras 财报后股价大跌，AI 芯片公司盈利预期受审视"),
-        (["openai", "custom chip", "broadcom"], "OpenAI 推进自研芯片，AI 算力供应链继续重组"),
-        (["chip war", "match act", "export control"], "全球芯片政策博弈升级，半导体供应链继续被安全议程重写"),
-        (["nato", "iran war"], "北约与伊朗冲突立场分歧，美国盟友关系承压"),
-        (["spacesail", "starlink"], "中国低轨卫星项目受关注，全球卫星互联网竞争升温"),
-        (["ebola", "congo"], "刚果埃博拉疫情扩散，公共卫生响应压力上升"),
-        (["reinforcement learning", "beneficial models"], "强化学习研究推进，AI 模型安全与长期收益成为焦点"),
-        (["micron", "profit", "chips"], "Micron 利润暴增，AI 芯片需求继续推高存储周期"),
-        (["ipo", "listing", "go public"], "IPO 与上市动态升温，资本市场风险偏好出现新信号"),
-        (["antitrust", "investigation", "probe", "lawsuit"], "监管调查和诉讼风险上升，企业合规压力继续加码"),
-        (["cyberattack", "data breach", "hack"], "网络攻击和数据泄露风险升温，数字基础设施安全受考验"),
-    ]
-    for words, title in cases:
-        if has_any(text, words):
-            return f"{index}. {title}"
+    # Without a verified translation, leave the Chinese headline blank.
+    # The UI reports that the translation is unavailable and keeps the source link.
+    return ""
 
-    if "AI" in categories or has_any(text, ["ai", "artificial intelligence", "model", "gpu"]):
-        return f"{index}. AI 与算力产业出现新动向，技术路线和商业回报继续受检验"
-    if "能源" in categories or has_any(text, ["oil", "gas", "power", "grid", "energy"]):
-        return f"{index}. 全球能源供需出现新变化，价格、就业和通胀传导值得关注"
-    if "财经" in categories or has_any(text, ["market", "stock", "debt", "rate", "bank", "earnings"]):
-        return f"{index}. 全球资本市场出现新信号，投资者重新评估风险和回报"
-    if "科技" in categories:
-        return f"{index}. 关键科技产业出现新进展，供应链和竞争格局继续变化"
-    if "政策" in categories:
-        return f"{index}. 重大政策和监管动态更新，全球风险预期可能调整"
-    return f"{index}. 今日全球重点消息更新，后续影响仍需跟踪"
+
+def normalize_cn_title(value: object) -> str:
+    title = clean_text(value or "", 240)
+    title = re.sub(r"^\s*\d+\.\s*", "", title)
+    if re.match(r"原文标题(?:（未翻译）)?[：:]", title):
+        return ""
+    if not re.search(r"[\u3400-\u9fff]", title):
+        return ""
+    generic = (
+        "AI 与算力产业出现新动向",
+        "全球能源供需出现新变化",
+        "全球资本市场出现新信号",
+        "关键科技产业出现新进展",
+        "重大政策和监管动态更新",
+        "今日全球重点消息更新",
+    )
+    if title.startswith(generic):
+        return ""
+    return title
 
 
 def fallback_cn_context(item: FeedItem, categories: list[str]) -> tuple[str, str, str, str]:
@@ -1014,6 +1023,8 @@ def fallback_report(items: list[FeedItem]) -> dict:
             {
                 "title_cn": title_cn,
                 "title_en": title_en,
+                "viewpoint_summary_cn": "",
+                "viewpoint_summary_en": "",
                 "tag_cn": zh_category(cats),
                 "tag_en": en_category(cats),
                 "points": [
@@ -1074,6 +1085,7 @@ def fallback_report(items: list[FeedItem]) -> dict:
             "validation": {"status": "未形成方向性判断", "evidence": []},
             "revisions": [],
         },
+        "investmentOutlookEn": {"available": False, "conclusion": "", "evidence": [], "assumptions": [], "validation": {"status": "No directional view formed", "evidence": []}},
         "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
         "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown.",
     }
@@ -1110,6 +1122,17 @@ def normalize_investment_outlook(value: object, articles: list[dict], items: lis
     return normalized
 
 
+def normalize_viewpoint_summary(value: object) -> str:
+    text = clean_text(value or "", 500)
+    if len(text) < 100:
+        return ""
+    if len(text) <= 150:
+        return text
+    bounded = text[:150]
+    endings = [match.end() for match in re.finditer(r"[。！？；.!?]", bounded) if match.end() >= 100]
+    return bounded[: max(endings)].rstrip() if endings else bounded.rstrip()
+
+
 def normalize_report(report: dict, items: list[FeedItem]) -> dict:
     fallback = fallback_report(items)
     report = report or fallback
@@ -1126,10 +1149,11 @@ def normalize_report(report: dict, items: list[FeedItem]) -> dict:
     report["footnote_cn"] = clean_text(report.get("footnote_cn") or fallback["footnote_cn"], 500)
     report["footnote_en"] = clean_text(report.get("footnote_en") or fallback["footnote_en"], 700)
     for index, article in enumerate(report["articles"], 1):
-        article.setdefault("title_cn", f"{index}. 今日重点")
-        article.setdefault("title_en", article["title_cn"])
-        if not re.match(r"^\d+\.", str(article["title_cn"])):
-            article["title_cn"] = f"{index}. {article['title_cn']}"
+        article["title_cn"] = normalize_cn_title(article.get("title_cn"))
+        source_item = item_by_url.get(str(article.get("url", "")).strip())
+        article["title_en"] = clean_text(article.get("title_en") or (source_item.title if source_item else ""), 240)
+        article["viewpoint_summary_cn"] = normalize_viewpoint_summary(article.get("viewpoint_summary_cn"))
+        article["viewpoint_summary_en"] = clean_text(article.get("viewpoint_summary_en") or "", 700)
         if not re.match(r"^\d+\.", str(article["title_en"])):
             article["title_en"] = f"{index}. {article['title_en']}"
         article["points"] = safe_list(article.get("points"), 1, fallback["articles"][min(index - 1, len(fallback["articles"]) - 1)]["points"])[:3]
@@ -1146,6 +1170,7 @@ def normalize_report(report: dict, items: list[FeedItem]) -> dict:
         article["source"] = str(article.get("source_cn") or source_cn_name(raw_source))
         article["url"] = matched_item.link if matched_item else str(article.get("url") or "https://yz6953807-cmd.github.io/daily-global-briefing/")
     report["investmentOutlook"] = normalize_investment_outlook(report.get("investmentOutlook"), report["articles"], items)
+    report["investmentOutlookEn"] = normalize_investment_outlook(report.get("investmentOutlookEn"), report["articles"], items)
     return report
 
 
@@ -1190,10 +1215,14 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
                     "generatedAt": daily.get("generatedAt"),
                     "judgmentAvailable": old_outlook.get("available") is True,
                     "outlook": old_outlook,
+                    "outlookEn": old_report.get("investmentOutlookEn") or {},
                     "evidence": evidence[:12],
                     "assumptions": old_outlook.get("assumptions", []),
+                    "assumptionsEn": (old_report.get("investmentOutlookEn") or {}).get("assumptions", []),
                     "validation": old_outlook.get("validation") or {"status": "未形成方向性判断", "evidence": []},
+                    "validationEn": (old_report.get("investmentOutlookEn") or {}).get("validation") or {"status": "No directional view formed", "evidence": []},
                     "revisions": old_outlook.get("revisions", []),
+                    "revisionsEn": (old_report.get("investmentOutlookEn") or {}).get("revisions", []),
                 }
         except (OSError, json.JSONDecodeError, AttributeError):
             continue
@@ -1203,10 +1232,14 @@ def write_outputs(report: dict, items: list[FeedItem]) -> None:
         "generatedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
         "judgmentAvailable": report.get("investmentOutlook", {}).get("available") is True,
         "outlook": report.get("investmentOutlook", {}),
+        "outlookEn": report.get("investmentOutlookEn", {}),
         "evidence": report.get("investmentOutlook", {}).get("evidence", []),
         "assumptions": report.get("investmentOutlook", {}).get("assumptions", []),
+        "assumptionsEn": report.get("investmentOutlookEn", {}).get("assumptions", []),
         "validation": report.get("investmentOutlook", {}).get("validation", {"status": "待验证", "evidence": []}),
+        "validationEn": report.get("investmentOutlookEn", {}).get("validation", {"status": "Pending", "evidence": []}),
         "revisions": report.get("investmentOutlook", {}).get("revisions", []),
+        "revisionsEn": report.get("investmentOutlookEn", {}).get("revisions", []),
     }
     prior = entries.get(DATE_STR)
     if prior:
