@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T23:12:21+08:00",
-  "websiteUpdatedAt": "2026-12-10T23:13:28+08:00",
+  "generatedAt": "2026-12-11T11:19:11+08:00",
+  "websiteUpdatedAt": "2026-12-11T11:21:02+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,19 +30,19 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
-        "title_en": "1. Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
+        "title_cn": "1. 原文标题（未翻译）：Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "title_en": "1. Fed votes to raise interest rates for second time this year in bid to curb inflation",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "法国 24",
-            "value_en": "France 24",
+            "value": "卫报商业频道",
+            "value_en": "The Guardian Business",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 19:16",
+            "value": "2026-12-10 06:49",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -67,77 +67,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
-          "来源摘要：As Vladimir Putin holds his annual press conference, Russia faces a stagnating civilian economy, continued Ukrainian attacks on its oil refineries and slow progress on the battlefield. Yet Alexander Titov, lecturer in modern European History at Queen’s University Belfast, sees no immediate crisis for the Russian president. The Kremlin appears confident that its forces will eventually “exhaust Ukraine”. Titov explains why Russian casualties have generated little discussion domestically and why the US midterm electi…"
+          "原文标题：Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "来源摘要：Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading..."
         ],
         "paragraphs_en": [
-          "Original headline: Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right. Publisher timestamp (Asia/Shanghai): 2026-12-10 19:16. Summary: As Vladimir Putin holds his annual press conference, Russia faces a stagnating civilian economy, continued Ukrainian attacks on its oil refineries and slow progress on the battlefield. Yet Alexander Titov, lecturer in modern European History at Queen’s University Belfast, sees no immediate crisis for the Russian president. The Kremlin appears confident that its forces will eventually “exhaust Ukraine”. Titov explains why Russian casualties have generated little discussion domestically and why the US midterm electi…",
+          "Original headline: Fed votes to raise interest rates for second time this year in bid to curb inflation. Publisher timestamp (Asia/Shanghai): 2026-12-10 06:49. Summary: Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
+        "source": "卫报商业频道",
+        "source_en": "The Guardian Business",
+        "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Jensen Huang to testify before House intelligence committee",
-        "title_en": "2. Jensen Huang to testify before House intelligence committee",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-10 18:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Jensen Huang to testify before House intelligence committee",
-          "来源摘要：This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers att…"
-        ],
-        "paragraphs_en": [
-          "Original headline: Jensen Huang to testify before House intelligence committee. Publisher timestamp (Asia/Shanghai): 2026-12-10 18:00. Summary: This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers att…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-        "title_en": "3. Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+        "title_cn": "2. 原文标题（未翻译）：Nvidia’s China problem: A map through the indictments",
+        "title_en": "2. Nvidia’s China problem: A map through the indictments",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -148,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 20:55",
+            "value": "2026-12-11 01:31",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -173,11 +120,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-          "来源摘要：Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers."
+          "原文标题：Nvidia’s China problem: A map through the indictments",
+          "来源摘要：It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry."
         ],
         "paragraphs_en": [
-          "Original headline: Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers. Publisher timestamp (Asia/Shanghai): 2026-12-10 20:55. Summary: Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+          "Original headline: Nvidia’s China problem: A map through the indictments. Publisher timestamp (Asia/Shanghai): 2026-12-11 01:31. Summary: It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -186,22 +133,22 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html"
+        "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Trump lashes out at Fed after US interest rate hike",
-        "title_en": "4. Trump lashes out at Fed after US interest rate hike",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "3. 原文标题（未翻译）：Israel's economy poised for post-Netanyahu era",
+        "title_en": "3. Israel's economy poised for post-Netanyahu era",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "德国之声",
-            "value_en": "DW News",
+            "value": "法国 24",
+            "value_en": "France 24",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 08:39",
+            "value": "2026-12-11 05:43",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,24 +173,130 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Trump lashes out at Fed after US interest rate hike",
-          "来源摘要：Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive."
+          "原文标题：Israel's economy poised for post-Netanyahu era",
+          "来源摘要：Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced."
         ],
         "paragraphs_en": [
-          "Original headline: Trump lashes out at Fed after US interest rate hike. Publisher timestamp (Asia/Shanghai): 2026-12-10 08:39. Summary: Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.",
+          "Original headline: Israel's economy poised for post-Netanyahu era. Publisher timestamp (Asia/Shanghai): 2026-12-11 05:43. Summary: Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "title_en": "5. Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+        "title_cn": "4. 原文标题（未翻译）：Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+        "title_en": "4. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+        "tag_cn": "政策 · 能源",
+        "tag_en": "Policy · Energy",
+        "points": [
+          {
+            "value": "欧洲新闻台",
+            "value_en": "Euronews",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-11 04:11",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+          "来源摘要：Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities."
+        ],
+        "paragraphs_en": [
+          "Original headline: Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference. Publisher timestamp (Asia/Shanghai): 2026-12-11 04:11. Summary: Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "欧洲新闻台",
+        "source_en": "Euronews",
+        "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Europe seeks to halt global US controls on AI hardware",
+        "title_en": "5. Europe seeks to halt global US controls on AI hardware",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-11 08:20",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Europe seeks to halt global US controls on AI hardware",
+          "来源摘要：Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China"
+        ],
+        "paragraphs_en": [
+          "Original headline: Europe seeks to halt global US controls on AI hardware. Publisher timestamp (Asia/Shanghai): 2026-12-11 08:20. Summary: Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+        "title_en": "6. Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -254,7 +307,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-09 02:58",
+            "value": "2026-12-11 10:42",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -279,11 +332,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "来源摘要：Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+          "原文标题：Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "来源摘要：Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
         ],
         "paragraphs_en": [
-          "Original headline: Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China. Publisher timestamp (Asia/Shanghai): 2026-12-09 02:58. Summary: Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+          "Original headline: Huang says Nvidia will overhaul chip sales model amid smuggling concerns. Publisher timestamp (Asia/Shanghai): 2026-12-11 10:42. Summary: Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -292,22 +345,22 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "BBC 商业频道",
         "source_en": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-        "title_en": "6. Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "7. 原文标题（未翻译）：AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "title_en": "7. AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 19:49",
+            "value": "2026-12-11 05:09",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -332,35 +385,35 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
-          "来源摘要：Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees."
+          "原文标题：AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "来源摘要：Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst."
         ],
         "paragraphs_en": [
-          "Original headline: Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin. Publisher timestamp (Asia/Shanghai): 2026-12-10 19:49. Summary: Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
+          "Original headline: AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise. Publisher timestamp (Asia/Shanghai): 2026-12-11 05:09. Summary: Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-        "title_en": "7. Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-        "tag_cn": "科技 · 能源",
-        "tag_en": "Technology · Energy",
+        "title_cn": "8. 原文标题（未翻译）：Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "title_en": "8. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
         "points": [
           {
-            "value": "TechCrunch 科技媒体",
-            "value_en": "TechCrunch",
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-10 22:00",
+            "value": "2026-12-11 05:28",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -385,73 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-          "来源摘要：Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power."
+          "原文标题：Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "来源摘要：Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]"
         ],
         "paragraphs_en": [
-          "Original headline: Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers. Publisher timestamp (Asia/Shanghai): 2026-12-10 22:00. Summary: Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+          "Original headline: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling. Publisher timestamp (Asia/Shanghai): 2026-12-11 05:28. Summary: Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "TechCrunch 科技媒体",
-        "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
-        "title_en": "8. DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
-        "tag_cn": "财经 · AI",
-        "tag_en": "Markets · AI",
-        "points": [
-          {
-            "value": "arXiv AI 论文库",
-            "value_en": "arXiv AI",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-10 13:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
-          "来源摘要：arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and…"
-        ],
-        "paragraphs_en": [
-          "Original headline: DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents. Publisher timestamp (Asia/Shanghai): 2026-12-10 13:00. Summary: arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "arXiv AI 论文库",
-        "source_en": "arXiv AI",
-        "url": "https://arxiv.org/abs/2612.14029"
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -459,95 +459,134 @@
   },
   "sourceItems": [
     {
-      "title": "Amid economic stagnation, Moscow focuses on a war of attrition and Europe’s shift to the right",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
+      "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+      "source": "The Guardian Business",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-10T19:16+08:00",
-      "published": "2026-12-10 19:16",
-      "collectedAt": "2026-12-10T23:12:29+08:00",
-      "summary": "As Vladimir Putin holds his annual press conference, Russia faces a stagnating civilian economy, continued Ukrainian attacks on its oil refineries and slow progress on the battlefield. Yet Alexander Titov, lecturer in modern European History at Queen’s University Belfast, sees no immediate crisis for the Russian president. The Kremlin appears confident that its forces will eventually “exhaust Ukraine”. Titov explains why Russian casualties have generated little discussion domestically and why the US midterm electi…",
-      "url": "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right"
+      "publishedAt": "2026-12-10T06:49+08:00",
+      "published": "2026-12-10 06:49",
+      "collectedAt": "2026-12-11T11:19:14+08:00",
+      "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
     {
-      "title": "Jensen Huang to testify before House intelligence committee",
-      "source": "The Guardian Technology",
-      "category": "科技",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "source": "CNBC Top News",
+      "category": "财经",
       "categories": "财经 · 科技 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-10T18:00+08:00",
-      "published": "2026-12-10 18:00",
-      "collectedAt": "2026-12-10T23:12:25+08:00",
-      "summary": "This will be the CEO’s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China The Nvidia CEO, Jensen Huang, will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take questions before a closed-door session of the intelligence committee in the US House of Representatives as lawmakers att…",
-      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+      "publishedAt": "2026-12-11T01:31+08:00",
+      "published": "2026-12-11 01:31",
+      "collectedAt": "2026-12-11T11:19:13+08:00",
+      "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
     },
     {
-      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-      "source": "CNBC Top News",
+      "title": "Israel's economy poised for post-Netanyahu era",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T05:43+08:00",
+      "published": "2026-12-11 05:43",
+      "collectedAt": "2026-12-11T11:19:19+08:00",
+      "summary": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
+      "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+    },
+    {
+      "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T04:11+08:00",
+      "published": "2026-12-11 04:11",
+      "collectedAt": "2026-12-11T11:19:20+08:00",
+      "summary": "Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
+      "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+    },
+    {
+      "title": "Europe seeks to halt global US controls on AI hardware",
+      "source": "Financial Times",
       "category": "财经",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-10T20:55+08:00",
-      "published": "2026-12-10 20:55",
-      "collectedAt": "2026-12-10T23:12:23+08:00",
-      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
-      "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html"
+      "publishedAt": "2026-12-11T08:20+08:00",
+      "published": "2026-12-11 08:20",
+      "collectedAt": "2026-12-11T11:19:12+08:00",
+      "summary": "Legislation proposed in Washington could stop the Netherlands’ ASML selling its chipmaking machines to China",
+      "url": "https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8?syn-25a6b1a6=1"
     },
     {
-      "title": "Trump lashes out at Fed after US interest rate hike",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T08:39+08:00",
-      "published": "2026-12-10 08:39",
-      "collectedAt": "2026-12-10T23:12:29+08:00",
-      "summary": "Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive.",
-      "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "source": "BBC Business",
       "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T10:42+08:00",
+      "published": "2026-12-11 10:42",
+      "collectedAt": "2026-12-11T11:19:16+08:00",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "source": "TechCrunch",
+      "category": "科技",
       "categories": "财经 · 科技 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-09T02:58+08:00",
-      "published": "2026-12-09 02:58",
-      "collectedAt": "2026-12-10T23:12:26+08:00",
-      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+      "publishedAt": "2026-12-11T05:09+08:00",
+      "published": "2026-12-11 05:09",
+      "collectedAt": "2026-12-11T11:19:17+08:00",
+      "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
     },
     {
-      "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T05:28+08:00",
+      "published": "2026-12-11 05:28",
+      "collectedAt": "2026-12-11T11:19:17+08:00",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
       "source": "Al Jazeera",
       "category": "政策",
-      "categories": "财经 · 政策 · AI",
+      "categories": "政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-10T19:49+08:00",
-      "published": "2026-12-10 19:49",
-      "collectedAt": "2026-12-10T23:12:28+08:00",
-      "summary": "Russian president will not give timeline for end of Ukraine war, but says Russia is ready to sign security guarantees.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+      "publishedAt": "2026-12-11T05:23+08:00",
+      "published": "2026-12-11 05:23",
+      "collectedAt": "2026-12-11T11:19:18+08:00",
+      "summary": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss"
     },
     {
-      "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
-      "source": "TechCrunch",
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "source": "Ars Technica",
       "category": "科技",
-      "categories": "科技 · 能源 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-10T22:00+08:00",
-      "published": "2026-12-10 22:00",
-      "collectedAt": "2026-12-10T23:12:27+08:00",
-      "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-      "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+      "publishedAt": "2026-12-10T23:00+08:00",
+      "published": "2026-12-10 23:00",
+      "collectedAt": "2026-12-11T11:19:18+08:00",
+      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
     },
     {
       "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
@@ -558,48 +597,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-10T13:00+08:00",
       "published": "2026-12-10 13:00",
-      "collectedAt": "2026-12-10T23:12:47+08:00",
+      "collectedAt": "2026-12-11T11:19:40+08:00",
       "summary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and…",
       "url": "https://arxiv.org/abs/2612.14029"
-    },
-    {
-      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-      "source": "STAT News",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T22:33+08:00",
-      "published": "2026-12-10 22:33",
-      "collectedAt": "2026-12-10T23:12:47+08:00",
-      "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-      "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss"
-    },
-    {
-      "title": "US inflation held steady at 3.7% in November",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T22:59+08:00",
-      "published": "2026-12-10 22:59",
-      "collectedAt": "2026-12-10T23:12:22+08:00",
-      "summary": "Persistent price pressures bolster bets on further interest rate increases by Federal Reserve",
-      "url": "https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d?syn-25a6b1a6=1"
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-10T07:19+08:00",
-      "published": "2026-12-10 07:19",
-      "collectedAt": "2026-12-10T23:12:27+08:00",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-10T23:13:28+08:00",
+      "collectedAt": "2026-12-11T11:21:02+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     }
