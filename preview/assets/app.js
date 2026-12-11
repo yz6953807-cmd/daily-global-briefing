@@ -1,4 +1,4 @@
-import { loadBriefing, eventDate } from "./data.js?v=20261211-preview2";
+import { loadBriefing, eventDate } from "./data.js?v=20261211-preview3";
 import { initThemeEngine, playSoftTone } from "./theme.js?v=20261211-preview2";
 import { createGlobe } from "./globe.js?v=20261211-preview2";
 import { resolveLocations } from "./geo.js?v=20261211-preview2";
@@ -137,6 +137,7 @@ function setLanguage(next) {
 function bestHeadline(item) {
   const report = reportArticle(item);
   if (site.language === "en") return sourceHeadline(report?.title_en || item.title || item.source || "Untitled source item");
+  if (item.headlineTranslation) return sourceHeadline(item.headlineTranslation);
   const translated = report?.title_cn;
   if (translated && hasVerifiedChineseTitle(translated)) return sourceHeadline(translated);
   const sourceTitle = String(item.title || "");

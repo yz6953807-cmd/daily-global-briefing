@@ -6,12 +6,13 @@ const getJson = async (path) => {
 };
 
 export async function loadBriefing() {
-  const [latest, status, health, index, outlookArchive] = await Promise.all([
+  const [latest, status, health, index, outlookArchive, translations] = await Promise.all([
     getJson("latest-news.json"),
     getJson("status.json").catch(() => null),
     getJson("source-health.json").catch(() => null),
     getJson("archive-index.json").catch(() => ({ dates: [] })),
-    getJson("outlook-archive.json").catch(() => ({ entries: [] }))
+    getJson("outlook-archive.json").catch(() => ({ entries: [] })),
+    getJson("headline-translations.json").catch(() => ({}))
   ]);
   const dates = [...new Set([latest.date, ...(index.dates || [])].filter(Boolean))].sort();
   const past = await Promise.all(dates.filter(date => date !== latest.date).map(date => getJson(`${date}-news.json`).catch(() => null)));
@@ -21,7 +22,11 @@ export async function loadBriefing() {
     for (const item of record.sourceItems || []) {
       const key = item.url || `${item.source}:${item.title}`;
       const prior = byKey.get(key);
-      if (!prior || (item.collectedAt || "") > (prior.collectedAt || "")) byKey.set(key, { ...item, report: reportByUrl.get(item.url) || null });
+      if (!prior || (item.collectedAt || "") > (prior.collectedAt || "")) byKey.set(key, {
+        ...item,
+        headlineTranslation: translations[item.url] || null,
+        report: reportByUrl.get(item.url) || null
+      });
     }
   }
   const items = [...byKey.values()].sort((a, b) => (b.publishedAt || b.collectedAt || "").localeCompare(a.publishedAt || a.collectedAt || ""));
