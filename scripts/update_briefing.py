@@ -459,10 +459,13 @@ def collect_gdelt() -> list[FeedItem]:
             "sort": "DateDesc", "timespan": "1d",
         })
         try:
-            payload = json.loads(fetch_url(url, timeout=30, retry_delays=(60,)))
+            # The DOC service has returned persistent 429s even after a 60s
+            # wait. Don't amplify load with an in-run retry when no Retry-After
+            # guidance is supplied; the next 30-minute refresh is the retry.
+            payload = json.loads(fetch_url(url, timeout=30, retry_delays=()))
         except HTTPError as exc:
             if exc.code == 429:
-                raise RuntimeError("GDELT DOC rate limited the request (HTTP 429); retry attempted after 60 seconds") from exc
+                raise RuntimeError("GDELT DOC rate limited the request (HTTP 429); will retry on the next scheduled refresh") from exc
             raise
         if not isinstance(payload, dict):
             raise ValueError("GDELT response was not a JSON object")
