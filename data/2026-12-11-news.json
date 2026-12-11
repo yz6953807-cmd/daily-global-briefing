@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T18:27:19+08:00",
-  "websiteUpdatedAt": "2026-12-11T18:28:11+08:00",
+  "generatedAt": "2026-12-11T20:33:15+08:00",
+  "websiteUpdatedAt": "2026-12-11T20:33:56+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-11",
   "report": {
@@ -30,7 +30,7 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Fed votes to raise interest rates for second time this year in bid to curb inflation",
+        "title_cn": "1. Fed votes to raise interest rates for second time this year in bid to curb inflation",
         "title_en": "1. Fed votes to raise interest rates for second time this year in bid to curb inflation",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
@@ -83,7 +83,7 @@
         "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Nvidia’s China problem: A map through the indictments",
+        "title_cn": "2. Nvidia’s China problem: A map through the indictments",
         "title_en": "2. Nvidia’s China problem: A map through the indictments",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
@@ -136,8 +136,61 @@
         "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Israel's economy poised for post-Netanyahu era",
-        "title_en": "3. Israel's economy poised for post-Netanyahu era",
+        "title_cn": "3. More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+        "title_en": "3. More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "BBC 商业频道",
+            "value_en": "BBC Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-11 09:34",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+          "来源摘要：MPs want a full investigation into claims of corruption and favouritism in procurement contracts."
+        ],
+        "paragraphs_en": [
+          "Original headline: More than £9bn lost to Covid fraud still to be recovered, MPs warn. Publisher timestamp (Asia/Shanghai): 2026-12-11 09:34. Summary: MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 商业频道",
+        "source_en": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "4. Israel's economy poised for post-Netanyahu era",
+        "title_en": "4. Israel's economy poised for post-Netanyahu era",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -189,8 +242,8 @@
         "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-        "title_en": "4. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+        "title_cn": "5. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+        "title_en": "5. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
         "tag_cn": "政策 · 能源",
         "tag_en": "Policy · Energy",
         "points": [
@@ -242,60 +295,7 @@
         "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "title_en": "5. Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "BBC 商业频道",
-            "value_en": "BBC Business",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-11 10:42",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-          "来源摘要：Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
-        ],
-        "paragraphs_en": [
-          "Original headline: Huang says Nvidia will overhaul chip sales model amid smuggling concerns. Publisher timestamp (Asia/Shanghai): 2026-12-11 10:42. Summary: Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 商业频道",
-        "source_en": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+        "title_cn": "6. AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
         "title_en": "6. AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
@@ -348,7 +348,7 @@
         "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+        "title_cn": "7. Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
         "title_en": "7. Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
@@ -401,7 +401,7 @@
         "url": "https://arxiv.org/abs/2612.15723"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+        "title_cn": "8. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
         "title_en": "8. Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
@@ -454,6 +454,67 @@
         "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
       }
     ],
+    "investmentOutlook": {
+      "conclusion": "",
+      "macroEnvironment": "",
+      "marketExpectations": "",
+      "capitalFlows": "",
+      "industryOpportunities": "",
+      "earningsValuation": "",
+      "risks": "",
+      "shortTerm": "",
+      "mediumTerm": "",
+      "longTerm": "",
+      "assumptions": [],
+      "evidence": [
+        {
+          "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "source": "The Guardian Business",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+        },
+        {
+          "title": "Nvidia’s China problem: A map through the indictments",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        },
+        {
+          "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+          "source": "BBC Business",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Israel's economy poised for post-Netanyahu era",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+        },
+        {
+          "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+          "source": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+        },
+        {
+          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+        },
+        {
+          "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+          "source": "arXiv Machine Learning",
+          "url": "https://arxiv.org/abs/2612.15723"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        }
+      ],
+      "available": false,
+      "validation": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": []
+    },
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
@@ -469,7 +530,7 @@
       "publishedDate": "2026-12-10",
       "publishedPrecision": "minute",
       "published": "2026-12-10 06:49",
-      "collectedAt": "2026-12-11T18:27:23+08:00",
+      "collectedAt": "2026-12-11T20:33:18+08:00",
       "summary": "Board hikes rates by quarter-percentage point despite pressure from Trump and signals more hikes next year The US Federal Reserve voted to raise interest rates for the second time this year and signaled more rate hikes next year as the central bank attempts to curb inflation that has accelerated in recent months. In a unanimous decision, members of the central bank’s rate-setting board on Wednesday raised interest rates by a quarter-percentage point, up to a range of 4% to 4.25%. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
     },
@@ -484,9 +545,24 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 01:31",
-      "collectedAt": "2026-12-11T18:27:21+08:00",
+      "collectedAt": "2026-12-11T20:33:17+08:00",
       "summary": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
       "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+    },
+    {
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T09:34+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
+      "published": "2026-12-11 09:34",
+      "collectedAt": "2026-12-11T20:33:19+08:00",
+      "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Israel's economy poised for post-Netanyahu era",
@@ -499,7 +575,7 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 05:43",
-      "collectedAt": "2026-12-11T18:27:27+08:00",
+      "collectedAt": "2026-12-11T20:33:22+08:00",
       "summary": "Israel's economy is set for a fresh chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show: Nvidia CEO Jensen Huang apologises for his \"poor judgement about security\" in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
       "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
     },
@@ -514,24 +590,9 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 04:11",
-      "collectedAt": "2026-12-11T18:27:27+08:00",
+      "collectedAt": "2026-12-11T20:33:23+08:00",
       "summary": "Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
       "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "source": "BBC Business",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-11T10:42+08:00",
-      "publishedDate": "2026-12-11",
-      "publishedPrecision": "minute",
-      "published": "2026-12-11 10:42",
-      "collectedAt": "2026-12-11T18:27:24+08:00",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
@@ -544,7 +605,7 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 05:09",
-      "collectedAt": "2026-12-11T18:27:24+08:00",
+      "collectedAt": "2026-12-11T20:33:20+08:00",
       "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
       "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
     },
@@ -559,7 +620,7 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 13:00",
-      "collectedAt": "2026-12-11T18:27:46+08:00",
+      "collectedAt": "2026-12-11T20:33:40+08:00",
       "summary": "arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call True first of 32 for 1…",
       "url": "https://arxiv.org/abs/2612.15723"
     },
@@ -574,7 +635,7 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 05:28",
-      "collectedAt": "2026-12-11T18:27:25+08:00",
+      "collectedAt": "2026-12-11T20:33:20+08:00",
       "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     },
@@ -589,7 +650,7 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 15:59",
-      "collectedAt": "2026-12-11T18:27:26+08:00",
+      "collectedAt": "2026-12-11T20:33:21+08:00",
       "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
       "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
     },
@@ -604,9 +665,24 @@
       "publishedDate": "2026-12-10",
       "publishedPrecision": "minute",
       "published": "2026-12-10 23:00",
-      "collectedAt": "2026-12-11T18:27:25+08:00",
+      "collectedAt": "2026-12-11T20:33:20+08:00",
       "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
       "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+    },
+    {
+      "title": "Emerging markets aren’t what you think",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-11T18:33+08:00",
+      "publishedDate": "2026-12-11",
+      "publishedPrecision": "minute",
+      "published": "2026-12-11 18:33",
+      "collectedAt": "2026-12-11T20:33:16+08:00",
+      "summary": "Just three chip stocks account for the entire return in the benchmark index this year",
+      "url": "https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938?syn-25a6b1a6=1"
     },
     {
       "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
@@ -619,24 +695,9 @@
       "publishedDate": "2026-12-11",
       "publishedPrecision": "minute",
       "published": "2026-12-11 04:41",
-      "collectedAt": "2026-12-11T18:27:38+08:00",
+      "collectedAt": "2026-12-11T20:33:33+08:00",
       "summary": "President Donald J. Trump’s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled — just as President Trump promised. Here’s what you need to know: The post Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief appeared first on The White House .",
       "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/"
-    },
-    {
-      "title": "Nvidia proposes renting its chips to foreign customers to limit smuggling",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-11T04:16+08:00",
-      "publishedDate": "2026-12-11",
-      "publishedPrecision": "minute",
-      "published": "2026-12-11 04:16",
-      "collectedAt": "2026-12-11T18:27:20+08:00",
-      "summary": "CEO Jensen Huang tells Congress mooted change to its business model would have avoided chip giant’s smuggling issues",
-      "url": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1"
     }
   ]
 }
