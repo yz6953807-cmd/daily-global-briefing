@@ -305,9 +305,9 @@ def clean_text(value: str, limit: int | None = None) -> str:
     return text
 
 
-def fetch_url(url: str, timeout: int = 18) -> bytes:
+def fetch_url(url: str, timeout: int = 18, retry_delays: tuple[int, ...] = (2, 4)) -> bytes:
     last_error: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(len(retry_delays) + 1):
         try:
             request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/json, */*"})
             with urllib.request.urlopen(request, timeout=timeout) as response:
@@ -320,8 +320,8 @@ def fetch_url(url: str, timeout: int = 18) -> bytes:
                 return raw
         except Exception as exc:
             last_error = exc
-            if attempt < 2:
-                time.sleep((attempt + 1) * 2)
+            if attempt < len(retry_delays):
+                time.sleep(retry_delays[attempt])
     assert last_error is not None
     raise last_error
 
@@ -441,37 +441,42 @@ OFFICIAL_SOURCES = {
 
 def collect_gdelt() -> list[FeedItem]:
     """Use the free GDELT DOC article index for selected global financial outlets."""
-    from urllib.parse import urlencode
-    outlets = [("bloomberg.com", "Bloomberg (GDELT)"), ("reuters.com", "Reuters (GDELT)"), ("ft.com", "Financial Times (GDELT)"), ("wsj.com", "WSJ (GDELT)")]
+    from urllib.parse import urlencode, urlparse
+    from urllib.error import HTTPError
+    outlets = {
+        "bloomberg.com": "Bloomberg (GDELT)",
+        "reuters.com": "Reuters (GDELT)",
+        "ft.com": "Financial Times (GDELT)",
+        "wsj.com": "WSJ (GDELT)",
+    }
     endpoint = "https://api.gdeltproject.org/api/v2/doc/doc"
     try:
+        # One request prevents four domain probes from tripping DOC's shared
+        # rate limiter. GDELT syntax allows exact-domain operators joined by OR.
+        query = "(" + " OR ".join(f"domainis:{host}" for host in outlets) + ")"
+        url = endpoint + "?" + urlencode({
+            "query": query, "mode": "ArtList", "format": "json", "maxrecords": 100,
+            "sort": "DateDesc", "timespan": "1d",
+        })
+        try:
+            payload = json.loads(fetch_url(url, timeout=30, retry_delays=(60,)))
+        except HTTPError as exc:
+            if exc.code == 429:
+                raise RuntimeError("GDELT DOC rate limited the request (HTTP 429); retry attempted after 60 seconds") from exc
+            raise
+        if not isinstance(payload, dict):
+            raise ValueError("GDELT response was not a JSON object")
         result = []
-        by_outlet = {}
-        for index, (host, source) in enumerate(outlets):
-            if index:
-                # DOC currently throttles rapid calls. Leave headroom above its
-                # documented one-request-per-five-seconds guidance.
-                time.sleep(7)
-            # Query the outlet directly first. A broad OR term block can return an
-            # apparently valid but empty result from DOC when the outlet reuses
-            # headline tokens outside the indexed body. Topic ranking happens later.
-            query = f"domainis:{host}"
-            url = endpoint + "?" + urlencode({
-                "query": query, "mode": "ArtList", "format": "json", "maxrecords": 20,
-                "sort": "DateDesc", "timespan": "1d",
-            })
-            payload = json.loads(fetch_url(url, timeout=25))
-            if not isinstance(payload, dict):
-                raise ValueError("GDELT response was not a JSON object")
-            articles = payload.get("articles", [])
-            count = 0
-            for article in articles:
-                title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
-                if title and link:
-                    # GDELT seendate is index observation time, not publisher time.
-                    result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", event_location=parse_json_event_location(article), collected_at=datetime.now(TZ)))
-                    count += 1
-            by_outlet[source] = count
+        by_outlet = {source: 0 for source in outlets.values()}
+        for article in payload.get("articles", []):
+            title, link = clean_text(article.get("title", ""), 180), article.get("url", "")
+            host = (article.get("domain") or urlparse(link).hostname or "").lower()
+            host = host.removeprefix("www.")
+            source = next((name for domain, name in outlets.items() if host == domain or host.endswith("." + domain)), "")
+            if title and link and source:
+                # GDELT seendate is index observation time, not publisher time.
+                result.append(FeedItem(title, link, source, "财经", "", None, source_type="media", event_location=parse_json_event_location(article), collected_at=datetime.now(TZ)))
+                by_outlet[source] += 1
         SOURCE_STATES["GDELT DOC (Bloomberg/Reuters/FT/WSJ)"] = {"status": "ok" if result else "empty", "items": len(result), "byOutlet": by_outlet, "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"), "url": endpoint}
         return result
     except Exception as exc:
