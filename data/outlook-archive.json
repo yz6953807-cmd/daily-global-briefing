@@ -1,6 +1,6 @@
 {
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-11T20:33:56+08:00",
+  "updatedAt": "2026-12-11T21:04:46+08:00",
   "entries": [
     {
       "date": "2026-06-25",
@@ -166,7 +166,7 @@
     },
     {
       "date": "2026-12-11",
-      "generatedAt": "2026-12-11T20:33:15+08:00",
+      "generatedAt": "2026-12-11T21:04:05+08:00",
       "judgmentAvailable": false,
       "outlook": {
         "conclusion": "",
@@ -202,6 +202,11 @@
             "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
           },
           {
+            "title": "Elizabeth Warren is sharpening her knives for AI industry",
+            "source": "The Verge",
+            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+          },
+          {
             "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
             "source": "Euronews",
             "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
@@ -215,11 +220,67 @@
             "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
             "source": "arXiv Machine Learning",
             "url": "https://arxiv.org/abs/2612.15723"
+          }
+        ],
+        "available": false,
+        "validation": {
+          "status": "未形成方向性判断",
+          "evidence": []
+        },
+        "revisions": []
+      },
+      "outlookEn": {
+        "conclusion": "",
+        "macroEnvironment": "",
+        "marketExpectations": "",
+        "capitalFlows": "",
+        "industryOpportunities": "",
+        "earningsValuation": "",
+        "risks": "",
+        "shortTerm": "",
+        "mediumTerm": "",
+        "longTerm": "",
+        "assumptions": [],
+        "evidence": [
+          {
+            "title": "1. Fed votes to raise interest rates for second time this year in bid to curb inflation",
+            "source": "The Guardian Business",
+            "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
           },
           {
-            "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+            "title": "2. Nvidia’s China problem: A map through the indictments",
+            "source": "CNBC Top News",
+            "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+          },
+          {
+            "title": "3. More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+            "source": "BBC Business",
+            "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "4. Israel's economy poised for post-Netanyahu era",
+            "source": "France 24",
+            "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
+          },
+          {
+            "title": "5. Elizabeth Warren is sharpening her knives for AI industry",
             "source": "The Verge",
-            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+          },
+          {
+            "title": "6. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
+            "source": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
+          },
+          {
+            "title": "7. AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+            "source": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+          },
+          {
+            "title": "8. Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
+            "source": "arXiv Machine Learning",
+            "url": "https://arxiv.org/abs/2612.15723"
           }
         ],
         "available": false,
@@ -251,6 +312,11 @@
           "url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era"
         },
         {
+          "title": "Elizabeth Warren is sharpening her knives for AI industry",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+        },
+        {
           "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
           "source": "Euronews",
           "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
@@ -264,19 +330,20 @@
           "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
           "source": "arXiv Machine Learning",
           "url": "https://arxiv.org/abs/2612.15723"
-        },
-        {
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
         }
       ],
       "assumptions": [],
+      "assumptionsEn": [],
       "validation": {
         "status": "未形成方向性判断",
         "evidence": []
       },
-      "revisions": []
+      "validationEn": {
+        "status": "未形成方向性判断",
+        "evidence": []
+      },
+      "revisions": [],
+      "revisionsEn": []
     }
   ]
 }
