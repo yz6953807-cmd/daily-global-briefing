@@ -13,8 +13,8 @@ let themeEngine;
 let globe;
 
 const uiCopy = {
-  zh: { navList: "新闻索引", navArchive: "历史存档", navUpdate: "手动更新", explorer: "展开阅读", random: "随便看看", theme: "季节与节日", list: "打开新闻索引", empty: "本期新闻来源未提供可核验的事件坐标。", noEntries: "没有符合筛选条件的条目。", index: "新闻索引", all: "全部", topics: ["全部", "财经", "科技", "政策", "能源", "AI"], original: "查看原文", event: "事件时间", published: "原始发布时间", collected: "采集时间", page: "网站更新时间", source: "来源", unknown: "未知", sourceStatus: "来源状态", refresh: "尝试更新", failure: "采集失败", history: "历史新闻", notice: "新闻保留原始标题和原文链接。没有坐标的事件仍可从列表阅读。", noModel: "AI 分析未启用，以下仅展示原始信息。" },
-  en: { navList: "Story index", navArchive: "Archive", navUpdate: "Refresh", explorer: "Read story", random: "Explore", theme: "Season & festival", list: "Open story index", empty: "Sources did not provide verifiable event coordinates for this edition.", noEntries: "No stories match this filter.", index: "Story index", all: "All", topics: ["All", "Markets", "Technology", "Policy", "Energy", "AI"], original: "Open source", event: "Event time", published: "Published", collected: "Collected", page: "Page updated", source: "Source", unknown: "Unknown", sourceStatus: "Source status", refresh: "Try refresh", failure: "Collection failed", history: "News archive", notice: "Headlines and source links are preserved. Stories without coordinates remain available in the index.", noModel: "AI analysis is off; only original source information is shown." }
+  zh: { navList: "新闻索引", navArchive: "历史存档", navUpdate: "手动更新", explorer: "展开阅读", random: "随便看看", theme: "季节与节日", list: "打开新闻索引", empty: "本期新闻来源未提供可核验的事件坐标。", noEntries: "没有符合筛选条件的条目。", index: "新闻索引", all: "全部", topics: ["全部", "财经", "科技", "政策", "能源", "AI"], original: "查看原文", event: "事件时间", published: "原始发布时间", collected: "采集时间", page: "网站更新时间", source: "来源", unknown: "未知", timeUnknown: "具体时刻未知", sourceStatus: "来源状态", refresh: "尝试更新", failure: "采集失败", history: "历史新闻", notice: "新闻保留原始标题和原文链接。没有坐标的事件仍可从列表阅读。", noModel: "AI 分析未启用，以下仅展示原始信息。" },
+  en: { navList: "Story index", navArchive: "Archive", navUpdate: "Refresh", explorer: "Read story", random: "Explore", theme: "Season & festival", list: "Open story index", empty: "Sources did not provide verifiable event coordinates for this edition.", noEntries: "No stories match this filter.", index: "Story index", all: "All", topics: ["All", "Markets", "Technology", "Policy", "Energy", "AI"], original: "Open source", event: "Event time", published: "Published", collected: "Collected", page: "Page updated", source: "Source", unknown: "Unknown", timeUnknown: "exact time unknown", sourceStatus: "Source status", refresh: "Try refresh", failure: "Collection failed", history: "News archive", notice: "Headlines and source links are preserved. Stories without coordinates remain available in the index.", noModel: "AI analysis is off; only original source information is shown." }
 };
 
 function lang() { return uiCopy[site.language]; }
@@ -40,6 +40,11 @@ function setLanguage(next) {
 function bestHeadline(item) { return item.title || item.report?.title_cn || item.source || "Untitled source item"; }
 function cleanSummary(item) { return item.summary || (site.language === "en" ? "No source summary was provided. Open the original item for details." : "来源未提供摘要，请打开原文查看。"); }
 function collectTime(item) { return item.collectedAt ? formatBeijing(item.collectedAt, { dateStyle: "short", timeStyle: "medium" }) : "未知"; }
+function publicationTime(item) {
+  if (item.publishedAt) return formatBeijing(item.publishedAt);
+  if (item.publishedDate) return `${item.publishedDate} (${lang().timeUnknown})`;
+  return lang().unknown;
+}
 
 function setSelected(item, moveGlobe = true) {
   if (!item) return;
@@ -51,7 +56,7 @@ function setSelected(item, moveGlobe = true) {
 function showStory(item, moveGlobe = true) {
   const point = item.eventLocation;
   document.getElementById("story-layer").textContent = layerNames[item.layer] || "公开信息";
-  document.getElementById("story-time").textContent = item.publishedAt ? `${lang().published} ${formatBeijing(item.publishedAt)}` : `${lang().published} ${lang().unknown}`;
+  document.getElementById("story-time").textContent = `${lang().published} ${publicationTime(item)}`;
   document.getElementById("explorer-title").textContent = bestHeadline(item);
   document.getElementById("story-summary").textContent = cleanSummary(item);
   const sourceLink = document.getElementById("story-source");
@@ -90,7 +95,7 @@ function renderList() {
     article.dataset.searchText = `${bestHeadline(item)} ${cleanSummary(item)} ${item.categories || ""}`.toLowerCase();
     article.dataset.tags = (item.categories || item.category || "").toLowerCase();
     article.querySelector(".entry-layer").textContent = layerNames[item.layer] || "公开信息";
-    const publication = item.publishedAt ? formatBeijing(item.publishedAt) : lang().unknown;
+    const publication = publicationTime(item);
     article.querySelector(".entry-time").textContent = publication;
     article.querySelector(".entry-source").textContent = `${item.source || ""}${item.categories ? ` · ${item.categories}` : ""}`;
     article.querySelector(".entry-title").textContent = bestHeadline(item);
@@ -135,7 +140,7 @@ function openReader(item = site.selected || site.items[0]) {
   const kicker = `${layerNames[item.layer] || "公开信息"}　·　${item.source || ""}`;
   const times = [
     `${lang().event}：${item.eventTime ? formatBeijing(item.eventTime) : lang().unknown}`,
-    `${lang().published}：${item.publishedAt ? formatBeijing(item.publishedAt) : lang().unknown}`,
+    `${lang().published}：${publicationTime(item)}`,
     `${lang().collected}：${collectTime(item)}`,
     `${lang().page}：${formatBeijing(site.data.latest.websiteUpdatedAt)}`
   ];

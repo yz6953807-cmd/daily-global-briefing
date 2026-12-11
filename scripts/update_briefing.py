@@ -19,7 +19,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
@@ -38,6 +38,13 @@ RECENT_DATES = {TODAY, TODAY - timedelta(days=1)}
 MAX_ARTICLES = 8
 MAX_SOURCE_ITEMS = 2
 MAX_GROUP_ITEMS = 4
+SEC_ISSUERS = [
+    ("0000320193", "AAPL"), ("0000789019", "MSFT"), ("0001045810", "NVDA"),
+    ("0001018724", "AMZN"), ("0001652044", "GOOG"), ("0001326801", "META"),
+    ("0001318605", "TSLA"), ("0000019617", "JPM"), ("0000034088", "XOM"),
+    ("0000059478", "LLY"), ("0001067983", "BRK"), ("0001730168", "AVGO"),
+]
+SEC_IMPACT_FORMS = {"8-K", "6-K", "10-K", "10-Q", "S-1", "S-3", "F-1", "F-3", "SC 13D", "SC 13D/A", "SC 13G", "SC 13G/A", "DEF 14A"}
 SOURCE_STATES: dict[str, dict[str, object]] = {}
 NOT_INTEGRATED_SOURCES = {
     "China Ministry of Foreign Affairs": {"status": "not_integrated", "reason": "检查官方英文新闻页未发现可确认的 RSS/Atom/API；不猜测 feed 地址", "url": "https://www.mfa.gov.cn/eng/wjdt_665385/"},
@@ -107,7 +114,6 @@ FEEDS = [
     ("BLS News Releases", "https://www.bls.gov/feed/bls_latest.rss", "财经"),
     ("BEA News Releases", "https://apps.bea.gov/rss/rss.xml", "财经"),
     ("SEC Press Releases", "https://www.sec.gov/news/pressreleases.rss", "财经"),
-    ("SEC EDGAR Latest Filings", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=&company=&dateb=&owner=include&start=0&count=40&output=atom", "财经"),
     ("HKEX News Releases", "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en", "财经"),
     ("European Commission Press Releases", "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "政策"),
     ("White House Releases", "https://www.whitehouse.gov/releases/feed/", "政策"),
@@ -209,7 +215,7 @@ SOURCE_CN = {
     "France 24": "法国 24",
     "Euronews": "欧洲新闻台",
     "SEC Press Releases": "美国证券交易委员会",
-    "SEC EDGAR Latest Filings": "SEC EDGAR 最新申报",
+    "SEC EDGAR Filings": "SEC EDGAR 公司申报",
     "UN News": "联合国新闻",
     "Federal Reserve": "美联储",
     "ECB": "欧洲央行",
@@ -257,7 +263,7 @@ SOURCE_GROUP = {
     "Ars Technica": "tech-media",
     "OpenAI News": "official-institutions",
     "SEC Press Releases": "official-institutions",
-    "SEC EDGAR Latest Filings": "official-institutions",
+    "SEC EDGAR Filings": "official-institutions",
     "UN News": "official-institutions",
     "Federal Reserve": "official-institutions",
     "ECB": "official-institutions",
@@ -291,6 +297,7 @@ class FeedItem:
     score: float = 0.0
     source_type: str = "media"
     event_time: datetime | None = None
+    published_date: str | None = None
     event_location: dict[str, object] | None = None
     connections: list[dict[str, object]] = field(default_factory=list)
     collected_at: datetime = RUN_STARTED_AT
@@ -436,7 +443,7 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
 
 
 OFFICIAL_SOURCES = {
-    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases", "SEC EDGAR Latest Filings",
+    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases", "SEC EDGAR Filings",
     "UN News", "ECB", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
     "White House Releases", "IMF SDMX Updates", "PBOC",
 }
@@ -519,6 +526,65 @@ def collect_hkma() -> list[FeedItem]:
         return []
 
 
+def collect_sec_edgar() -> list[FeedItem]:
+    """Read recent filing metadata from the SEC's free submissions JSON API."""
+    result: list[FeedItem] = []
+    failed: list[str] = []
+    checked = 0
+    for cik, ticker in SEC_ISSUERS:
+        url = f"https://data.sec.gov/submissions/CIK{cik}.json"
+        try:
+            payload = json.loads(fetch_url(url, timeout=20))
+            checked += 1
+            recent = payload.get("filings", {}).get("recent", {})
+            company = clean_text(payload.get("name", ticker), 100)
+            forms = recent.get("form", [])
+            for index, form in enumerate(forms[:80]):
+                if form not in SEC_IMPACT_FORMS:
+                    continue
+                filing_date = recent.get("filingDate", [""])[index]
+                if not filing_date:
+                    continue
+                try:
+                    if date.fromisoformat(filing_date) not in RECENT_DATES:
+                        continue
+                except ValueError:
+                    continue
+                accession = recent.get("accessionNumber", [""])[index]
+                primary_document = recent.get("primaryDocument", [""])[index]
+                if not accession or not primary_document:
+                    continue
+                accession_path = accession.replace("-", "")
+                link = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession_path}/{primary_document}"
+                accepted = recent.get("acceptanceDateTime", [""])[index]
+                published = parse_date(accepted)
+                description = clean_text(recent.get("primaryDocDescription", [""])[index], 240)
+                title = f"{ticker}: Form {form} filing" + (f" — {description}" if description else "")
+                result.append(FeedItem(
+                    title=clean_text(title, 180), link=link, source="SEC EDGAR Filings",
+                    category="财经", summary=description, published=published,
+                    source_type="official", published_date=filing_date,
+                    collected_at=datetime.now(TZ),
+                ))
+                if sum(item.source == "SEC EDGAR Filings" and item.title.startswith(ticker + ":") for item in result) >= 2:
+                    break
+        except Exception as exc:
+            failed.append(ticker)
+            log(f"SEC EDGAR API failed: {ticker}: {exc}")
+        time.sleep(0.15)
+
+    SOURCE_STATES["SEC EDGAR Filings"] = {
+        "status": "ok" if checked == len(SEC_ISSUERS) else ("partial" if checked else "error"),
+        "items": len(result),
+        "checkedCompanies": checked,
+        "totalCompanies": len(SEC_ISSUERS),
+        "failedCompanies": failed,
+        "checkedAt": RUN_STARTED_AT.isoformat(timespec="seconds"),
+        "url": "https://data.sec.gov/submissions/CIK##########.json",
+    }
+    return result
+
+
 def infer_categories(item: FeedItem) -> list[str]:
     text = f"{item.title} {item.summary}".lower()
     cats = {item.category}
@@ -561,7 +627,14 @@ def published_local_date(item: FeedItem):
 
 
 def is_recent_publication(item: FeedItem) -> bool:
-    return published_local_date(item) in RECENT_DATES or item.published is None
+    if item.published is not None:
+        return published_local_date(item) in RECENT_DATES
+    if item.published_date:
+        try:
+            return date.fromisoformat(item.published_date) in RECENT_DATES
+        except ValueError:
+            return False
+    return True
 
 
 def source_group(source: str) -> str:
@@ -637,6 +710,7 @@ def collect_items() -> list[FeedItem]:
     for source, url, category in FEEDS:
         all_items.extend(parse_feed(source, url, category))
         time.sleep(0.2)
+    all_items.extend(collect_sec_edgar())
     all_items.extend(collect_gdelt())
     all_items.extend(collect_hkma())
 
@@ -673,7 +747,9 @@ def item_payload(items: list[FeedItem]) -> list[dict[str, object]]:
                 "layer": info_layer(item),
                 "eventTime": item.event_time.astimezone(TZ).isoformat(timespec="minutes") if item.event_time else None,
                 "publishedAt": item.published.astimezone(TZ).isoformat(timespec="minutes") if item.published else None,
-                "published": item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M") if item.published else "未知",
+                "publishedDate": item.published_date or (item.published.astimezone(TZ).strftime("%Y-%m-%d") if item.published else None),
+                "publishedPrecision": "minute" if item.published else ("date" if item.published_date else "unknown"),
+                "published": item.published.astimezone(TZ).strftime("%Y-%m-%d %H:%M") if item.published else (item.published_date or "未知"),
                 "collectedAt": item.collected_at.astimezone(TZ).isoformat(timespec="seconds"),
                 "summary": item.summary,
                 "url": item.link,
