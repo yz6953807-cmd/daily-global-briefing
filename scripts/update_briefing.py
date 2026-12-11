@@ -107,6 +107,7 @@ FEEDS = [
     ("BLS News Releases", "https://www.bls.gov/feed/bls_latest.rss", "财经"),
     ("BEA News Releases", "https://apps.bea.gov/rss/rss.xml", "财经"),
     ("SEC Press Releases", "https://www.sec.gov/news/pressreleases.rss", "财经"),
+    ("SEC EDGAR Latest Filings", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=&company=&dateb=&owner=include&start=0&count=40&output=atom", "财经"),
     ("HKEX News Releases", "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en", "财经"),
     ("European Commission Press Releases", "https://ec.europa.eu/commission/presscorner/api/rss?language=en", "政策"),
     ("White House Releases", "https://www.whitehouse.gov/releases/feed/", "政策"),
@@ -208,6 +209,7 @@ SOURCE_CN = {
     "France 24": "法国 24",
     "Euronews": "欧洲新闻台",
     "SEC Press Releases": "美国证券交易委员会",
+    "SEC EDGAR Latest Filings": "SEC EDGAR 最新申报",
     "UN News": "联合国新闻",
     "Federal Reserve": "美联储",
     "ECB": "欧洲央行",
@@ -255,6 +257,7 @@ SOURCE_GROUP = {
     "Ars Technica": "tech-media",
     "OpenAI News": "official-institutions",
     "SEC Press Releases": "official-institutions",
+    "SEC EDGAR Latest Filings": "official-institutions",
     "UN News": "official-institutions",
     "Federal Reserve": "official-institutions",
     "ECB": "official-institutions",
@@ -433,7 +436,7 @@ def parse_feed(source: str, url: str, category: str) -> list[FeedItem]:
 
 
 OFFICIAL_SOURCES = {
-    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases",
+    "Federal Reserve", "BLS News Releases", "BEA News Releases", "SEC Press Releases", "SEC EDGAR Latest Filings",
     "UN News", "ECB", "HKEX News Releases", "HKMA Press Releases", "European Commission Press Releases", "Bank of Japan",
     "White House Releases", "IMF SDMX Updates", "PBOC",
 }
