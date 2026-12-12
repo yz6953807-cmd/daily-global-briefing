@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T06:49:38+08:00",
-  "websiteUpdatedAt": "2026-12-12T06:51:30+08:00",
+  "generatedAt": "2026-12-12T20:06:59+08:00",
+  "websiteUpdatedAt": "2026-12-12T20:08:37+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-12",
   "report": {
@@ -83,8 +83,61 @@
         "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "title_en": "2. Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "title_cn": "2. 原文标题（未翻译）：EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+        "title_en": "2. EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+        "tag_cn": "政策 · 能源",
+        "tag_en": "Policy · Energy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 17:25",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+          "来源摘要：The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more."
+        ],
+        "paragraphs_en": [
+          "Original headline: EU agrees 22nd sanctions package against Russia, targeting athletes and shipping. Publisher timestamp (Asia/Shanghai): 2026-12-12 17:25. Summary: The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+        "title_en": "3. Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -134,59 +187,6 @@
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
         "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：HRW urges probe into alleged war crimes in Tigray",
-        "title_en": "3. HRW urges probe into alleged war crimes in Tigray",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-12 05:21",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：HRW urges probe into alleged war crimes in Tigray",
-          "来源摘要：First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies."
-        ],
-        "paragraphs_en": [
-          "Original headline: HRW urges probe into alleged war crimes in Tigray. Publisher timestamp (Asia/Shanghai): 2026-12-12 05:21. Summary: First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray"
       },
       {
         "title_cn": "4. 原文标题（未翻译）：More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -242,61 +242,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-        "title_en": "5. Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-        "tag_cn": "政策 · 能源",
-        "tag_en": "Policy · Energy",
-        "points": [
-          {
-            "value": "欧洲新闻台",
-            "value_en": "Euronews",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-11 04:11",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-          "来源摘要：Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities."
-        ],
-        "paragraphs_en": [
-          "Original headline: Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference. Publisher timestamp (Asia/Shanghai): 2026-12-11 04:11. Summary: Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "欧洲新闻台",
-        "source_en": "Euronews",
-        "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "title_en": "6. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "title_cn": "5. 原文标题（未翻译）：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "title_en": "5. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -346,6 +293,59 @@
         "source": "TechCrunch 科技媒体",
         "source_en": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Ryanair data breach exposes personal details of 500,000 passengers",
+        "title_en": "6. Ryanair data breach exposes personal details of 500,000 passengers",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 11:45",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Ryanair data breach exposes personal details of 500,000 passengers",
+          "来源摘要：A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches."
+        ],
+        "paragraphs_en": [
+          "Original headline: Ryanair data breach exposes personal details of 500,000 passengers. Publisher timestamp (Asia/Shanghai): 2026-12-12 11:45. Summary: A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
       },
       {
         "title_cn": "7. 原文标题（未翻译）：Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
@@ -401,19 +401,19 @@
         "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
-        "title_en": "8. Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "8. 原文标题（未翻译）：Cyber security stocks soar as AI fears mount",
+        "title_en": "8. Cyber security stocks soar as AI fears mount",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "arXiv 机器学习论文库",
-            "value_en": "arXiv Machine Learning",
+            "value": "金融时报",
+            "value_en": "Financial Times",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-11 13:00",
+            "value": "2026-12-12 05:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,20 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
-          "来源摘要：arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call True first of 32 for 1…"
+          "原文标题：Cyber security stocks soar as AI fears mount",
+          "来源摘要：Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats"
         ],
         "paragraphs_en": [
-          "Original headline: Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training. Publisher timestamp (Asia/Shanghai): 2026-12-11 13:00. Summary: arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call True first of 32 for 1…",
+          "Original headline: Cyber security stocks soar as AI fears mount. Publisher timestamp (Asia/Shanghai): 2026-12-12 05:00. Summary: Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "arXiv 机器学习论文库",
-        "source_en": "arXiv Machine Learning",
-        "url": "https://arxiv.org/abs/2612.15723"
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,9 +467,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-11T18:10+08:00",
       "published": "2026-12-11 18:10",
-      "collectedAt": "2026-12-12T06:49:41+08:00",
+      "collectedAt": "2026-12-12T20:07:02+08:00",
       "summary": "Global stock markets fall over fears US will continue to raise interest rates Oil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by US politicians and the ousting of Benjamin Netanyahu as Israel’s prime minister. The US House of Representatives approved a resolution on Thursday for a fourth time seeking to stop the US-Israeli war on Iran unless Congress authorises hostilities. Continue reading...",
       "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+    },
+    {
+      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T17:25+08:00",
+      "published": "2026-12-12 17:25",
+      "collectedAt": "2026-12-12T20:07:09+08:00",
+      "summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
+      "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
     },
     {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -480,22 +493,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-11T23:29+08:00",
       "published": "2026-12-11 23:29",
-      "collectedAt": "2026-12-12T06:49:40+08:00",
+      "collectedAt": "2026-12-12T20:07:01+08:00",
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-    },
-    {
-      "title": "HRW urges probe into alleged war crimes in Tigray",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-12T05:21+08:00",
-      "published": "2026-12-12 05:21",
-      "collectedAt": "2026-12-12T06:49:46+08:00",
-      "summary": "First, the shelling of two towns in Tigray by the Ethiopian army in September left at least 62 civilians dead or wounded. Then, Nairobian residents urged to reduce water consumption or risk seeing the Kenyan capital run dry by April 2027. And, Malawi's foreign currency crisis is pushing the country's healthcare system to the brink. A major concern in a country that imports more than 80% of its medical and surgical supplies.",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray"
     },
     {
       "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
@@ -506,22 +506,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-11T09:34+08:00",
       "published": "2026-12-11 09:34",
-      "collectedAt": "2026-12-12T06:49:42+08:00",
+      "collectedAt": "2026-12-12T20:07:04+08:00",
       "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
       "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Putin gives no timeline to end war on Ukraine in marathon end-of-year news conference",
-      "source": "Euronews",
-      "category": "政策",
-      "categories": "政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-11T04:11+08:00",
-      "published": "2026-12-11 04:11",
-      "collectedAt": "2026-12-12T06:49:46+08:00",
-      "summary": "Russian President Vladimir Putin said he would increase military presence in the Kaliningrad exclave amid rising tensions with NATO. He also highlighted Russia’s nuclear capabilities.",
-      "url": "https://www.euronews.com/2026/12/10/putin-gives-no-timeline-to-end-war-on-ukraine-in-marathon-end-of-year-news-conference"
     },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -532,9 +519,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-12T04:57+08:00",
       "published": "2026-12-12 04:57",
-      "collectedAt": "2026-12-12T06:49:43+08:00",
+      "collectedAt": "2026-12-12T20:07:05+08:00",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T11:45+08:00",
+      "published": "2026-12-12 11:45",
+      "collectedAt": "2026-12-12T20:07:09+08:00",
+      "summary": "A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.",
+      "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
@@ -545,74 +545,74 @@
       "eventTime": null,
       "publishedAt": "2026-12-12T03:55+08:00",
       "published": "2026-12-12 03:55",
-      "collectedAt": "2026-12-12T06:49:44+08:00",
+      "collectedAt": "2026-12-12T20:07:05+08:00",
       "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
       "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy"
     },
     {
-      "title": "Teach One Model, Read It in Another: Moving Fine-Tuned Facts Between LLMs Without Training",
-      "source": "arXiv Machine Learning",
-      "category": "AI",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-11T13:00+08:00",
-      "published": "2026-12-11 13:00",
-      "collectedAt": "2026-12-12T06:50:00+08:00",
-      "summary": "arXiv:2612.15723v1 Announce Type: new Abstract: Reward models, guards and verifiers emit one verdict token and never reproduce the text they judge. Does such training still store what the statements say, and where? We train LoRA adapters to label statements about invented people True or False, then switch each adapter on only at chosen tokens. In seven models from five developers, switching the adapter on only at the person's name makes the frozen base model rank the value it learned to call True first of 32 for 1…",
-      "url": "https://arxiv.org/abs/2612.15723"
-    },
-    {
-      "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-12T03:43+08:00",
-      "published": "2026-12-12 03:43",
-      "collectedAt": "2026-12-12T06:49:45+08:00",
-      "summary": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss"
-    },
-    {
-      "title": "US stocks recover after sell-off",
+      "title": "Cyber security stocks soar as AI fears mount",
       "source": "Financial Times",
       "category": "财经",
-      "categories": "财经 · 能源 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-12T05:09+08:00",
-      "published": "2026-12-12 05:09",
-      "collectedAt": "2026-12-12T06:49:39+08:00",
-      "summary": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
-      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-12T05:00+08:00",
+      "published": "2026-12-12 05:00",
+      "collectedAt": "2026-12-12T20:07:00+08:00",
+      "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1"
     },
     {
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
+      "title": "Exclusive: The lawyer who fled Madagascar while fighting for her father",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T17:18+08:00",
+      "published": "2026-12-12 17:18",
+      "collectedAt": "2026-12-12T20:07:06+08:00",
+      "summary": "One family’s ordeal raises fears of political repression under military rule.",
+      "url": "https://www.aljazeera.com/features/2026/12/12/exclusive-the-lawyer-who-fled-madagascar-while-fighting-for-her-father?traffic_source=rss"
+    },
+    {
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T13:00+08:00",
+      "published": "2026-12-12 13:00",
+      "collectedAt": "2026-12-12T20:07:24+08:00",
+      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budge…",
+      "url": "https://arxiv.org/abs/2612.15908"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
       "category": "财经",
-      "categories": "财经 · 政策 · AI",
+      "categories": "财经 · 政策",
       "layer": "official_raw",
       "eventTime": null,
-      "publishedAt": "2026-12-12T00:00+08:00",
-      "published": "2026-12-12 00:00",
-      "collectedAt": "2026-12-12T06:49:58+08:00",
-      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-12T20:08:37+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "source": "MIT Technology Review",
-      "category": "科技",
-      "categories": "科技 · AI",
+      "title": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-11T21:10+08:00",
-      "published": "2026-12-11 21:10",
-      "collectedAt": "2026-12-12T06:49:43+08:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-12T20:07:02+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
     }
   ]
 }
