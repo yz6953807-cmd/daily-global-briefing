@@ -1,0 +1,618 @@
+{
+  "generatedAt": "2026-12-13T12:47:44+08:00",
+  "websiteUpdatedAt": "2026-12-13T12:48:43+08:00",
+  "timezone": "Asia/Shanghai",
+  "date": "2026-12-13",
+  "report": {
+    "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
+    "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
+    "metrics": [
+      {
+        "value": "8",
+        "cn": "今日入选重点条目",
+        "en": "selected items"
+      },
+      {
+        "value": "8",
+        "cn": "覆盖公开来源数量",
+        "en": "public sources covered"
+      },
+      {
+        "value": "Asia/Shanghai",
+        "cn": "统一显示时区",
+        "en": "display timezone"
+      },
+      {
+        "value": "原始链接",
+        "cn": "逐条可追溯",
+        "en": "source traceability"
+      }
+    ],
+    "articles": [
+      {
+        "title_cn": "1. 原文标题（未翻译）：Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+        "title_en": "1. Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 00:07",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+          "来源摘要：SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space. Publisher timestamp (Asia/Shanghai): 2026-12-12 00:07. Summary: SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Researchers derailed AI cyberattacks with video games",
+        "title_en": "2. Researchers derailed AI cyberattacks with video games",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-13 03:13",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Researchers derailed AI cyberattacks with video games",
+          "来源摘要：Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+        ],
+        "paragraphs_en": [
+          "Original headline: Researchers derailed AI cyberattacks with video games. Publisher timestamp (Asia/Shanghai): 2026-12-13 03:13. Summary: Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Iran expands attacks to throttle Gulf oil exports",
+        "title_en": "3. Iran expands attacks to throttle Gulf oil exports",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 22:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Iran expands attacks to throttle Gulf oil exports",
+          "来源摘要：Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman"
+        ],
+        "paragraphs_en": [
+          "Original headline: Iran expands attacks to throttle Gulf oil exports. Publisher timestamp (Asia/Shanghai): 2026-12-12 22:00. Summary: Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+        "title_en": "4. EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+        "tag_cn": "政策 · 能源",
+        "tag_en": "Policy · Energy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 17:25",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+          "来源摘要：The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more."
+        ],
+        "paragraphs_en": [
+          "Original headline: EU agrees 22nd sanctions package against Russia, targeting athletes and shipping. Publisher timestamp (Asia/Shanghai): 2026-12-12 17:25. Summary: The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "title_en": "5. U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "CNBC 世界新闻",
+            "value_en": "CNBC World News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 04:23",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+          "来源摘要：A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower."
+        ],
+        "paragraphs_en": [
+          "Original headline: U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue. Publisher timestamp (Asia/Shanghai): 2026-12-12 04:23. Summary: A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 世界新闻",
+        "source_en": "CNBC World News",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "title_en": "6. SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 04:57",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "来源摘要：SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+        ],
+        "paragraphs_en": [
+          "Original headline: SpaceX is building a 64-foot wall around its data center. Will it stop complaints?. Publisher timestamp (Asia/Shanghai): 2026-12-12 04:57. Summary: SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Ryanair data breach exposes personal details of 500,000 passengers",
+        "title_en": "7. Ryanair data breach exposes personal details of 500,000 passengers",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-12 11:45",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Ryanair data breach exposes personal details of 500,000 passengers",
+          "来源摘要：A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches."
+        ],
+        "paragraphs_en": [
+          "Original headline: Ryanair data breach exposes personal details of 500,000 passengers. Publisher timestamp (Asia/Shanghai): 2026-12-12 11:45. Summary: A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_en": "8. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "香港金融管理局",
+            "value_en": "HKMA Press Releases",
+            "cn": "信息层级：官方原始信息",
+            "en": "information layer"
+          },
+          {
+            "value": "未知",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+          "来源摘要：来源未提供摘要；请打开原文核对。"
+        ],
+        "paragraphs_en": [
+          "Original headline: HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "香港金融管理局",
+        "source_en": "HKMA Press Releases",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+      }
+    ],
+    "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+    "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
+  },
+  "sourceItems": [
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T00:07+08:00",
+      "published": "2026-12-12 00:07",
+      "collectedAt": "2026-12-13T12:47:47+08:00",
+      "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas turbines that produced a plume of air pollution large enough to be detected from space, according to a newly published study. Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to identify concentrated sources of nitrogen oxides, harmful…",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-13T03:13+08:00",
+      "published": "2026-12-13 03:13",
+      "collectedAt": "2026-12-13T12:47:49+08:00",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+    },
+    {
+      "title": "Iran expands attacks to throttle Gulf oil exports",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T22:00+08:00",
+      "published": "2026-12-12 22:00",
+      "collectedAt": "2026-12-13T12:47:44+08:00",
+      "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+    },
+    {
+      "title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T17:25+08:00",
+      "published": "2026-12-12 17:25",
+      "collectedAt": "2026-12-13T12:47:50+08:00",
+      "summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
+      "url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping"
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "source": "CNBC World News",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T04:23+08:00",
+      "published": "2026-12-12 04:23",
+      "collectedAt": "2026-12-13T12:47:45+08:00",
+      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T04:57+08:00",
+      "published": "2026-12-12 04:57",
+      "collectedAt": "2026-12-13T12:47:48+08:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+    },
+    {
+      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T11:45+08:00",
+      "published": "2026-12-12 11:45",
+      "collectedAt": "2026-12-13T12:47:50+08:00",
+      "summary": "A cyberattack on a third-party payment provider exposed the personal information of hundreds of thousands of Ryanair customers. Two other European airlines also reported data breaches.",
+      "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-13T12:48:43+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-13T12:47:46+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers"
+    },
+    {
+      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-13T00:09+08:00",
+      "published": "2026-12-13 00:09",
+      "collectedAt": "2026-12-13T12:47:50+08:00",
+      "summary": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war.",
+      "url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right"
+    },
+    {
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T13:00+08:00",
+      "published": "2026-12-12 13:00",
+      "collectedAt": "2026-12-13T12:48:03+08:00",
+      "summary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budge…",
+      "url": "https://arxiv.org/abs/2612.15908"
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-12T00:00+08:00",
+      "published": "2026-12-12 00:00",
+      "collectedAt": "2026-12-13T12:48:02+08:00",
+      "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+    }
+  ]
+}
