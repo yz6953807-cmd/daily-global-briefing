@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T14:04:34+08:00",
-  "websiteUpdatedAt": "2026-12-15T14:07:14+08:00",
+  "generatedAt": "2026-12-16T10:30:58+08:00",
+  "websiteUpdatedAt": "2026-12-16T10:32:10+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,19 +30,19 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-        "title_en": "1. White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
+        "title_cn": "1. 原文标题（未翻译）：New York Fed President Williams points to more rate hikes, cites AI's impact",
+        "title_en": "1. New York Fed President Williams points to more rate hikes, cites AI's impact",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "卫报商业频道",
-            "value_en": "The Guardian Business",
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-15 01:21",
+            "value": "2026-12-16 04:34",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -67,242 +67,30 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-          "来源摘要：White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination. Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal be…"
+          "原文标题：New York Fed President Williams points to more rate hikes, cites AI's impact",
+          "来源摘要：Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
         ],
         "paragraphs_en": [
-          "Original headline: White House holds hearing on Lisa Cook in latest effort to oust Fed governor. Publisher timestamp (Asia/Shanghai): 2026-12-15 01:21. Summary: White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination. Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal be…",
+          "Original headline: New York Fed President Williams points to more rate hikes, cites AI's impact. Publisher timestamp (Asia/Shanghai): 2026-12-16 04:34. Summary: Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报商业频道",
-        "source_en": "The Guardian Business",
-        "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-        "title_en": "2. ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
+        "title_cn": "2. 原文标题（未翻译）：Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+        "title_en": "2. Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "CNBC 世界新闻",
-            "value_en": "CNBC World News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-14 22:32",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-          "来源摘要：Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales."
-        ],
-        "paragraphs_en": [
-          "Original headline: ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20. Publisher timestamp (Asia/Shanghai): 2026-12-14 22:32. Summary: Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 世界新闻",
-        "source_en": "CNBC World News",
-        "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：BP inks $3.6 billion deal to exit North Sea production",
-        "title_en": "3. BP inks $3.6 billion deal to exit North Sea production",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-15 06:09",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：BP inks $3.6 billion deal to exit North Sea production",
-          "来源摘要：Energy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP’s historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil."
-        ],
-        "paragraphs_en": [
-          "Original headline: BP inks $3.6 billion deal to exit North Sea production. Publisher timestamp (Asia/Shanghai): 2026-12-15 06:09. Summary: Energy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP’s historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：UK blames Russia for energy sector cyberattack, sanctions spy unit",
-        "title_en": "4. UK blames Russia for energy sector cyberattack, sanctions spy unit",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "德国之声",
-            "value_en": "DW News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-14 16:50",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：UK blames Russia for energy sector cyberattack, sanctions spy unit",
-          "来源摘要：A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join."
-        ],
-        "paragraphs_en": [
-          "Original headline: UK blames Russia for energy sector cyberattack, sanctions spy unit. Publisher timestamp (Asia/Shanghai): 2026-12-14 16:50. Summary: A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "5. 原文标题（未翻译）：Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-        "title_en": "5. Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "欧洲新闻台",
-            "value_en": "Euronews",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-14 20:08",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-          "来源摘要：British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector."
-        ],
-        "paragraphs_en": [
-          "Original headline: Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh. Publisher timestamp (Asia/Shanghai): 2026-12-14 20:08. Summary: British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "欧洲新闻台",
-        "source_en": "Euronews",
-        "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：Nvidia tells Amazon it can delay chip payments for up to a year",
-        "title_en": "6. Nvidia tells Amazon it can delay chip payments for up to a year",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "arXiv AI 论文库",
+            "value_en": "arXiv AI",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
@@ -332,11 +120,223 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Nvidia tells Amazon it can delay chip payments for up to a year",
-          "来源摘要：Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy"
+          "原文标题：Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+          "来源摘要：arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when…"
         ],
         "paragraphs_en": [
-          "Original headline: Nvidia tells Amazon it can delay chip payments for up to a year. Publisher timestamp (Asia/Shanghai): 2026-12-15 13:00. Summary: Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
+          "Original headline: Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy. Publisher timestamp (Asia/Shanghai): 2026-12-15 13:00. Summary: arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "arXiv AI 论文库",
+        "source_en": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19234"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Europe takes €260m step towards becoming independent space power",
+        "title_en": "3. Europe takes €260m step towards becoming independent space power",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "卫报科学频道",
+            "value_en": "The Guardian Science",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-16 02:24",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Europe takes €260m step towards becoming independent space power",
+          "来源摘要：Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Co…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Europe takes €260m step towards becoming independent space power. Publisher timestamp (Asia/Shanghai): 2026-12-16 02:24. Summary: Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Co…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科学频道",
+        "source_en": "The Guardian Science",
+        "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Trump ‘totally rejects’ global AI rules, favours US-China approach",
+        "title_en": "4. Trump ‘totally rejects’ global AI rules, favours US-China approach",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-16 08:54",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump ‘totally rejects’ global AI rules, favours US-China approach",
+          "来源摘要：US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump ‘totally rejects’ global AI rules, favours US-China approach. Publisher timestamp (Asia/Shanghai): 2026-12-16 08:54. Summary: US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Israel and EU's top diplomats promise to repair strained relations",
+        "title_en": "5. Israel and EU's top diplomats promise to repair strained relations",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "BBC 世界新闻",
+            "value_en": "BBC World",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-15 22:46",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Israel and EU's top diplomats promise to repair strained relations",
+          "来源摘要：The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank."
+        ],
+        "paragraphs_en": [
+          "Original headline: Israel and EU's top diplomats promise to repair strained relations. Publisher timestamp (Asia/Shanghai): 2026-12-15 22:46. Summary: The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 世界新闻",
+        "source_en": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "title_en": "6. Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-16 09:34",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+          "来源摘要：Group says ‘certain pre-payments’ will be returned following abandonment of deals"
+        ],
+        "paragraphs_en": [
+          "Original headline: Oracle to refund $13.3bn to customers after US tightens AI chip export rules. Publisher timestamp (Asia/Shanghai): 2026-12-16 09:34. Summary: Group says ‘certain pre-payments’ will be returned following abandonment of deals",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -345,11 +345,64 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "金融时报",
         "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1"
+        "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-        "title_en": "7. Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+        "title_cn": "7. 原文标题（未翻译）：Can the US stop Nvidia's AI chips reaching China?",
+        "title_en": "7. Can the US stop Nvidia's AI chips reaching China?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-15 18:43",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Can the US stop Nvidia's AI chips reaching China?",
+          "来源摘要：How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access."
+        ],
+        "paragraphs_en": [
+          "Original headline: Can the US stop Nvidia's AI chips reaching China?. Publisher timestamp (Asia/Shanghai): 2026-12-15 18:43. Summary: How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+        "title_en": "8. Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -360,7 +413,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-15 03:32",
+            "value": "2026-12-16 07:35",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -385,11 +438,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "来源摘要：Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+          "原文标题：Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "来源摘要：Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
         ],
         "paragraphs_en": [
-          "Original headline: Apple says Siri Recap and Live Rewind won’t ship with its latest software update. Publisher timestamp (Asia/Shanghai): 2026-12-15 03:32. Summary: Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+          "Original headline: Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation. Publisher timestamp (Asia/Shanghai): 2026-12-16 07:35. Summary: Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -398,60 +451,7 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "TechCrunch 科技媒体",
         "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：AI vultures devour remains of bankrupt companies and feast on employee data",
-        "title_en": "8. AI vultures devour remains of bankrupt companies and feast on employee data",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "Ars Technica 科技媒体",
-            "value_en": "Ars Technica",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-14 20:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：AI vultures devour remains of bankrupt companies and feast on employee data",
-          "来源摘要：FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data."
-        ],
-        "paragraphs_en": [
-          "Original headline: AI vultures devour remains of bankrupt companies and feast on employee data. Publisher timestamp (Asia/Shanghai): 2026-12-14 20:00. Summary: FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "Ars Technica 科技媒体",
-        "source_en": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+        "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -459,160 +459,160 @@
   },
   "sourceItems": [
     {
-      "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-      "source": "The Guardian Business",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "source": "CNBC Top News",
       "category": "财经",
       "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-15T01:21+08:00",
-      "published": "2026-12-15 01:21",
-      "collectedAt": "2026-12-15T14:04:37+08:00",
-      "summary": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal Donald Trump’s battle to oust the US Federal Reserve governor Lisa Cook from her seat continued on Monday, with White House officials conducting a closed-door hearing over whether to move forward with her termination. Trump abruptly fired Cook from the Fed’s rate-setting board in 2025, leveling allegations of mortgage fraud against her. In June, the US supreme court ruled that Cook’s firing was illegal be…",
-      "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
+      "publishedAt": "2026-12-16T04:34+08:00",
+      "published": "2026-12-16 04:34",
+      "collectedAt": "2026-12-16T10:31:00+08:00",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
     },
     {
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "source": "CNBC World News",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-14T22:32+08:00",
-      "published": "2026-12-14 22:32",
-      "collectedAt": "2026-12-15T14:04:36+08:00",
-      "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
-      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-    },
-    {
-      "title": "BP inks $3.6 billion deal to exit North Sea production",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · 能源",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-15T06:09+08:00",
-      "published": "2026-12-15 06:09",
-      "collectedAt": "2026-12-15T14:04:41+08:00",
-      "summary": "Energy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP’s historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil.",
-      "url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production"
-    },
-    {
-      "title": "UK blames Russia for energy sector cyberattack, sanctions spy unit",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-14T16:50+08:00",
-      "published": "2026-12-14 16:50",
-      "collectedAt": "2026-12-15T14:04:41+08:00",
-      "summary": "A cyberattack on Britain's energy sector has been traced by UK officials to a Russian unit also blamed for targeting Poland's power grid. The UK has imposed sanctions ahead of a G20 summit Putin is expected to join.",
-      "url": "https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80215510?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "title": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
-      "source": "Euronews",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-14T20:08+08:00",
-      "published": "2026-12-14 20:08",
-      "collectedAt": "2026-12-15T14:04:42+08:00",
-      "summary": "British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
-      "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh"
-    },
-    {
-      "title": "Nvidia tells Amazon it can delay chip payments for up to a year",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · AI",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-15T13:00+08:00",
       "published": "2026-12-15 13:00",
-      "collectedAt": "2026-12-15T14:04:35+08:00",
-      "summary": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
-      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1"
+      "collectedAt": "2026-12-16T10:31:22+08:00",
+      "summary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when…",
+      "url": "https://arxiv.org/abs/2612.19234"
     },
     {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "title": "Europe takes €260m step towards becoming independent space power",
+      "source": "The Guardian Science",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-16T02:24+08:00",
+      "published": "2026-12-16 02:24",
+      "collectedAt": "2026-12-16T10:31:02+08:00",
+      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Co…",
+      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+    },
+    {
+      "title": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-16T08:54+08:00",
+      "published": "2026-12-16 08:54",
+      "collectedAt": "2026-12-16T10:31:07+08:00",
+      "summary": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the technology is advancing faster than efforts to control its risks.",
+      "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+    },
+    {
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "source": "BBC World",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-15T22:46+08:00",
+      "published": "2026-12-15 22:46",
+      "collectedAt": "2026-12-16T10:31:03+08:00",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-16T09:34+08:00",
+      "published": "2026-12-16 09:34",
+      "collectedAt": "2026-12-16T10:30:58+08:00",
+      "summary": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+      "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Can the US stop Nvidia's AI chips reaching China?",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-15T18:43+08:00",
+      "published": "2026-12-15 18:43",
+      "collectedAt": "2026-12-16T10:31:06+08:00",
+      "summary": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
+      "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "source": "TechCrunch",
       "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "categories": "财经 · 科技 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-15T03:32+08:00",
-      "published": "2026-12-15 03:32",
-      "collectedAt": "2026-12-15T14:04:39+08:00",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+      "publishedAt": "2026-12-16T07:35+08:00",
+      "published": "2026-12-16 07:35",
+      "collectedAt": "2026-12-16T10:31:03+08:00",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
     },
     {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "source": "Ars Technica",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-14T20:00+08:00",
-      "published": "2026-12-14 20:00",
-      "collectedAt": "2026-12-15T14:04:40+08:00",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
-    },
-    {
-      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-15T10:22+08:00",
-      "published": "2026-12-15 10:22",
-      "collectedAt": "2026-12-15T14:04:41+08:00",
-      "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
-    },
-    {
-      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-      "source": "HKMA Press Releases",
-      "category": "财经",
-      "categories": "财经 · 政策",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-15T14:07:14+08:00",
-      "summary": "",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
-    },
-    {
-      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
       "source": "UN News",
       "category": "政策",
       "categories": "政策 · AI",
       "layer": "official_raw",
       "eventTime": null,
-      "publishedAt": "2026-12-14T20:00+08:00",
-      "published": "2026-12-14 20:00",
-      "collectedAt": "2026-12-15T14:04:53+08:00",
-      "summary": "The human cost of Russia’s full-scale invasion of Ukraine has now reached its highest level since 2022, UN human rights chief Volker Türk said at the Interactive Dialogue on the human rights situation in Ukraine on Monday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169001"
+      "publishedAt": "2026-12-15T20:00+08:00",
+      "published": "2026-12-15 20:00",
+      "collectedAt": "2026-12-16T10:31:18+08:00",
+      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005"
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "source": "The Verge",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "source": "NASA News",
       "category": "科技",
-      "categories": "财经 · 科技 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-15T03:00+08:00",
-      "published": "2026-12-15 03:00",
-      "collectedAt": "2026-12-15T14:04:40+08:00",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      "publishedAt": "2026-12-16T08:30+08:00",
+      "published": "2026-12-16 08:30",
+      "collectedAt": "2026-12-16T10:31:22+08:00",
+      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+    },
+    {
+      "title": "How is Sudan’s war testing regional alliances?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-16T08:11+08:00",
+      "published": "2026-12-16 08:11",
+      "collectedAt": "2026-12-16T10:31:05+08:00",
+      "summary": "Rising tensions along Sudan’s border with Ethiopia raise questions over Cairo’s military options.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss"
+    },
+    {
+      "title": "STAT+: UnitedHealth wins dismissal of Medicare Advantage fraud lawsuit",
+      "source": "STAT News",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-15T16:59+08:00",
+      "published": "2026-12-15 16:59",
+      "collectedAt": "2026-12-16T10:31:22+08:00",
+      "summary": "A judge has tossed out a federal lawsuit against UnitedHealth Group over Medicare Advantage payments, a major victory for the insurer.",
+      "url": "https://www.statnews.com/2026/12/15/medicare-advantage-lawsuit-dismissal-unitedhealth-justice-department/?utm_campaign=rss"
     }
   ]
 }
