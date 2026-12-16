@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T21:56:10+08:00",
-  "websiteUpdatedAt": "2026-12-16T21:57:33+08:00",
+  "generatedAt": "2026-12-17T06:03:41+08:00",
+  "websiteUpdatedAt": "2026-12-17T06:05:23+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -42,7 +42,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-16 13:55",
+            "value": "2026-12-16 22:30",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -71,7 +71,7 @@
           "来源摘要：Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
         ],
         "paragraphs_en": [
-          "Original headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-16 13:55. Summary: Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+          "Original headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-16 22:30. Summary: Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -89,8 +89,8 @@
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "CNBC 头条新闻",
-            "value_en": "CNBC Top News",
+            "value": "CNBC 世界新闻",
+            "value_en": "CNBC World News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
@@ -131,24 +131,24 @@
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 头条新闻",
-        "source_en": "CNBC Top News",
+        "source": "CNBC 世界新闻",
+        "source_en": "CNBC World News",
         "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Nvidia stock halves from October’s record high",
-        "title_en": "3. Nvidia stock halves from October’s record high",
+        "title_cn": "3. 原文标题（未翻译）：Four states sue US and Chinese AI giants in demand for safety oversight",
+        "title_en": "3. Four states sue US and Chinese AI giants in demand for safety oversight",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-16 17:16",
+            "value": "2026-12-16 23:25",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -173,11 +173,64 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Nvidia stock halves from October’s record high",
-          "来源摘要：Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition"
+          "原文标题：Four states sue US and Chinese AI giants in demand for safety oversight",
+          "来源摘要：States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of ever…"
         ],
         "paragraphs_en": [
-          "Original headline: Nvidia stock halves from October’s record high. Publisher timestamp (Asia/Shanghai): 2026-12-16 17:16. Summary: Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+          "Original headline: Four states sue US and Chinese AI giants in demand for safety oversight. Publisher timestamp (Asia/Shanghai): 2026-12-16 23:25. Summary: States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of ever…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+        "title_en": "4. Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 00:36",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+          "来源摘要：Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war"
+        ],
+        "paragraphs_en": [
+          "Original headline: Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade. Publisher timestamp (Asia/Shanghai): 2026-12-17 00:36. Summary: Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -186,22 +239,128 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "金融时报",
         "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
+        "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：States sue AI giants to halt ‘ultrahazardous’ AI development",
-        "title_en": "4. States sue AI giants to halt ‘ultrahazardous’ AI development",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
+        "title_cn": "5. 原文标题（未翻译）：China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "title_en": "5. China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "The Verge 科技媒体",
-            "value_en": "The Verge",
+            "value": "Ars Technica 科技媒体",
+            "value_en": "Ars Technica",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-16 21:13",
+            "value": "2026-12-16 23:14",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+          "来源摘要：US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+        ],
+        "paragraphs_en": [
+          "Original headline: China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips. Publisher timestamp (Asia/Shanghai): 2026-12-16 23:14. Summary: US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "Ars Technica 科技媒体",
+        "source_en": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "title_en": "6. Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 03:13",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "来源摘要：Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
+        ],
+        "paragraphs_en": [
+          "Original headline: Cyera, a cybersecurity startup focused on agent safety, raises $1B. Publisher timestamp (Asia/Shanghai): 2026-12-17 03:13. Summary: Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Is Europe ready to fight a hybrid war?",
+        "title_en": "7. Is Europe ready to fight a hybrid war?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 02:03",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,117 +385,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：States sue AI giants to halt ‘ultrahazardous’ AI development",
-          "来源摘要：Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]"
+          "原文标题：Is Europe ready to fight a hybrid war?",
+          "来源摘要：Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains."
         ],
         "paragraphs_en": [
-          "Original headline: States sue AI giants to halt ‘ultrahazardous’ AI development. Publisher timestamp (Asia/Shanghai): 2026-12-16 21:13. Summary: Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "The Verge 科技媒体",
-        "source_en": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-      },
-      {
-        "title_cn": "5. 原文标题（未翻译）：British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-        "title_en": "5. British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-16 14:02",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-          "来源摘要：Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential…"
-        ],
-        "paragraphs_en": [
-          "Original headline: British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts. Publisher timestamp (Asia/Shanghai): 2026-12-16 14:02. Summary: Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：US-China trade tensions run high as tariff truce deadline looms",
-        "title_en": "6. US-China trade tensions run high as tariff truce deadline looms",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-16 19:06",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：US-China trade tensions run high as tariff truce deadline looms",
-          "来源摘要：While the G20 summit in Miami saw the US ink some preliminary trade agreements, a lasting deal with China remains unrealised, with a trade war truce set to expire in early January. Also in this edition: French drivers brace for higher tolls amid a standoff between the government and private highway operators."
-        ],
-        "paragraphs_en": [
-          "Original headline: US-China trade tensions run high as tariff truce deadline looms. Publisher timestamp (Asia/Shanghai): 2026-12-16 19:06. Summary: While the G20 summit in Miami saw the US ink some preliminary trade agreements, a lasting deal with China remains unrealised, with a trade war truce set to expire in early January. Also in this edition: French drivers brace for higher tolls amid a standoff between the government and private highway operators.",
+          "Original headline: Is Europe ready to fight a hybrid war?. Publisher timestamp (Asia/Shanghai): 2026-12-17 02:03. Summary: Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -345,22 +398,22 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "法国 24",
         "source_en": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms"
+        "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Making data security an advantage in the AI era",
-        "title_en": "7. Making data security an advantage in the AI era",
+        "title_cn": "8. 原文标题（未翻译）：Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+        "title_en": "8. Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "MIT 科技评论",
-            "value_en": "MIT Technology Review",
+            "value": "NASA 官方新闻",
+            "value_en": "NASA News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-16 21:00",
+            "value": "2026-12-17 00:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -385,73 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Making data security an advantage in the AI era",
-          "来源摘要：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…"
+          "原文标题：Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "来源摘要：Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]"
         ],
         "paragraphs_en": [
-          "Original headline: Making data security an advantage in the AI era. Publisher timestamp (Asia/Shanghai): 2026-12-16 21:00. Summary: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+          "Original headline: Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt. Publisher timestamp (Asia/Shanghai): 2026-12-17 00:00. Summary: Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "MIT 科技评论",
-        "source_en": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-        "title_en": "8. H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "arXiv 机器学习论文库",
-            "value_en": "arXiv Machine Learning",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-16 13:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-          "来源摘要：arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse g…"
-        ],
-        "paragraphs_en": [
-          "Original headline: H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction. Publisher timestamp (Asia/Shanghai): 2026-12-16 13:00. Summary: arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse g…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "arXiv 机器学习论文库",
-        "source_en": "arXiv Machine Learning",
-        "url": "https://arxiv.org/abs/2612.23073"
+        "source": "NASA 官方新闻",
+        "source_en": "NASA News",
+        "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -465,76 +465,102 @@
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-16T13:55+08:00",
-      "published": "2026-12-16 13:55",
-      "collectedAt": "2026-12-16T21:56:15+08:00",
+      "publishedAt": "2026-12-16T22:30+08:00",
+      "published": "2026-12-16 22:30",
+      "collectedAt": "2026-12-17T06:03:45+08:00",
       "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "source": "CNBC Top News",
-      "category": "财经",
+      "source": "CNBC World News",
+      "category": "政策",
       "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-16T18:12+08:00",
       "published": "2026-12-16 18:12",
-      "collectedAt": "2026-12-16T21:56:13+08:00",
+      "collectedAt": "2026-12-17T06:03:43+08:00",
       "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
       "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
     },
     {
-      "title": "Nvidia stock halves from October’s record high",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-16T17:16+08:00",
-      "published": "2026-12-16 17:16",
-      "collectedAt": "2026-12-16T21:56:11+08:00",
-      "summary": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
-      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1"
-    },
-    {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-16T21:13+08:00",
-      "published": "2026-12-16 21:13",
-      "collectedAt": "2026-12-16T21:56:17+08:00",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-    },
-    {
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "source": "The Guardian Technology",
       "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-16T23:25+08:00",
+      "published": "2026-12-16 23:25",
+      "collectedAt": "2026-12-17T06:03:44+08:00",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of ever…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+    },
+    {
+      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T00:36+08:00",
+      "published": "2026-12-17 00:36",
+      "collectedAt": "2026-12-17T06:03:42+08:00",
+      "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+    },
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "source": "Ars Technica",
+      "category": "科技",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-16T14:02+08:00",
-      "published": "2026-12-16 14:02",
-      "collectedAt": "2026-12-16T21:56:15+08:00",
-      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential…",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+      "publishedAt": "2026-12-16T23:14+08:00",
+      "published": "2026-12-16 23:14",
+      "collectedAt": "2026-12-17T06:03:47+08:00",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
     },
     {
-      "title": "US-China trade tensions run high as tariff truce deadline looms",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-16T19:06+08:00",
-      "published": "2026-12-16 19:06",
-      "collectedAt": "2026-12-16T21:56:19+08:00",
-      "summary": "While the G20 summit in Miami saw the US ink some preliminary trade agreements, a lasting deal with China remains unrealised, with a trade war truce set to expire in early January. Also in this edition: French drivers brace for higher tolls amid a standoff between the government and private highway operators.",
-      "url": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms"
+      "publishedAt": "2026-12-17T03:13+08:00",
+      "published": "2026-12-17 03:13",
+      "collectedAt": "2026-12-17T06:03:46+08:00",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "title": "Is Europe ready to fight a hybrid war?",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T02:03+08:00",
+      "published": "2026-12-17 02:03",
+      "collectedAt": "2026-12-17T06:03:51+08:00",
+      "summary": "Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
+      "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war"
+    },
+    {
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "source": "NASA News",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T00:00+08:00",
+      "published": "2026-12-17 00:00",
+      "collectedAt": "2026-12-17T06:04:03+08:00",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
     },
     {
       "title": "Making data security an advantage in the AI era",
@@ -545,9 +571,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T21:00+08:00",
       "published": "2026-12-16 21:00",
-      "collectedAt": "2026-12-16T21:56:17+08:00",
+      "collectedAt": "2026-12-17T06:03:47+08:00",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
+    },
+    {
+      "title": "Ukraine wants to boost mobilization despite war fatigue",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T04:36+08:00",
+      "published": "2026-12-17 04:36",
+      "collectedAt": "2026-12-17T06:03:50+08:00",
+      "summary": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
+      "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
@@ -558,61 +597,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T13:00+08:00",
       "published": "2026-12-16 13:00",
-      "collectedAt": "2026-12-16T21:56:33+08:00",
+      "collectedAt": "2026-12-17T06:04:03+08:00",
       "summary": "arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse g…",
       "url": "https://arxiv.org/abs/2612.23073"
     },
     {
-      "title": "US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount",
-      "source": "Euronews",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-16T12:54+08:00",
-      "published": "2026-12-16 12:54",
-      "collectedAt": "2026-12-16T21:56:19+08:00",
-      "summary": "Argentina’s main opposition have accused US President Donald Trump of attempting to sway the election tide in his ally Javier Milei’s favour, while Democrat lawmakers accuse the federal government of risking US taxpayer dollars to prop up a friendly government.",
-      "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default"
-    },
-    {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "source": "TechCrunch",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "source": "The Verge",
       "category": "科技",
-      "categories": "财经 · 科技 · 能源 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-16T07:35+08:00",
-      "published": "2026-12-16 07:35",
-      "collectedAt": "2026-12-16T21:56:16+08:00",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-    },
-    {
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "source": "UN News",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-15T20:00+08:00",
-      "published": "2026-12-15 20:00",
-      "collectedAt": "2026-12-16T21:56:31+08:00",
-      "summary": "The people who build or govern the internet and those whose lives continue to be shaped by it have gathered in the Kenyan capital this week to help forge a resilient global digital future amid the promise and threat of artificial intelligence (AI).",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169005"
-    },
-    {
-      "title": "Nidec delisting could derail activist lawsuit against Japanese company",
-      "source": "Nikkei Asia",
-      "category": "财经",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-16T21:56:14+08:00",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/companies/nidec-delisting-could-derail-activist-lawsuit-against-japanese-company"
+      "publishedAt": "2026-12-17T02:20+08:00",
+      "published": "2026-12-17 02:20",
+      "collectedAt": "2026-12-17T06:03:47+08:00",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     }
   ]
 }
