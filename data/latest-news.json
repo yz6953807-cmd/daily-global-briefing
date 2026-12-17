@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:03:41+08:00",
-  "websiteUpdatedAt": "2026-12-17T06:05:23+08:00",
+  "generatedAt": "2026-12-17T10:39:43+08:00",
+  "websiteUpdatedAt": "2026-12-17T10:40:55+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-17",
   "report": {
@@ -42,7 +42,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-16 22:30",
+            "value": "2026-12-17 10:23",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -68,10 +68,10 @@
         ],
         "paragraphs_cn": [
           "原文标题：The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "来源摘要：Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China."
+          "来源摘要：Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
         ],
         "paragraphs_en": [
-          "Original headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-16 22:30. Summary: Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+          "Original headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-17 10:23. Summary: Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -295,8 +295,114 @@
         "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-        "title_en": "6. Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "title_cn": "6. 原文标题（未翻译）：EU appoints de Cos new head of European Central Bank",
+        "title_en": "6. EU appoints de Cos new head of European Central Bank",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 08:38",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：EU appoints de Cos new head of European Central Bank",
+          "来源摘要：Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates."
+        ],
+        "paragraphs_en": [
+          "Original headline: EU appoints de Cos new head of European Central Bank. Publisher timestamp (Asia/Shanghai): 2026-12-17 08:38. Summary: Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Google agrees to $1 billion children's privacy settlement over AI search",
+        "title_en": "7. Google agrees to $1 billion children's privacy settlement over AI search",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 06:37",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Google agrees to $1 billion children's privacy settlement over AI search",
+          "来源摘要：Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access."
+        ],
+        "paragraphs_en": [
+          "Original headline: Google agrees to $1 billion children's privacy settlement over AI search. Publisher timestamp (Asia/Shanghai): 2026-12-17 06:37. Summary: Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+        "title_en": "8. Cyera, a cybersecurity startup focused on agent safety, raises $1B",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -346,112 +452,6 @@
         "source": "TechCrunch 科技媒体",
         "source_en": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Is Europe ready to fight a hybrid war?",
-        "title_en": "7. Is Europe ready to fight a hybrid war?",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-17 02:03",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Is Europe ready to fight a hybrid war?",
-          "来源摘要：Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains."
-        ],
-        "paragraphs_en": [
-          "Original headline: Is Europe ready to fight a hybrid war?. Publisher timestamp (Asia/Shanghai): 2026-12-17 02:03. Summary: Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-        "title_en": "8. Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "NASA 官方新闻",
-            "value_en": "NASA News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-17 00:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-          "来源摘要：Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]"
-        ],
-        "paragraphs_en": [
-          "Original headline: Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt. Publisher timestamp (Asia/Shanghai): 2026-12-17 00:00. Summary: Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "NASA 官方新闻",
-        "source_en": "NASA News",
-        "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -465,10 +465,10 @@
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-16T22:30+08:00",
-      "published": "2026-12-16 22:30",
-      "collectedAt": "2026-12-17T06:03:45+08:00",
-      "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "publishedAt": "2026-12-17T10:23+08:00",
+      "published": "2026-12-17 10:23",
+      "collectedAt": "2026-12-17T10:39:48+08:00",
+      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     },
     {
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T18:12+08:00",
       "published": "2026-12-16 18:12",
-      "collectedAt": "2026-12-17T06:03:43+08:00",
+      "collectedAt": "2026-12-17T10:39:45+08:00",
       "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
       "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T23:25+08:00",
       "published": "2026-12-16 23:25",
-      "collectedAt": "2026-12-17T06:03:44+08:00",
+      "collectedAt": "2026-12-17T10:39:47+08:00",
       "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of ever…",
       "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T00:36+08:00",
       "published": "2026-12-17 00:36",
-      "collectedAt": "2026-12-17T06:03:42+08:00",
+      "collectedAt": "2026-12-17T10:39:44+08:00",
       "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
       "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     },
@@ -519,9 +519,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T23:14+08:00",
       "published": "2026-12-16 23:14",
-      "collectedAt": "2026-12-17T06:03:47+08:00",
+      "collectedAt": "2026-12-17T10:39:50+08:00",
       "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
       "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+    },
+    {
+      "title": "EU appoints de Cos new head of European Central Bank",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T08:38+08:00",
+      "published": "2026-12-17 08:38",
+      "collectedAt": "2026-12-17T10:39:51+08:00",
+      "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
+      "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Google agrees to $1 billion children's privacy settlement over AI search",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T06:37+08:00",
+      "published": "2026-12-17 06:37",
+      "collectedAt": "2026-12-17T10:39:52+08:00",
+      "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
+      "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
     },
     {
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
@@ -532,22 +558,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T03:13+08:00",
       "published": "2026-12-17 03:13",
-      "collectedAt": "2026-12-17T06:03:46+08:00",
+      "collectedAt": "2026-12-17T10:39:49+08:00",
       "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-    },
-    {
-      "title": "Is Europe ready to fight a hybrid war?",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-17T02:03+08:00",
-      "published": "2026-12-17 02:03",
-      "collectedAt": "2026-12-17T06:03:51+08:00",
-      "summary": "Acts of warfare are no longer limited to a battlefield. European countries have faced a rising wave of hybrid threats targeting their populace in recent years, including relentless cyberattacks, disinformation campaigns and attempts to influence crucial elections. What is Europe doing to defend itself in this “hybrid war”? FRANCE 24's Tanishk Saha explains.",
-      "url": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war"
     },
     {
       "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
@@ -558,7 +571,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T00:00+08:00",
       "published": "2026-12-17 00:00",
-      "collectedAt": "2026-12-17T06:04:03+08:00",
+      "collectedAt": "2026-12-17T10:40:06+08:00",
       "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
     },
@@ -571,22 +584,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T21:00+08:00",
       "published": "2026-12-16 21:00",
-      "collectedAt": "2026-12-17T06:03:47+08:00",
+      "collectedAt": "2026-12-17T10:39:50+08:00",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-    },
-    {
-      "title": "Ukraine wants to boost mobilization despite war fatigue",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-17T04:36+08:00",
-      "published": "2026-12-17 04:36",
-      "collectedAt": "2026-12-17T06:03:50+08:00",
-      "summary": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands of men are likely to be affected.",
-      "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
@@ -597,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T13:00+08:00",
       "published": "2026-12-16 13:00",
-      "collectedAt": "2026-12-17T06:04:03+08:00",
+      "collectedAt": "2026-12-17T10:40:07+08:00",
       "summary": "arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse g…",
       "url": "https://arxiv.org/abs/2612.23073"
     },
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T02:20+08:00",
       "published": "2026-12-17 02:20",
-      "collectedAt": "2026-12-17T06:03:47+08:00",
+      "collectedAt": "2026-12-17T10:39:50+08:00",
       "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     }
