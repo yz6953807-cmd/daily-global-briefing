@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T10:39:43+08:00",
-  "websiteUpdatedAt": "2026-12-17T10:40:55+08:00",
+  "generatedAt": "2026-12-17T17:13:19+08:00",
+  "websiteUpdatedAt": "2026-12-17T17:14:22+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-17",
   "report": {
@@ -83,61 +83,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-        "title_en": "2. The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "CNBC 世界新闻",
-            "value_en": "CNBC World News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-16 18:12",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-          "来源摘要：Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks."
-        ],
-        "paragraphs_en": [
-          "Original headline: The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead. Publisher timestamp (Asia/Shanghai): 2026-12-16 18:12. Summary: Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 世界新闻",
-        "source_en": "CNBC World News",
-        "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：Four states sue US and Chinese AI giants in demand for safety oversight",
-        "title_en": "3. Four states sue US and Chinese AI giants in demand for safety oversight",
+        "title_cn": "2. 原文标题（未翻译）：Four states sue US and Chinese AI giants in demand for safety oversight",
+        "title_en": "2. Four states sue US and Chinese AI giants in demand for safety oversight",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -189,19 +136,19 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-        "title_en": "4. Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "3. 原文标题（未翻译）：ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+        "title_en": "3. ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-17 00:36",
+            "value": "2026-12-17 16:01",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,24 +173,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-          "来源摘要：Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war"
+          "原文标题：ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+          "来源摘要：Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets."
         ],
         "paragraphs_en": [
-          "Original headline: Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade. Publisher timestamp (Asia/Shanghai): 2026-12-17 00:36. Summary: Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
+          "Original headline: ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market. Publisher timestamp (Asia/Shanghai): 2026-12-17 16:01. Summary: Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-        "title_en": "5. China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "title_cn": "4. 原文标题（未翻译）：China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+        "title_en": "4. China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -295,8 +242,8 @@
         "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：EU appoints de Cos new head of European Central Bank",
-        "title_en": "6. EU appoints de Cos new head of European Central Bank",
+        "title_cn": "5. 原文标题（未翻译）：EU appoints de Cos new head of European Central Bank",
+        "title_en": "5. EU appoints de Cos new head of European Central Bank",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -346,6 +293,59 @@
         "source": "德国之声",
         "source_en": "DW News",
         "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+        "title_en": "6. US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-17 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+          "来源摘要：Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms"
+        ],
+        "paragraphs_en": [
+          "Original headline: US and UK banks enjoy $2.2tn boost from watered-down capital rules. Publisher timestamp (Asia/Shanghai): 2026-12-17 13:00. Summary: Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1"
       },
       {
         "title_cn": "7. 原文标题（未翻译）：Google agrees to $1 billion children's privacy settlement over AI search",
@@ -467,22 +467,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T10:23+08:00",
       "published": "2026-12-17 10:23",
-      "collectedAt": "2026-12-17T10:39:48+08:00",
+      "collectedAt": "2026-12-17T17:13:22+08:00",
       "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-      "source": "CNBC World News",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-16T18:12+08:00",
-      "published": "2026-12-16 18:12",
-      "collectedAt": "2026-12-17T10:39:45+08:00",
-      "summary": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
-      "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html"
     },
     {
       "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
@@ -493,22 +480,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T23:25+08:00",
       "published": "2026-12-16 23:25",
-      "collectedAt": "2026-12-17T10:39:47+08:00",
+      "collectedAt": "2026-12-17T17:13:21+08:00",
       "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of ever…",
       "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
     },
     {
-      "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
-      "source": "Financial Times",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "source": "CNBC Top News",
       "category": "财经",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-17T00:36+08:00",
-      "published": "2026-12-17 00:36",
-      "collectedAt": "2026-12-17T10:39:44+08:00",
-      "summary": "Ships suffer one of the heaviest weeks of attacks since US and Israel launched the latest war",
-      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-17T16:01+08:00",
+      "published": "2026-12-17 16:01",
+      "collectedAt": "2026-12-17T17:13:20+08:00",
+      "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
     },
     {
       "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
@@ -519,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T23:14+08:00",
       "published": "2026-12-16 23:14",
-      "collectedAt": "2026-12-17T10:39:50+08:00",
+      "collectedAt": "2026-12-17T17:13:24+08:00",
       "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
       "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
     },
@@ -532,9 +519,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T08:38+08:00",
       "published": "2026-12-17 08:38",
-      "collectedAt": "2026-12-17T10:39:51+08:00",
+      "collectedAt": "2026-12-17T17:13:25+08:00",
       "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate of a relatively loose monetary policy with lower interest rates.",
       "url": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T13:00+08:00",
+      "published": "2026-12-17 13:00",
+      "collectedAt": "2026-12-17T17:13:19+08:00",
+      "summary": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+      "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1"
     },
     {
       "title": "Google agrees to $1 billion children's privacy settlement over AI search",
@@ -545,7 +545,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T06:37+08:00",
       "published": "2026-12-17 06:37",
-      "collectedAt": "2026-12-17T10:39:52+08:00",
+      "collectedAt": "2026-12-17T17:13:25+08:00",
       "summary": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday. Google said schools and parents worldwide would be able to choose which search features children could access.",
       "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
     },
@@ -558,9 +558,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T03:13+08:00",
       "published": "2026-12-17 03:13",
-      "collectedAt": "2026-12-17T10:39:49+08:00",
+      "collectedAt": "2026-12-17T17:13:23+08:00",
       "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "财经 · 科技 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-17T13:00+08:00",
+      "published": "2026-12-17 13:00",
+      "collectedAt": "2026-12-17T17:13:38+08:00",
+      "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as sel…",
+      "url": "https://arxiv.org/abs/2612.25603"
     },
     {
       "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
@@ -571,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T00:00+08:00",
       "published": "2026-12-17 00:00",
-      "collectedAt": "2026-12-17T10:40:06+08:00",
+      "collectedAt": "2026-12-17T17:13:38+08:00",
       "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
     },
@@ -584,22 +597,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-16T21:00+08:00",
       "published": "2026-12-16 21:00",
-      "collectedAt": "2026-12-17T10:39:50+08:00",
+      "collectedAt": "2026-12-17T17:13:23+08:00",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-    },
-    {
-      "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-      "source": "arXiv Machine Learning",
-      "category": "AI",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-16T13:00+08:00",
-      "published": "2026-12-16 13:00",
-      "collectedAt": "2026-12-17T10:40:07+08:00",
-      "summary": "arXiv:2612.23073v1 Announce Type: new Abstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas residential streets and infrequent turns have few observations. Single-resolution encoders face a granularity tradeoff: fine grids capture street-level detail but yield unreliable estimates under sparsity, while coarse g…",
-      "url": "https://arxiv.org/abs/2612.23073"
     },
     {
       "title": "Google scraps plan to force schools to allow AI summaries to use search",
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T02:20+08:00",
       "published": "2026-12-17 02:20",
-      "collectedAt": "2026-12-17T10:39:50+08:00",
+      "collectedAt": "2026-12-17T17:13:24+08:00",
       "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
     }
