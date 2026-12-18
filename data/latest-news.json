@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T18:17:55+08:00",
-  "websiteUpdatedAt": "2026-12-18T18:18:59+08:00",
+  "generatedAt": "2026-12-19T00:25:59+08:00",
+  "websiteUpdatedAt": "2026-12-19T00:27:05+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,10 +30,63 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：ECB raises interest rates again amid Iran war energy inflation",
-        "title_en": "1. ECB raises interest rates again amid Iran war energy inflation",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "1. 原文标题（未翻译）：The shocking methane math of the data center boom",
+        "title_en": "1. The shocking methane math of the data center boom",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "MIT 科技评论",
+            "value_en": "MIT Technology Review",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-18 18:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：The shocking methane math of the data center boom",
+          "来源摘要：In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…"
+        ],
+        "paragraphs_en": [
+          "Original headline: The shocking methane math of the data center boom. Publisher timestamp (Asia/Shanghai): 2026-12-18 18:00. Summary: In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "MIT 科技评论",
+        "source_en": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+        "title_en": "2. US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
             "value": "德国之声",
@@ -42,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-17 22:54",
+            "value": "2026-12-18 07:36",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -67,11 +120,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：ECB raises interest rates again amid Iran war energy inflation",
-          "来源摘要：The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US."
+          "原文标题：US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+          "来源摘要：In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China."
         ],
         "paragraphs_en": [
-          "Original headline: ECB raises interest rates again amid Iran war energy inflation. Publisher timestamp (Asia/Shanghai): 2026-12-17 22:54. Summary: The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+          "Original headline: US Commerce chief Howard Lutnick denies criticism over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-18 07:36. Summary: In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -80,64 +133,11 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "德国之声",
         "source_en": "DW News",
-        "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+        "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Lutnick grilled in US Senate over Nvidia scandal",
-        "title_en": "2. Lutnick grilled in US Senate over Nvidia scandal",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-18 06:15",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Lutnick grilled in US Senate over Nvidia scandal",
-          "来源摘要：US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay."
-        ],
-        "paragraphs_en": [
-          "Original headline: Lutnick grilled in US Senate over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-18 06:15. Summary: US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-        "title_en": "3. Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+        "title_cn": "3. 原文标题（未翻译）：The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "title_en": "3. The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -148,7 +148,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 03:40",
+            "value": "2026-12-18 23:02",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -173,11 +173,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-          "来源摘要：The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane."
+          "原文标题：The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "来源摘要：The central bank's famous \"dot plot\" faces an uncertain future."
         ],
         "paragraphs_en": [
-          "Original headline: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat. Publisher timestamp (Asia/Shanghai): 2026-12-18 03:40. Summary: The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+          "Original headline: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?. Publisher timestamp (Asia/Shanghai): 2026-12-18 23:02. Summary: The central bank's famous \"dot plot\" faces an uncertain future.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -186,22 +186,22 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Congress found a guy they’re madder at than Jensen Huang",
-        "title_en": "4. Congress found a guy they’re madder at than Jensen Huang",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "4. 原文标题（未翻译）：‘This economic war is worse than the military war’: life in a Hormuz port",
+        "title_en": "4. ‘This economic war is worse than the military war’: life in a Hormuz port",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "The Verge 科技媒体",
-            "value_en": "The Verge",
+            "value": "金融时报",
+            "value_en": "Financial Times",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 05:56",
+            "value": "2026-12-18 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,20 +226,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Congress found a guy they’re madder at than Jensen Huang",
-          "来源摘要：Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]"
+          "原文标题：‘This economic war is worse than the military war’: life in a Hormuz port",
+          "来源摘要：Bandar Abbas, which sits along the Strait of Hormuz, has borne the brunt of the 10-month conflict"
         ],
         "paragraphs_en": [
-          "Original headline: Congress found a guy they’re madder at than Jensen Huang. Publisher timestamp (Asia/Shanghai): 2026-12-18 05:56. Summary: Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+          "Original headline: ‘This economic war is worse than the military war’: life in a Hormuz port. Publisher timestamp (Asia/Shanghai): 2026-12-18 13:00. Summary: Bandar Abbas, which sits along the Strait of Hormuz, has borne the brunt of the 10-month conflict",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "The Verge 科技媒体",
-        "source_en": "The Verge",
-        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1"
       },
       {
         "title_cn": "5. 原文标题（未翻译）：US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
@@ -295,61 +295,8 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "title_en": "6. The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "BBC 科技频道",
-            "value_en": "BBC Technology",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-17 10:23",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "来源摘要：Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
-        ],
-        "paragraphs_en": [
-          "Original headline: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-17 10:23. Summary: Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 科技频道",
-        "source_en": "BBC Technology",
-        "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "title_en": "7. Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "title_cn": "6. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "title_en": "6. Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -401,19 +348,19 @@
         "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Japan hikes interest rates to highest level since 1995",
-        "title_en": "8. Japan hikes interest rates to highest level since 1995",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "7. 原文标题（未翻译）：ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+        "title_en": "7. ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
+            "value": "NASA 官方新闻",
+            "value_en": "NASA News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 16:44",
+            "value": "2026-12-18 23:20",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,20 +385,73 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Japan hikes interest rates to highest level since 1995",
-          "来源摘要：Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs."
+          "原文标题：ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+          "来源摘要：Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]"
         ],
         "paragraphs_en": [
-          "Original headline: Japan hikes interest rates to highest level since 1995. Publisher timestamp (Asia/Shanghai): 2026-12-18 16:44. Summary: Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+          "Original headline: ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints. Publisher timestamp (Asia/Shanghai): 2026-12-18 23:20. Summary: Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+        "source": "NASA 官方新闻",
+        "source_en": "NASA News",
+        "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+        "title_en": "8. SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+        "tag_cn": "财经 · AI",
+        "tag_en": "Markets · AI",
+        "points": [
+          {
+            "value": "美国证券交易委员会",
+            "value_en": "SEC Press Releases",
+            "cn": "信息层级：官方原始信息",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-18 21:50",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+          "来源摘要：The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…"
+        ],
+        "paragraphs_en": [
+          "Original headline: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings. Publisher timestamp (Asia/Shanghai): 2026-12-18 21:50. Summary: The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "美国证券交易委员会",
+        "source_en": "SEC Press Releases",
+        "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -459,56 +459,56 @@
   },
   "sourceItems": [
     {
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
+      "title": "The shocking methane math of the data center boom",
+      "source": "MIT Technology Review",
+      "category": "科技",
+      "categories": "财经 · 科技 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-17T22:54+08:00",
-      "published": "2026-12-17 22:54",
-      "collectedAt": "2026-12-18T18:18:02+08:00",
-      "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+      "publishedAt": "2026-12-18T18:00+08:00",
+      "published": "2026-12-18 18:00",
+      "collectedAt": "2026-12-19T00:26:05+08:00",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power…",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
-      "title": "Lutnick grilled in US Senate over Nvidia scandal",
-      "source": "France 24",
+      "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+      "source": "DW News",
       "category": "政策",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T06:15+08:00",
-      "published": "2026-12-18 06:15",
-      "collectedAt": "2026-12-18T18:18:02+08:00",
-      "summary": "US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
-      "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
+      "publishedAt": "2026-12-18T07:36+08:00",
+      "published": "2026-12-18 07:36",
+      "collectedAt": "2026-12-19T00:26:07+08:00",
+      "summary": "In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of Nvidia chip sales to China.",
+      "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T23:02+08:00",
+      "published": "2026-12-18 23:02",
+      "collectedAt": "2026-12-19T00:26:01+08:00",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+    },
+    {
+      "title": "‘This economic war is worse than the military war’: life in a Hormuz port",
+      "source": "Financial Times",
       "category": "财经",
       "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T03:40+08:00",
-      "published": "2026-12-18 03:40",
-      "collectedAt": "2026-12-18T18:17:56+08:00",
-      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
-    },
-    {
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T05:56+08:00",
-      "published": "2026-12-18 05:56",
-      "collectedAt": "2026-12-18T18:18:00+08:00",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+      "publishedAt": "2026-12-18T13:00+08:00",
+      "published": "2026-12-18 13:00",
+      "collectedAt": "2026-12-19T00:26:00+08:00",
+      "summary": "Bandar Abbas, which sits along the Strait of Hormuz, has borne the brunt of the 10-month conflict",
+      "url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1"
     },
     {
       "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
@@ -519,22 +519,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:15+08:00",
       "published": "2026-12-18 03:15",
-      "collectedAt": "2026-12-18T18:17:58+08:00",
+      "collectedAt": "2026-12-19T00:26:02+08:00",
       "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-    },
-    {
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "source": "BBC Technology",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-17T10:23+08:00",
-      "published": "2026-12-17 10:23",
-      "collectedAt": "2026-12-18T18:17:59+08:00",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -545,22 +532,61 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:55+08:00",
       "published": "2026-12-18 03:55",
-      "collectedAt": "2026-12-18T18:18:00+08:00",
+      "collectedAt": "2026-12-19T00:26:05+08:00",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
-      "title": "Japan hikes interest rates to highest level since 1995",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
+      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+      "source": "NASA News",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T16:44+08:00",
-      "published": "2026-12-18 16:44",
-      "collectedAt": "2026-12-18T18:18:01+08:00",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+      "publishedAt": "2026-12-18T23:20+08:00",
+      "published": "2026-12-18 23:20",
+      "collectedAt": "2026-12-19T00:26:22+08:00",
+      "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/"
+    },
+    {
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "SEC Press Releases",
+      "category": "财经",
+      "categories": "财经 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T21:50+08:00",
+      "published": "2026-12-18 21:50",
+      "collectedAt": "2026-12-19T00:26:16+08:00",
+      "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T16:12+08:00",
+      "published": "2026-12-18 16:12",
+      "collectedAt": "2026-12-19T00:26:04+08:00",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T23:55+08:00",
+      "published": "2026-12-18 23:55",
+      "collectedAt": "2026-12-19T00:26:08+08:00",
+      "summary": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
+      "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
     },
     {
       "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
@@ -571,48 +597,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T13:00+08:00",
       "published": "2026-12-18 13:00",
-      "collectedAt": "2026-12-18T18:18:16+08:00",
+      "collectedAt": "2026-12-19T00:26:22+08:00",
       "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LL…",
       "url": "https://arxiv.org/abs/2612.27947"
     },
     {
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "source": "MIT Technology Review",
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "source": "STAT News",
       "category": "科技",
-      "categories": "科技 · 政策 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-17T19:00+08:00",
-      "published": "2026-12-17 19:00",
-      "collectedAt": "2026-12-18T18:18:00+08:00",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-    },
-    {
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "source": "Ars Technica",
-      "category": "科技",
-      "categories": "财经 · 科技 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T00:51+08:00",
-      "published": "2026-12-18 00:51",
-      "collectedAt": "2026-12-18T18:18:01+08:00",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
-    },
-    {
-      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-      "source": "HKMA Press Releases",
-      "category": "财经",
-      "categories": "财经 · 政策",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-18T18:18:59+08:00",
-      "summary": "",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+      "publishedAt": "2026-12-18T23:27+08:00",
+      "published": "2026-12-18 23:27",
+      "collectedAt": "2026-12-19T00:26:21+08:00",
+      "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+      "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss"
     }
   ]
 }
