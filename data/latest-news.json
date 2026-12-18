@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T11:48:56+08:00",
-  "websiteUpdatedAt": "2026-12-18T11:50:41+08:00",
+  "generatedAt": "2026-12-18T18:17:55+08:00",
+  "websiteUpdatedAt": "2026-12-18T18:18:59+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-18",
   "report": {
@@ -121,10 +121,10 @@
         ],
         "paragraphs_cn": [
           "原文标题：Lutnick grilled in US Senate over Nvidia scandal",
-          "来源摘要：US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay."
+          "来源摘要：US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay."
         ],
         "paragraphs_en": [
-          "Original headline: Lutnick grilled in US Senate over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-18 06:15. Summary: US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
+          "Original headline: Lutnick grilled in US Senate over Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-18 06:15. Summary: US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -295,61 +295,8 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-        "title_en": "6. Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-18 07:28",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-          "来源摘要：In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'."
-        ],
-        "paragraphs_en": [
-          "Original headline: Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks. Publisher timestamp (Asia/Shanghai): 2026-12-18 07:28. Summary: In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-        "title_en": "7. The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "title_cn": "6. 原文标题（未翻译）：The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+        "title_en": "6. The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -401,8 +348,8 @@
         "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "title_en": "8. Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "title_cn": "7. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+        "title_en": "7. Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -452,6 +399,59 @@
         "source": "TechCrunch 科技媒体",
         "source_en": "TechCrunch",
         "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Japan hikes interest rates to highest level since 1995",
+        "title_en": "8. Japan hikes interest rates to highest level since 1995",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-18 16:44",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Japan hikes interest rates to highest level since 1995",
+          "来源摘要：Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs."
+        ],
+        "paragraphs_en": [
+          "Original headline: Japan hikes interest rates to highest level since 1995. Publisher timestamp (Asia/Shanghai): 2026-12-18 16:44. Summary: Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T22:54+08:00",
       "published": "2026-12-17 22:54",
-      "collectedAt": "2026-12-18T11:49:03+08:00",
+      "collectedAt": "2026-12-18T18:18:02+08:00",
       "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
       "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
     },
@@ -480,8 +480,8 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T06:15+08:00",
       "published": "2026-12-18 06:15",
-      "collectedAt": "2026-12-18T11:49:04+08:00",
-      "summary": "US Commerce Secretary Howard Lutnick faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
+      "collectedAt": "2026-12-18T18:18:02+08:00",
+      "summary": "US Commerce Secretary Howard Lutnick has faced a bipartisan grilling in the Senate over how Nvidia’s advanced AI chips ended up in China. He defended his agency's delayed export restrictions, shifted blame to other Trump officials and denied conflicts of interest involving his family’s business. Plus, the European Union has hit TikTok with a €1.9 billion fine over its addictive design and asked the platform to remove features such as endless scrolling and autoplay.",
       "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
     },
     {
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:40+08:00",
       "published": "2026-12-18 03:40",
-      "collectedAt": "2026-12-18T11:48:58+08:00",
+      "collectedAt": "2026-12-18T18:17:56+08:00",
       "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
       "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T05:56+08:00",
       "published": "2026-12-18 05:56",
-      "collectedAt": "2026-12-18T11:49:02+08:00",
+      "collectedAt": "2026-12-18T18:18:00+08:00",
       "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
       "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
     },
@@ -519,22 +519,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:15+08:00",
       "published": "2026-12-18 03:15",
-      "collectedAt": "2026-12-18T11:48:59+08:00",
+      "collectedAt": "2026-12-18T18:17:58+08:00",
       "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-    },
-    {
-      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T07:28+08:00",
-      "published": "2026-12-18 07:28",
-      "collectedAt": "2026-12-18T11:49:03+08:00",
-      "summary": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
-      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
     },
     {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -545,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T10:23+08:00",
       "published": "2026-12-17 10:23",
-      "collectedAt": "2026-12-18T11:49:01+08:00",
+      "collectedAt": "2026-12-18T18:17:59+08:00",
       "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
     },
@@ -558,22 +545,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:55+08:00",
       "published": "2026-12-18 03:55",
-      "collectedAt": "2026-12-18T11:49:01+08:00",
+      "collectedAt": "2026-12-18T18:18:00+08:00",
       "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
-      "title": "Bank of Japan raises rates to 31-year high",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 政策 · AI",
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T11:00+08:00",
-      "published": "2026-12-18 11:00",
-      "collectedAt": "2026-12-18T11:48:57+08:00",
-      "summary": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
-      "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-18T16:44+08:00",
+      "published": "2026-12-18 16:44",
+      "collectedAt": "2026-12-18T18:18:01+08:00",
+      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+    },
+    {
+      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T13:00+08:00",
+      "published": "2026-12-18 13:00",
+      "collectedAt": "2026-12-18T18:18:16+08:00",
+      "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LL…",
+      "url": "https://arxiv.org/abs/2612.27947"
     },
     {
       "title": "Why is the world so worried about China’s control of rare earths?",
@@ -584,35 +584,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-17T19:00+08:00",
       "published": "2026-12-17 19:00",
-      "collectedAt": "2026-12-18T11:49:02+08:00",
+      "collectedAt": "2026-12-18T18:18:00+08:00",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
       "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     },
     {
-      "title": "Questions and Answers on the 22nd package of sanctions against Russia",
-      "source": "European Commission Press Releases",
-      "category": "政策",
-      "categories": "政策 · 能源 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-17T16:34+08:00",
-      "published": "2026-12-17 16:34",
-      "collectedAt": "2026-12-18T11:49:14+08:00",
-      "summary": "European Commission Questions and answers Brussels, 17 Dec 2026 ENERGY MEASURES Why have ports and airports in Russia been listed? To further restrict Russia's ability to sustain its war economy, the package introduces more...",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
-    },
-    {
-      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-      "source": "arXiv AI",
-      "category": "AI",
-      "categories": "财经 · 科技 · 能源 · AI",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "source": "Ars Technica",
+      "category": "科技",
+      "categories": "财经 · 科技 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-17T13:00+08:00",
-      "published": "2026-12-17 13:00",
-      "collectedAt": "2026-12-18T11:49:16+08:00",
-      "summary": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as sel…",
-      "url": "https://arxiv.org/abs/2612.25603"
+      "publishedAt": "2026-12-18T00:51+08:00",
+      "published": "2026-12-18 00:51",
+      "collectedAt": "2026-12-18T18:18:01+08:00",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-18T18:18:59+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     }
   ]
 }
