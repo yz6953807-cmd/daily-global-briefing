@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T19:27:00+08:00",
-  "websiteUpdatedAt": "2026-12-19T19:28:42+08:00",
+  "generatedAt": "2026-12-20T00:00:06+08:00",
+  "websiteUpdatedAt": "2026-12-20T00:01:48+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,61 +30,8 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：The shocking methane math of the data center boom",
-        "title_en": "1. The shocking methane math of the data center boom",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "MIT 科技评论",
-            "value_en": "MIT Technology Review",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-18 18:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：The shocking methane math of the data center boom",
-          "来源摘要：In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…"
-        ],
-        "paragraphs_en": [
-          "Original headline: The shocking methane math of the data center boom. Publisher timestamp (Asia/Shanghai): 2026-12-18 18:00. Summary: In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "MIT 科技评论",
-        "source_en": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-      },
-      {
-        "title_cn": "2. 原文标题（未翻译）：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "title_en": "2. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "title_cn": "1. 原文标题（未翻译）：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "title_en": "1. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -136,72 +83,19 @@
         "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-        "title_en": "3. US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "卫报商业频道",
-            "value_en": "The Guardian Business",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-18 03:15",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "来源摘要：Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…"
-        ],
-        "paragraphs_en": [
-          "Original headline: US commerce secretary faces furious bipartisan grilling over Nvidia chips in China. Publisher timestamp (Asia/Shanghai): 2026-12-18 03:15. Summary: Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报商业频道",
-        "source_en": "The Guardian Business",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-        "title_en": "4. Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+        "title_cn": "2. 原文标题（未翻译）：War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+        "title_en": "2. War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "法国 24",
+            "value_en": "France 24",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-19 04:44",
+            "value": "2026-12-19 19:04",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,35 +120,35 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-          "来源摘要：Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
+          "原文标题：War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+          "来源摘要：At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat."
         ],
         "paragraphs_en": [
-          "Original headline: Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street. Publisher timestamp (Asia/Shanghai): 2026-12-19 04:44. Summary: Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+          "Original headline: War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines. Publisher timestamp (Asia/Shanghai): 2026-12-19 19:04. Summary: At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Israel launches large-scale ‘military operation’ in occupied West Bank",
-        "title_en": "5. Israel launches large-scale ‘military operation’ in occupied West Bank",
+        "title_cn": "3. 原文标题（未翻译）：Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "title_en": "3. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-19 16:41",
+            "value": "2026-12-19 03:37",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -279,40 +173,40 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Israel launches large-scale ‘military operation’ in occupied West Bank",
-          "来源摘要：Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million."
+          "原文标题：Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "来源摘要：Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading..."
         ],
         "paragraphs_en": [
-          "Original headline: Israel launches large-scale ‘military operation’ in occupied West Bank. Publisher timestamp (Asia/Shanghai): 2026-12-19 16:41. Summary: Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+          "Original headline: Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown. Publisher timestamp (Asia/Shanghai): 2026-12-19 03:37. Summary: Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "title_en": "6. Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
+        "title_cn": "4. 原文标题（未翻译）：Trump aims to cement lax methane rules for oil and gas",
+        "title_en": "4. Trump aims to cement lax methane rules for oil and gas",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "TechCrunch 科技媒体",
-            "value_en": "TechCrunch",
+            "value": "Ars Technica 科技媒体",
+            "value_en": "Ars Technica",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 03:55",
+            "value": "2026-12-19 20:15",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
           {
-            "value": "科技",
+            "value": "财经",
             "cn": "主要主题",
             "en": "primary theme"
           }
@@ -332,24 +226,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-          "来源摘要：Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+          "原文标题：Trump aims to cement lax methane rules for oil and gas",
+          "来源摘要：The administration hopes to end a long battle over emissions from oilfield infrastructure."
         ],
         "paragraphs_en": [
-          "Original headline: Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China. Publisher timestamp (Asia/Shanghai): 2026-12-18 03:55. Summary: Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "Original headline: Trump aims to cement lax methane rules for oil and gas. Publisher timestamp (Asia/Shanghai): 2026-12-19 20:15. Summary: The administration hopes to end a long battle over emissions from oilfield infrastructure.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "TechCrunch 科技媒体",
-        "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        "source": "Ars Technica 科技媒体",
+        "source_en": "Ars Technica",
+        "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "title_en": "7. FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title_cn": "5. 原文标题（未翻译）：FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title_en": "5. FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -401,19 +295,19 @@
         "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-        "title_en": "8. SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-        "tag_cn": "财经 · AI",
-        "tag_en": "Markets · AI",
+        "title_cn": "6. 原文标题（未翻译）：Cybersecurity leaders are not alright",
+        "title_en": "6. Cybersecurity leaders are not alright",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "美国证券交易委员会",
-            "value_en": "SEC Press Releases",
-            "cn": "信息层级：官方原始信息",
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 21:50",
+            "value": "2026-12-19 10:45",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,39 +332,132 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-          "来源摘要：The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…"
+          "原文标题：Cybersecurity leaders are not alright",
+          "来源摘要：A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
         ],
         "paragraphs_en": [
-          "Original headline: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings. Publisher timestamp (Asia/Shanghai): 2026-12-18 21:50. Summary: The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+          "Original headline: Cybersecurity leaders are not alright. Publisher timestamp (Asia/Shanghai): 2026-12-19 10:45. Summary: A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "美国证券交易委员会",
-        "source_en": "SEC Press Releases",
-        "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Why is the world fighting over AI chips?",
+        "title_en": "7. Why is the world fighting over AI chips?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-19 19:30",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Why is the world fighting over AI chips?",
+          "来源摘要：Governments are stopping shipments of advanced computer chips at borders."
+        ],
+        "paragraphs_en": [
+          "Original headline: Why is the world fighting over AI chips?. Publisher timestamp (Asia/Shanghai): 2026-12-19 19:30. Summary: Governments are stopping shipments of advanced computer chips at borders.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_en": "8. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "香港金融管理局",
+            "value_en": "HKMA Press Releases",
+            "cn": "信息层级：官方原始信息",
+            "en": "information layer"
+          },
+          {
+            "value": "未知",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+          "来源摘要：来源未提供摘要；请打开原文核对。"
+        ],
+        "paragraphs_en": [
+          "Original headline: HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "香港金融管理局",
+        "source_en": "HKMA Press Releases",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
   "sourceItems": [
-    {
-      "title": "The shocking methane math of the data center boom",
-      "source": "MIT Technology Review",
-      "category": "科技",
-      "categories": "财经 · 科技 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T18:00+08:00",
-      "published": "2026-12-18 18:00",
-      "collectedAt": "2026-12-19T19:27:04+08:00",
-      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
-      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
-    },
     {
       "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "source": "CNBC Top News",
@@ -480,61 +467,48 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:43+08:00",
       "published": "2026-12-19 06:43",
-      "collectedAt": "2026-12-19T19:27:01+08:00",
+      "collectedAt": "2026-12-20T00:00:08+08:00",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
     {
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "source": "The Guardian Business",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T03:15+08:00",
-      "published": "2026-12-18 03:15",
-      "collectedAt": "2026-12-19T19:27:02+08:00",
-      "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
-    },
-    {
-      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-      "source": "Financial Times",
-      "category": "财经",
+      "title": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+      "source": "France 24",
+      "category": "政策",
       "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-19T04:44+08:00",
-      "published": "2026-12-19 04:44",
-      "collectedAt": "2026-12-19T19:27:00+08:00",
-      "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
-      "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-19T19:04+08:00",
+      "published": "2026-12-19 19:04",
+      "collectedAt": "2026-12-20T00:00:16+08:00",
+      "summary": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
+      "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
     },
     {
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "source": "Al Jazeera",
-      "category": "政策",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+      "source": "The Guardian Technology",
+      "category": "科技",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-19T16:41+08:00",
-      "published": "2026-12-19 16:41",
-      "collectedAt": "2026-12-19T19:27:05+08:00",
-      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+      "publishedAt": "2026-12-19T03:37+08:00",
+      "published": "2026-12-19 03:37",
+      "collectedAt": "2026-12-20T00:00:09+08:00",
+      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
     },
     {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "source": "TechCrunch",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "source": "Ars Technica",
       "category": "科技",
-      "categories": "科技 · 政策 · AI",
+      "categories": "财经 · 科技 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T03:55+08:00",
-      "published": "2026-12-18 03:55",
-      "collectedAt": "2026-12-19T19:27:04+08:00",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      "publishedAt": "2026-12-19T20:15+08:00",
+      "published": "2026-12-19 20:15",
+      "collectedAt": "2026-12-20T00:00:12+08:00",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
     {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
@@ -545,61 +519,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:37+08:00",
       "published": "2026-12-19 06:37",
-      "collectedAt": "2026-12-19T19:27:04+08:00",
+      "collectedAt": "2026-12-20T00:00:12+08:00",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
-      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
-      "source": "SEC Press Releases",
-      "category": "财经",
-      "categories": "财经 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T21:50+08:00",
-      "published": "2026-12-18 21:50",
-      "collectedAt": "2026-12-19T19:27:13+08:00",
-      "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "source": "OpenAI News",
-      "category": "AI",
-      "categories": "科技 · AI",
+      "title": "Cybersecurity leaders are not alright",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T08:00+08:00",
-      "published": "2026-12-18 08:00",
-      "collectedAt": "2026-12-19T19:27:05+08:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "url": "https://openai.com/index/faster-inference-with-etched"
+      "publishedAt": "2026-12-19T10:45+08:00",
+      "published": "2026-12-19 10:45",
+      "collectedAt": "2026-12-20T00:00:11+08:00",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
     },
     {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "source": "BBC Business",
-      "category": "财经",
-      "categories": "财经 · 科技 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T16:12+08:00",
-      "published": "2026-12-18 16:12",
-      "collectedAt": "2026-12-19T19:27:03+08:00",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
-      "source": "France 24",
+      "title": "Why is the world fighting over AI chips?",
+      "source": "Al Jazeera",
       "category": "政策",
-      "categories": "财经 · 政策 · AI",
+      "categories": "科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T23:55+08:00",
-      "published": "2026-12-18 23:55",
-      "collectedAt": "2026-12-19T19:27:06+08:00",
-      "summary": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
-      "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+      "publishedAt": "2026-12-19T19:30+08:00",
+      "published": "2026-12-19 19:30",
+      "collectedAt": "2026-12-20T00:00:13+08:00",
+      "summary": "Governments are stopping shipments of advanced computer chips at borders.",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -610,9 +558,61 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-19T19:28:42+08:00",
+      "collectedAt": "2026-12-20T00:01:48+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-20T00:00:09+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+    },
+    {
+      "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-19T19:00+08:00",
+      "published": "2026-12-19 19:00",
+      "collectedAt": "2026-12-20T00:00:07+08:00",
+      "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+      "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
+    },
+    {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "source": "NASA News",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-19T03:22+08:00",
+      "published": "2026-12-19 03:22",
+      "collectedAt": "2026-12-20T00:00:30+08:00",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
+      "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+    },
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "source": "SEC Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-19T05:12+08:00",
+      "published": "2026-12-19 05:12",
+      "collectedAt": "2026-12-20T00:00:24+08:00",
+      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
     }
   ]
 }
