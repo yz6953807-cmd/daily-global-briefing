@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T03:43:05+08:00",
-  "websiteUpdatedAt": "2026-12-20T03:44:38+08:00",
+  "generatedAt": "2026-12-20T06:44:48+08:00",
+  "websiteUpdatedAt": "2026-12-20T06:46:29+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-20",
   "report": {
@@ -83,8 +83,8 @@
         "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-        "title_en": "2. War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+        "title_cn": "2. 原文标题（未翻译）：Nigeria faces widespread electricity outage",
+        "title_en": "2. Nigeria faces widespread electricity outage",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -95,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-19 19:04",
+            "value": "2026-12-20 05:17",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -120,11 +120,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
-          "来源摘要：At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat."
+          "原文标题：Nigeria faces widespread electricity outage",
+          "来源摘要：In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria."
         ],
         "paragraphs_en": [
-          "Original headline: War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines. Publisher timestamp (Asia/Shanghai): 2026-12-19 19:04. Summary: At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
+          "Original headline: Nigeria faces widespread electricity outage. Publisher timestamp (Asia/Shanghai): 2026-12-20 05:17. Summary: In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -133,7 +133,7 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "法国 24",
         "source_en": "France 24",
-        "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
+        "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
       },
       {
         "title_cn": "3. 原文标题（未翻译）：Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
@@ -467,22 +467,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:43+08:00",
       "published": "2026-12-19 06:43",
-      "collectedAt": "2026-12-20T03:43:07+08:00",
+      "collectedAt": "2026-12-20T06:44:50+08:00",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
     {
-      "title": "War in Ukraine: Misleading jobs lure Southeast Asians to Russia's front lines",
+      "title": "Nigeria faces widespread electricity outage",
       "source": "France 24",
       "category": "政策",
-      "categories": "财经 · 政策 · AI",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-19T19:04+08:00",
-      "published": "2026-12-19 19:04",
-      "collectedAt": "2026-12-20T03:43:14+08:00",
-      "summary": "At a recruitment session for the Russian military, Filipino security guard Juan was promised a good salary and safety in exchange for \"general work\" digging trenches, repairing bunkers and possibly taking care of a cat.",
-      "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
+      "publishedAt": "2026-12-20T05:17+08:00",
+      "published": "2026-12-20 05:17",
+      "collectedAt": "2026-12-20T06:44:57+08:00",
+      "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
+      "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
     },
     {
       "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T03:37+08:00",
       "published": "2026-12-19 03:37",
-      "collectedAt": "2026-12-20T03:43:10+08:00",
+      "collectedAt": "2026-12-20T06:44:52+08:00",
       "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T20:15+08:00",
       "published": "2026-12-19 20:15",
-      "collectedAt": "2026-12-20T03:43:12+08:00",
+      "collectedAt": "2026-12-20T06:44:55+08:00",
       "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
@@ -519,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:37+08:00",
       "published": "2026-12-19 06:37",
-      "collectedAt": "2026-12-20T03:43:12+08:00",
+      "collectedAt": "2026-12-20T06:44:55+08:00",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
@@ -532,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T10:45+08:00",
       "published": "2026-12-19 10:45",
-      "collectedAt": "2026-12-20T03:43:12+08:00",
+      "collectedAt": "2026-12-20T06:44:54+08:00",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
     },
@@ -545,7 +545,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T03:44:38+08:00",
+      "collectedAt": "2026-12-20T06:46:29+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
@@ -558,22 +558,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T03:43:09+08:00",
+      "collectedAt": "2026-12-20T06:44:51+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-    },
-    {
-      "title": "Why is the world fighting over AI chips?",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T19:30+08:00",
-      "published": "2026-12-19 19:30",
-      "collectedAt": "2026-12-20T03:43:13+08:00",
-      "summary": "Governments are stopping shipments of advanced computer chips at borders.",
-      "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
     },
     {
       "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
@@ -584,7 +571,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T19:00+08:00",
       "published": "2026-12-19 19:00",
-      "collectedAt": "2026-12-20T03:43:06+08:00",
+      "collectedAt": "2026-12-20T06:44:49+08:00",
       "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
       "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
     },
@@ -597,9 +584,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T03:22+08:00",
       "published": "2026-12-19 03:22",
-      "collectedAt": "2026-12-20T03:43:28+08:00",
+      "collectedAt": "2026-12-20T06:45:11+08:00",
       "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
       "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+    },
+    {
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-19T23:11+08:00",
+      "published": "2026-12-19 23:11",
+      "collectedAt": "2026-12-20T06:44:56+08:00",
+      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
     },
     {
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T05:12+08:00",
       "published": "2026-12-19 05:12",
-      "collectedAt": "2026-12-20T03:43:22+08:00",
+      "collectedAt": "2026-12-20T06:45:05+08:00",
       "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
     }
