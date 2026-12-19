@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T04:42:55+08:00",
-  "websiteUpdatedAt": "2026-12-19T04:43:57+08:00",
+  "generatedAt": "2026-12-19T08:05:03+08:00",
+  "websiteUpdatedAt": "2026-12-19T08:08:20+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-19",
   "report": {
@@ -83,10 +83,10 @@
         "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "title_en": "2. The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "2. 原文标题（未翻译）：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "title_en": "2. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
             "value": "CNBC 头条新闻",
@@ -95,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-19 01:11",
+            "value": "2026-12-19 06:43",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -120,11 +120,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-          "来源摘要：The central bank's famous \"dot plot\" faces an uncertain future."
+          "原文标题：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+          "来源摘要：Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
         ],
         "paragraphs_en": [
-          "Original headline: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?. Publisher timestamp (Asia/Shanghai): 2026-12-19 01:11. Summary: The central bank's famous \"dot plot\" faces an uncertain future.",
+          "Original headline: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing. Publisher timestamp (Asia/Shanghai): 2026-12-19 06:43. Summary: Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -133,64 +133,11 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+        "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-        "title_en": "3. Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "金融时报",
-            "value_en": "Financial Times",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-19 04:10",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-          "来源摘要：Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings"
-        ],
-        "paragraphs_en": [
-          "Original headline: Citi duped by staff to take on client owned by sanctioned bank, US alleges. Publisher timestamp (Asia/Shanghai): 2026-12-19 04:10. Summary: Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-        "title_en": "4. US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+        "title_cn": "3. 原文标题（未翻译）：US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+        "title_en": "3. US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -240,6 +187,59 @@
         "source": "卫报商业频道",
         "source_en": "The Guardian Business",
         "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+        "title_en": "4. Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-19 04:44",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+          "来源摘要：Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump"
+        ],
+        "paragraphs_en": [
+          "Original headline: Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street. Publisher timestamp (Asia/Shanghai): 2026-12-19 04:44. Summary: Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
       },
       {
         "title_cn": "5. 原文标题（未翻译）：Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -295,19 +295,19 @@
         "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：LEAP: Legged Exploration Across the Plume",
-        "title_en": "6. LEAP: Legged Exploration Across the Plume",
+        "title_cn": "6. 原文标题（未翻译）：FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title_en": "6. FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "NASA 官方新闻",
-            "value_en": "NASA News",
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 23:22",
+            "value": "2026-12-19 06:37",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -332,20 +332,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：LEAP: Legged Exploration Across the Plume",
-          "来源摘要：Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]"
+          "原文标题：FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "来源摘要：Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]"
         ],
         "paragraphs_en": [
-          "Original headline: LEAP: Legged Exploration Across the Plume. Publisher timestamp (Asia/Shanghai): 2026-12-18 23:22. Summary: Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+          "Original headline: FTC and DOJ say that reverse acquihires need to go through antitrust review. Publisher timestamp (Asia/Shanghai): 2026-12-19 06:37. Summary: Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "NASA 官方新闻",
-        "source_en": "NASA News",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       },
       {
         "title_cn": "7. 原文标题（未翻译）：SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
@@ -401,24 +401,24 @@
         "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "title_en": "8. Japan lifts interest rate again, ending the year with most hikes since 1989",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "8. 原文标题（未翻译）：From better models to faster inference with Etched",
+        "title_en": "8. From better models to faster inference with Etched",
+        "tag_cn": "科技 · AI",
+        "tag_en": "Technology · AI",
         "points": [
           {
-            "value": "BBC 商业频道",
-            "value_en": "BBC Business",
+            "value": "OpenAI 官方新闻",
+            "value_en": "OpenAI News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-18 16:12",
+            "value": "2026-12-18 08:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
           {
-            "value": "财经",
+            "value": "科技",
             "cn": "主要主题",
             "en": "primary theme"
           }
@@ -438,20 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "来源摘要：The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation."
+          "原文标题：From better models to faster inference with Etched",
+          "来源摘要：OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
         ],
         "paragraphs_en": [
-          "Original headline: Japan lifts interest rate again, ending the year with most hikes since 1989. Publisher timestamp (Asia/Shanghai): 2026-12-18 16:12. Summary: The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+          "Original headline: From better models to faster inference with Etched. Publisher timestamp (Asia/Shanghai): 2026-12-18 08:00. Summary: OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 商业频道",
-        "source_en": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+        "source": "OpenAI 官方新闻",
+        "source_en": "OpenAI News",
+        "url": "https://openai.com/index/faster-inference-with-etched"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,35 +467,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T18:00+08:00",
       "published": "2026-12-18 18:00",
-      "collectedAt": "2026-12-19T04:43:01+08:00",
+      "collectedAt": "2026-12-19T08:05:09+08:00",
       "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     },
     {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
       "source": "CNBC Top News",
       "category": "财经",
-      "categories": "财经 · 政策 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-19T01:11+08:00",
-      "published": "2026-12-19 01:11",
-      "collectedAt": "2026-12-19T04:42:57+08:00",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
-    },
-    {
-      "title": "Citi duped by staff to take on client owned by sanctioned bank, US alleges",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 政策",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T04:10+08:00",
-      "published": "2026-12-19 04:10",
-      "collectedAt": "2026-12-19T04:42:56+08:00",
-      "summary": "Czech steelmaker secretly owned by Russian state-run bank VEB approved as a borrower despite compliance warnings",
-      "url": "https://www.ft.com/content/2c74d4a4-008d-412b-96cf-ba8b365b8aaa?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-19T06:43+08:00",
+      "published": "2026-12-19 06:43",
+      "collectedAt": "2026-12-19T08:05:05+08:00",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
     {
       "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
@@ -506,9 +493,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:15+08:00",
       "published": "2026-12-18 03:15",
-      "collectedAt": "2026-12-19T04:42:58+08:00",
+      "collectedAt": "2026-12-19T08:05:06+08:00",
       "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the…",
       "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+    },
+    {
+      "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-19T04:44+08:00",
+      "published": "2026-12-19 04:44",
+      "collectedAt": "2026-12-19T08:05:04+08:00",
+      "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+      "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1"
     },
     {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
@@ -519,22 +519,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T03:55+08:00",
       "published": "2026-12-18 03:55",
-      "collectedAt": "2026-12-19T04:43:00+08:00",
+      "collectedAt": "2026-12-19T08:05:09+08:00",
       "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
-      "title": "LEAP: Legged Exploration Across the Plume",
-      "source": "NASA News",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
       "category": "科技",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-18T23:22+08:00",
-      "published": "2026-12-18 23:22",
-      "collectedAt": "2026-12-19T04:43:17+08:00",
-      "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
-      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
+      "publishedAt": "2026-12-19T06:37+08:00",
+      "published": "2026-12-19 06:37",
+      "collectedAt": "2026-12-19T08:05:09+08:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
       "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
@@ -545,9 +545,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T21:50+08:00",
       "published": "2026-12-18 21:50",
-      "collectedAt": "2026-12-19T04:43:11+08:00",
+      "collectedAt": "2026-12-19T08:05:19+08:00",
       "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+    },
+    {
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI News",
+      "category": "AI",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-18T08:00+08:00",
+      "published": "2026-12-18 08:00",
+      "collectedAt": "2026-12-19T08:05:10+08:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     {
       "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -558,7 +571,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T16:12+08:00",
       "published": "2026-12-18 16:12",
-      "collectedAt": "2026-12-19T04:42:59+08:00",
+      "collectedAt": "2026-12-19T08:05:07+08:00",
       "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
     },
@@ -571,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T02:23+08:00",
       "published": "2026-12-19 02:23",
-      "collectedAt": "2026-12-19T04:43:02+08:00",
+      "collectedAt": "2026-12-19T08:05:10+08:00",
       "summary": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
       "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss"
     },
@@ -584,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T23:55+08:00",
       "published": "2026-12-18 23:55",
-      "collectedAt": "2026-12-19T04:43:03+08:00",
+      "collectedAt": "2026-12-19T08:05:11+08:00",
       "summary": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi, seen as a China hawk, has made national defence a priority of her conservative agenda. FRANCE 24's James Simms reports from Tokyo, Japan.",
       "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
     },
@@ -597,22 +610,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-18T13:00+08:00",
       "published": "2026-12-18 13:00",
-      "collectedAt": "2026-12-19T04:43:17+08:00",
+      "collectedAt": "2026-12-19T08:05:25+08:00",
       "summary": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LL…",
       "url": "https://arxiv.org/abs/2612.27947"
-    },
-    {
-      "title": "Japan embarks on largest postwar military buildup",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "财经 · 政策",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-18T20:31+08:00",
-      "published": "2026-12-18 20:31",
-      "collectedAt": "2026-12-19T04:43:02+08:00",
-      "summary": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged regional conflict.",
-      "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-rdf"
     }
   ]
 }
