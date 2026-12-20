@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T02:42:12+08:00",
-  "websiteUpdatedAt": "2026-12-21T02:43:46+08:00",
+  "generatedAt": "2026-12-21T06:06:20+08:00",
+  "websiteUpdatedAt": "2026-12-21T06:07:25+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-21",
   "report": {
@@ -30,8 +30,8 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Senate approves chip export control bills amid Nvidia scandal, sends to House",
-        "title_en": "1. Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "title_cn": "1. 原文标题（未翻译）：Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+        "title_en": "1. Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -42,7 +42,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-21 01:39",
+            "value": "2026-12-21 04:06",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -67,11 +67,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "原文标题：Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
           "来源摘要：The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
         ],
         "paragraphs_en": [
-          "Original headline: Senate approves chip export control bills amid Nvidia scandal, sends to House. Publisher timestamp (Asia/Shanghai): 2026-12-21 01:39. Summary: The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "Original headline: Senate approves AI chip export control bills amid Nvidia scandal, sends to House. Publisher timestamp (Asia/Shanghai): 2026-12-21 04:06. Summary: The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -459,15 +459,15 @@
   },
   "sourceItems": [
     {
-      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "source": "CNBC Top News",
       "category": "财经",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-21T01:39+08:00",
-      "published": "2026-12-21 01:39",
-      "collectedAt": "2026-12-21T02:42:14+08:00",
+      "publishedAt": "2026-12-21T04:06+08:00",
+      "published": "2026-12-21 04:06",
+      "collectedAt": "2026-12-21T06:06:22+08:00",
       "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T18:56+08:00",
       "published": "2026-12-20 18:56",
-      "collectedAt": "2026-12-21T02:42:19+08:00",
+      "collectedAt": "2026-12-21T06:06:28+08:00",
       "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
       "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T23:29+08:00",
       "published": "2026-12-20 23:29",
-      "collectedAt": "2026-12-21T02:42:18+08:00",
+      "collectedAt": "2026-12-21T06:06:27+08:00",
       "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
       "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T22:00+08:00",
       "published": "2026-12-20 22:00",
-      "collectedAt": "2026-12-21T02:42:15+08:00",
+      "collectedAt": "2026-12-21T06:06:23+08:00",
       "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs…",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
     },
@@ -519,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T21:32+08:00",
       "published": "2026-12-20 21:32",
-      "collectedAt": "2026-12-21T02:42:19+08:00",
+      "collectedAt": "2026-12-21T06:06:28+08:00",
       "summary": "Two teenagers were placed under formal investigation on suspicion of planning an attack against several targets, Interior Minister Laurent Nuñez confirmed to France Inter on Sunday. The youths were arrested on November 18 after an alleged plot targeting political figures and media outlets was foiled by the authorities, anti-terrorist prosecutors said.",
       "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
     },
@@ -532,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T15:13+08:00",
       "published": "2026-12-20 15:13",
-      "collectedAt": "2026-12-21T02:42:18+08:00",
+      "collectedAt": "2026-12-21T06:06:27+08:00",
       "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
     },
@@ -545,7 +545,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T13:00+08:00",
       "published": "2026-12-20 13:00",
-      "collectedAt": "2026-12-21T02:42:12+08:00",
+      "collectedAt": "2026-12-21T06:06:21+08:00",
       "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
       "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
     },
@@ -558,9 +558,35 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-21T02:43:46+08:00",
+      "collectedAt": "2026-12-21T06:07:25+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T05:05+08:00",
+      "published": "2026-12-21 05:05",
+      "collectedAt": "2026-12-21T06:06:25+08:00",
+      "summary": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "source": "Ars Technica",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T20:05+08:00",
+      "published": "2026-12-20 20:05",
+      "collectedAt": "2026-12-21T06:06:26+08:00",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
     },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -571,35 +597,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T19:59+08:00",
       "published": "2026-12-20 19:59",
-      "collectedAt": "2026-12-21T02:42:17+08:00",
+      "collectedAt": "2026-12-21T06:06:26+08:00",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "科技 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-21T00:10+08:00",
-      "published": "2026-12-21 00:10",
-      "collectedAt": "2026-12-21T02:42:17+08:00",
-      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
-    },
-    {
-      "title": "The courage to speak out and defend human rights",
-      "source": "UN News",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-20T20:00+08:00",
-      "published": "2026-12-20 20:00",
-      "collectedAt": "2026-12-21T02:42:29+08:00",
-      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
     },
     {
       "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-21T02:42:14+08:00",
+      "collectedAt": "2026-12-21T06:06:23+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
     }
