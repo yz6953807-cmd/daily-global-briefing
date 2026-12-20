@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T22:02:03+08:00",
-  "websiteUpdatedAt": "2026-12-20T22:03:13+08:00",
+  "generatedAt": "2026-12-21T02:42:12+08:00",
+  "websiteUpdatedAt": "2026-12-21T02:43:46+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,8 +30,61 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Australia's home affairs department hit by cyberattack",
-        "title_en": "1. Australia's home affairs department hit by cyberattack",
+        "title_cn": "1. 原文标题（未翻译）：Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "title_en": "1. Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 01:39",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Senate approves chip export control bills amid Nvidia scandal, sends to House",
+          "来源摘要：The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+        ],
+        "paragraphs_en": [
+          "Original headline: Senate approves chip export control bills amid Nvidia scandal, sends to House. Publisher timestamp (Asia/Shanghai): 2026-12-21 01:39. Summary: The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Australia's home affairs department hit by cyberattack",
+        "title_en": "2. Australia's home affairs department hit by cyberattack",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -83,19 +136,72 @@
         "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "title_en": "2. Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "3. 原文标题（未翻译）：Cuba warns against US invasion: Will Trump topple its communist government?",
+        "title_en": "3. Cuba warns against US invasion: Will Trump topple its communist government?",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
         "points": [
           {
-            "value": "CNBC 头条新闻",
-            "value_en": "CNBC Top News",
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-19 06:43",
+            "value": "2026-12-20 23:29",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Cuba warns against US invasion: Will Trump topple its communist government?",
+          "来源摘要：Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate."
+        ],
+        "paragraphs_en": [
+          "Original headline: Cuba warns against US invasion: Will Trump topple its communist government?. Publisher timestamp (Asia/Shanghai): 2026-12-20 23:29. Summary: Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "title_en": "4. As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "卫报商业频道",
+            "value_en": "The Guardian Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-20 22:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -120,77 +226,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-          "来源摘要：Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
+          "原文标题：As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+          "来源摘要：‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs…"
         ],
         "paragraphs_en": [
-          "Original headline: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing. Publisher timestamp (Asia/Shanghai): 2026-12-19 06:43. Summary: Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+          "Original headline: As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry. Publisher timestamp (Asia/Shanghai): 2026-12-20 22:00. Summary: ‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 头条新闻",
-        "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+        "source": "卫报商业频道",
+        "source_en": "The Guardian Business",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-        "title_en": "3. Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-20 10:27",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-          "来源摘要：With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but…"
-        ],
-        "paragraphs_en": [
-          "Original headline: Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor. Publisher timestamp (Asia/Shanghai): 2026-12-20 10:27. Summary: With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-        "title_en": "4. Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+        "title_cn": "5. 原文标题（未翻译）：Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+        "title_en": "5. Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -242,8 +295,8 @@
         "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Australia's Home Affairs Department hit in latest cyberattack",
-        "title_en": "5. Australia's Home Affairs Department hit in latest cyberattack",
+        "title_cn": "6. 原文标题（未翻译）：Australia's Home Affairs Department hit in latest cyberattack",
+        "title_en": "6. Australia's Home Affairs Department hit in latest cyberattack",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -295,8 +348,8 @@
         "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Europe warned of threat to tax revenues from AI revolution",
-        "title_en": "6. Europe warned of threat to tax revenues from AI revolution",
+        "title_cn": "7. 原文标题（未翻译）：Europe warned of threat to tax revenues from AI revolution",
+        "title_en": "7. Europe warned of threat to tax revenues from AI revolution",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -348,72 +401,19 @@
         "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Trump aims to cement lax methane rules for oil and gas",
-        "title_en": "7. Trump aims to cement lax methane rules for oil and gas",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "Ars Technica 科技媒体",
-            "value_en": "Ars Technica",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-19 20:15",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Trump aims to cement lax methane rules for oil and gas",
-          "来源摘要：The administration hopes to end a long battle over emissions from oilfield infrastructure."
-        ],
-        "paragraphs_en": [
-          "Original headline: Trump aims to cement lax methane rules for oil and gas. Publisher timestamp (Asia/Shanghai): 2026-12-19 20:15. Summary: The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "Ars Technica 科技媒体",
-        "source_en": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-        "title_en": "8. Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_en": "8. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
+            "value": "香港金融管理局",
+            "value_en": "HKMA Press Releases",
+            "cn": "信息层级：官方原始信息",
             "en": "information layer"
           },
           {
-            "value": "2026-12-20 19:22",
+            "value": "未知",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,26 +438,39 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-          "来源摘要：Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut."
+          "原文标题：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+          "来源摘要：来源未提供摘要；请打开原文核对。"
         ],
         "paragraphs_en": [
-          "Original headline: Hezbollah rallies near government HQ as Lebanon power struggle intensifies. Publisher timestamp (Asia/Shanghai): 2026-12-20 19:22. Summary: Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
+          "Original headline: HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
+        "source": "香港金融管理局",
+        "source_en": "HKMA Press Releases",
+        "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
   "sourceItems": [
+    {
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T01:39+08:00",
+      "published": "2026-12-21 01:39",
+      "collectedAt": "2026-12-21T02:42:14+08:00",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
     {
       "title": "Australia's home affairs department hit by cyberattack",
       "source": "Euronews",
@@ -467,35 +480,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T18:56+08:00",
       "published": "2026-12-20 18:56",
-      "collectedAt": "2026-12-20T22:02:13+08:00",
+      "collectedAt": "2026-12-21T02:42:19+08:00",
       "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
       "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
     },
     {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "source": "CNBC Top News",
+      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T23:29+08:00",
+      "published": "2026-12-20 23:29",
+      "collectedAt": "2026-12-21T02:42:18+08:00",
+      "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
+    },
+    {
+      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+      "source": "The Guardian Business",
       "category": "财经",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-19T06:43+08:00",
-      "published": "2026-12-19 06:43",
-      "collectedAt": "2026-12-20T22:02:05+08:00",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
-    },
-    {
-      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-      "source": "The Guardian Technology",
-      "category": "科技",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-20T10:27+08:00",
-      "published": "2026-12-20 10:27",
-      "collectedAt": "2026-12-20T22:02:07+08:00",
-      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar “we are informing you we have been the victim of a cyber-attack and your information was compromised” email from seemingly every retailer we’ve ever bought something from has some comparing it to an advent calendar but…",
-      "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+      "publishedAt": "2026-12-20T22:00+08:00",
+      "published": "2026-12-20 22:00",
+      "collectedAt": "2026-12-21T02:42:15+08:00",
+      "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs…",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
     },
     {
       "title": "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
@@ -506,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T21:32+08:00",
       "published": "2026-12-20 21:32",
-      "collectedAt": "2026-12-20T22:02:12+08:00",
+      "collectedAt": "2026-12-21T02:42:19+08:00",
       "summary": "Two teenagers were placed under formal investigation on suspicion of planning an attack against several targets, Interior Minister Laurent Nuñez confirmed to France Inter on Sunday. The youths were arrested on November 18 after an alleged plot targeting political figures and media outlets was foiled by the authorities, anti-terrorist prosecutors said.",
       "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
     },
@@ -519,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T15:13+08:00",
       "published": "2026-12-20 15:13",
-      "collectedAt": "2026-12-20T22:02:12+08:00",
+      "collectedAt": "2026-12-21T02:42:18+08:00",
       "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
     },
@@ -532,35 +545,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T13:00+08:00",
       "published": "2026-12-20 13:00",
-      "collectedAt": "2026-12-20T22:02:04+08:00",
+      "collectedAt": "2026-12-21T02:42:12+08:00",
       "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
       "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Trump aims to cement lax methane rules for oil and gas",
-      "source": "Ars Technica",
-      "category": "科技",
-      "categories": "财经 · 科技 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T20:15+08:00",
-      "published": "2026-12-19 20:15",
-      "collectedAt": "2026-12-20T22:02:10+08:00",
-      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
-    },
-    {
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-20T19:22+08:00",
-      "published": "2026-12-20 19:22",
-      "collectedAt": "2026-12-20T22:02:11+08:00",
-      "summary": "Hezbollah Secretary-General Naim Qassem strikes defiant tone in televised address as supporters flood central Beirut.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -571,12 +558,51 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T22:03:13+08:00",
+      "collectedAt": "2026-12-21T02:43:46+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T19:59+08:00",
+      "published": "2026-12-20 19:59",
+      "collectedAt": "2026-12-21T02:42:17+08:00",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T00:10+08:00",
+      "published": "2026-12-21 00:10",
+      "collectedAt": "2026-12-21T02:42:17+08:00",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+    },
+    {
+      "title": "The courage to speak out and defend human rights",
+      "source": "UN News",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T20:00+08:00",
+      "published": "2026-12-20 20:00",
+      "collectedAt": "2026-12-21T02:42:29+08:00",
+      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026"
+    },
+    {
+      "title": "Japan's parliament wraps up, BOJ governor speech, Thai rate decision",
       "source": "Nikkei Asia",
       "category": "财经",
       "categories": "财经 · 政策 · AI",
@@ -584,35 +610,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T22:02:06+08:00",
+      "collectedAt": "2026-12-21T02:42:14+08:00",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-    },
-    {
-      "title": "Cybersecurity leaders are not alright",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T10:45+08:00",
-      "published": "2026-12-19 10:45",
-      "collectedAt": "2026-12-20T22:02:09+08:00",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T21:00+08:00",
-      "published": "2026-12-19 21:00",
-      "collectedAt": "2026-12-20T22:02:10+08:00",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
+      "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
     }
   ]
 }
