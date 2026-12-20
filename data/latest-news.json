@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T06:44:48+08:00",
-  "websiteUpdatedAt": "2026-12-20T06:46:29+08:00",
+  "generatedAt": "2026-12-20T09:39:34+08:00",
+  "websiteUpdatedAt": "2026-12-20T09:42:07+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-20",
   "report": {
@@ -136,8 +136,61 @@
         "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-        "title_en": "3. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "title_cn": "3. 原文标题（未翻译）：Why are US servicemen leaving the military?",
+        "title_en": "3. Why are US servicemen leaving the military?",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-20 09:12",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Why are US servicemen leaving the military?",
+          "来源摘要：A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone."
+        ],
+        "paragraphs_en": [
+          "Original headline: Why are US servicemen leaving the military?. Publisher timestamp (Asia/Shanghai): 2026-12-20 09:12. Summary: A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "title_en": "4. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -189,8 +242,8 @@
         "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Trump aims to cement lax methane rules for oil and gas",
-        "title_en": "4. Trump aims to cement lax methane rules for oil and gas",
+        "title_cn": "5. 原文标题（未翻译）：Trump aims to cement lax methane rules for oil and gas",
+        "title_en": "5. Trump aims to cement lax methane rules for oil and gas",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -242,8 +295,8 @@
         "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：FTC and DOJ say that reverse acquihires need to go through antitrust review",
-        "title_en": "5. FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title_cn": "6. 原文标题（未翻译）：FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "title_en": "6. FTC and DOJ say that reverse acquihires need to go through antitrust review",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -295,8 +348,8 @@
         "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Cybersecurity leaders are not alright",
-        "title_en": "6. Cybersecurity leaders are not alright",
+        "title_cn": "7. 原文标题（未翻译）：Cybersecurity leaders are not alright",
+        "title_en": "7. Cybersecurity leaders are not alright",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -348,8 +401,8 @@
         "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-        "title_en": "7. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_en": "8. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -399,59 +452,6 @@
         "source": "香港金融管理局",
         "source_en": "HKMA Press Releases",
         "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-        "title_en": "8. SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "日经亚洲",
-            "value_en": "Nikkei Asia",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "未知",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-          "来源摘要：来源未提供摘要；请打开原文核对。"
-        ],
-        "paragraphs_en": [
-          "Original headline: SoftBank, Sony-backed venture develops sovereign physical AI models for Japan. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "日经亚洲",
-        "source_en": "Nikkei Asia",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:43+08:00",
       "published": "2026-12-19 06:43",
-      "collectedAt": "2026-12-20T06:44:50+08:00",
+      "collectedAt": "2026-12-20T09:39:36+08:00",
       "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
     },
@@ -480,9 +480,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T05:17+08:00",
       "published": "2026-12-20 05:17",
-      "collectedAt": "2026-12-20T06:44:57+08:00",
+      "collectedAt": "2026-12-20T09:39:44+08:00",
       "summary": "In tonight's edition, Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power. Also, war and drought are driving Sudan deeper into a food crisis, leaving millions at risk of famine. And forced to flee Niger, thousands of nomadic Arabs are arriving in Nigeria.",
       "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+    },
+    {
+      "title": "Why are US servicemen leaving the military?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T09:12+08:00",
+      "published": "2026-12-20 09:12",
+      "collectedAt": "2026-12-20T09:39:42+08:00",
+      "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
     },
     {
       "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
@@ -493,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T03:37+08:00",
       "published": "2026-12-19 03:37",
-      "collectedAt": "2026-12-20T06:44:52+08:00",
+      "collectedAt": "2026-12-20T09:39:38+08:00",
       "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
       "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
     },
@@ -506,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T20:15+08:00",
       "published": "2026-12-19 20:15",
-      "collectedAt": "2026-12-20T06:44:55+08:00",
+      "collectedAt": "2026-12-20T09:39:41+08:00",
       "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
       "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
     },
@@ -519,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T06:37+08:00",
       "published": "2026-12-19 06:37",
-      "collectedAt": "2026-12-20T06:44:55+08:00",
+      "collectedAt": "2026-12-20T09:39:41+08:00",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
@@ -532,7 +545,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T10:45+08:00",
       "published": "2026-12-19 10:45",
-      "collectedAt": "2026-12-20T06:44:54+08:00",
+      "collectedAt": "2026-12-20T09:39:40+08:00",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
     },
@@ -545,7 +558,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T06:46:29+08:00",
+      "collectedAt": "2026-12-20T09:42:07+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
@@ -558,9 +571,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-20T06:44:51+08:00",
+      "collectedAt": "2026-12-20T09:39:37+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+    },
+    {
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "source": "BBC Technology",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-20T08:40+08:00",
+      "published": "2026-12-20 08:40",
+      "collectedAt": "2026-12-20T09:39:39+08:00",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
@@ -571,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T19:00+08:00",
       "published": "2026-12-19 19:00",
-      "collectedAt": "2026-12-20T06:44:49+08:00",
+      "collectedAt": "2026-12-20T09:39:35+08:00",
       "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
       "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1"
     },
@@ -584,35 +610,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-19T03:22+08:00",
       "published": "2026-12-19 03:22",
-      "collectedAt": "2026-12-20T06:45:11+08:00",
+      "collectedAt": "2026-12-20T09:39:58+08:00",
       "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
       "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-    },
-    {
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T23:11+08:00",
-      "published": "2026-12-19 23:11",
-      "collectedAt": "2026-12-20T06:44:56+08:00",
-      "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
-    },
-    {
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "source": "SEC Press Releases",
-      "category": "财经",
-      "categories": "财经 · 政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-19T05:12+08:00",
-      "published": "2026-12-19 05:12",
-      "collectedAt": "2026-12-20T06:45:05+08:00",
-      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
     }
   ]
 }
