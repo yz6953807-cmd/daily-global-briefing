@@ -1,0 +1,618 @@
+{
+  "generatedAt": "2026-12-22T01:31:59+08:00",
+  "websiteUpdatedAt": "2026-12-22T01:33:05+08:00",
+  "timezone": "Asia/Shanghai",
+  "date": "2026-12-22",
+  "report": {
+    "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
+    "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
+    "metrics": [
+      {
+        "value": "8",
+        "cn": "今日入选重点条目",
+        "en": "selected items"
+      },
+      {
+        "value": "8",
+        "cn": "覆盖公开来源数量",
+        "en": "public sources covered"
+      },
+      {
+        "value": "Asia/Shanghai",
+        "cn": "统一显示时区",
+        "en": "display timezone"
+      },
+      {
+        "value": "原始链接",
+        "cn": "逐条可追溯",
+        "en": "source traceability"
+      }
+    ],
+    "articles": [
+      {
+        "title_cn": "1. 原文标题（未翻译）：AI trade in focus as Senate passes bill to tighten chip export controls",
+        "title_en": "1. AI trade in focus as Senate passes bill to tighten chip export controls",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "CNBC 世界新闻",
+            "value_en": "CNBC World News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 20:28",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：AI trade in focus as Senate passes bill to tighten chip export controls",
+          "来源摘要：More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips."
+        ],
+        "paragraphs_en": [
+          "Original headline: AI trade in focus as Senate passes bill to tighten chip export controls. Publisher timestamp (Asia/Shanghai): 2026-12-21 20:28. Summary: More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 世界新闻",
+        "source_en": "CNBC World News",
+        "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：US Senate passes AI chip export control bill in wake of Nvidia scandal",
+        "title_en": "2. US Senate passes AI chip export control bill in wake of Nvidia scandal",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 17:50",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US Senate passes AI chip export control bill in wake of Nvidia scandal",
+          "来源摘要：US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text."
+        ],
+        "paragraphs_en": [
+          "Original headline: US Senate passes AI chip export control bill in wake of Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-21 17:50. Summary: US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+        "title_en": "3. Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "arXiv AI 论文库",
+            "value_en": "arXiv AI",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+          "来源摘要：arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization. Publisher timestamp (Asia/Shanghai): 2026-12-21 13:00. Summary: arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "arXiv AI 论文库",
+        "source_en": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.29901"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Coinbase customers’ identity verification data was exposed in a data breach",
+        "title_en": "4. Coinbase customers’ identity verification data was exposed in a data breach",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 01:22",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Coinbase customers’ identity verification data was exposed in a data breach",
+          "来源摘要：Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]"
+        ],
+        "paragraphs_en": [
+          "Original headline: Coinbase customers’ identity verification data was exposed in a data breach. Publisher timestamp (Asia/Shanghai): 2026-12-22 01:22. Summary: Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：China vows measures against US laws to restrict AI chip exports",
+        "title_en": "5. China vows measures against US laws to restrict AI chip exports",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "BBC 商业频道",
+            "value_en": "BBC Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 23:54",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：China vows measures against US laws to restrict AI chip exports",
+          "来源摘要：It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
+        ],
+        "paragraphs_en": [
+          "Original headline: China vows measures against US laws to restrict AI chip exports. Publisher timestamp (Asia/Shanghai): 2026-12-21 23:54. Summary: It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 商业频道",
+        "source_en": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+        "title_en": "6. How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+        "tag_cn": "科技 · AI",
+        "tag_en": "Technology · AI",
+        "points": [
+          {
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 15:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+          "来源摘要：Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The fac…"
+        ],
+        "paragraphs_en": [
+          "Original headline: How ‘first of a kind’ UK factory is leading the way on flexible semiconductors. Publisher timestamp (Asia/Shanghai): 2026-12-21 15:00. Summary: Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The fac…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+        "title_en": "7. Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 19:59",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+          "来源摘要：The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife."
+        ],
+        "paragraphs_en": [
+          "Original headline: Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm. Publisher timestamp (Asia/Shanghai): 2026-12-21 19:59. Summary: The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "title_en": "8. OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+        "tag_cn": "科技 · AI",
+        "tag_en": "Technology · AI",
+        "points": [
+          {
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 00:42",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "来源摘要：OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+        ],
+        "paragraphs_en": [
+          "Original headline: OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.. Publisher timestamp (Asia/Shanghai): 2026-12-22 00:42. Summary: OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+      }
+    ],
+    "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+    "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
+  },
+  "sourceItems": [
+    {
+      "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+      "source": "CNBC World News",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T20:28+08:00",
+      "published": "2026-12-21 20:28",
+      "collectedAt": "2026-12-22T01:32:01+08:00",
+      "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
+      "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+    },
+    {
+      "title": "US Senate passes AI chip export control bill in wake of Nvidia scandal",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T17:50+08:00",
+      "published": "2026-12-21 17:50",
+      "collectedAt": "2026-12-22T01:32:07+08:00",
+      "summary": "US Senators approved a bill on Sunday which would further tighten the export of advanced artificial intelligence chips. The measure is aimed at stopping these chips from ending up in Chinese companies and will head to the House of Representatives for a vote this week. The revelation that US chipmaking firm Nvidia had seen its chips diverted to China, and that its CEO had an affair with a woman alleged to have ties to Chinese intelligence services, has created bipartisan support for the text.",
+      "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal"
+    },
+    {
+      "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T13:00+08:00",
+      "published": "2026-12-21 13:00",
+      "collectedAt": "2026-12-22T01:32:21+08:00",
+      "summary": "arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…",
+      "url": "https://arxiv.org/abs/2612.29901"
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T01:22+08:00",
+      "published": "2026-12-22 01:22",
+      "collectedAt": "2026-12-22T01:32:05+08:00",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that […]",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+    },
+    {
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T23:54+08:00",
+      "published": "2026-12-21 23:54",
+      "collectedAt": "2026-12-22T01:32:03+08:00",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T15:00+08:00",
+      "published": "2026-12-21 15:00",
+      "collectedAt": "2026-12-22T01:32:02+08:00",
+      "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwide In an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of computer chips. The fac…",
+      "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables"
+    },
+    {
+      "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T19:59+08:00",
+      "published": "2026-12-21 19:59",
+      "collectedAt": "2026-12-22T01:32:06+08:00",
+      "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
+      "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T00:42+08:00",
+      "published": "2026-12-22 00:42",
+      "collectedAt": "2026-12-22T01:32:04+08:00",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    },
+    {
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "source": "MIT Technology Review",
+      "category": "科技",
+      "categories": "财经 · 科技 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T21:10+08:00",
+      "published": "2026-12-21 21:10",
+      "collectedAt": "2026-12-22T01:32:05+08:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+    },
+    {
+      "title": "Commission unconditionally approves Toyota's acquisition of joint control of cellcentric alongside Daimler Truck and Volvo",
+      "source": "European Commission Press Releases",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T07:00+08:00",
+      "published": "2026-12-21 07:00",
+      "collectedAt": "2026-12-22T01:32:18+08:00",
+      "summary": "European Commission Press release Brussels, 21 Dec 2026 The European Commission has approved unconditionally, under the EU Merger Regulation, the proposed transaction by which Toyota Motor Corporation (‘Toyota') acquires joint control of cellcentric alongside its existing shareholders, Daimler Truck and Volvo.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884"
+    },
+    {
+      "title": "UK navy investigating Australian comedians' claim of planting tracker on aircraft carrier",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T15:56+08:00",
+      "published": "2026-12-21 15:56",
+      "collectedAt": "2026-12-22T01:32:07+08:00",
+      "summary": "Australia does not permit foreign military bases on its soil, but hosts US Marines for exercises for six months of the year in Darwin.",
+      "url": "https://www.euronews.com/2026/12/21/australian-comedian-says-no-laws-broken-after-planting-tracking-device-on-uk-aircraft-carr"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-22T01:33:05+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    }
+  ]
+}
