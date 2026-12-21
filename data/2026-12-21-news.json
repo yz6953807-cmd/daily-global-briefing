@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T06:06:20+08:00",
-  "websiteUpdatedAt": "2026-12-21T06:07:25+08:00",
+  "generatedAt": "2026-12-21T09:26:47+08:00",
+  "websiteUpdatedAt": "2026-12-21T09:27:49+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-21",
   "report": {
@@ -136,61 +136,8 @@
         "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Cuba warns against US invasion: Will Trump topple its communist government?",
-        "title_en": "3. Cuba warns against US invasion: Will Trump topple its communist government?",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
-        "points": [
-          {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-20 23:29",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Cuba warns against US invasion: Will Trump topple its communist government?",
-          "来源摘要：Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate."
-        ],
-        "paragraphs_en": [
-          "Original headline: Cuba warns against US invasion: Will Trump topple its communist government?. Publisher timestamp (Asia/Shanghai): 2026-12-20 23:29. Summary: Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-        "title_en": "4. As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "title_cn": "3. 原文标题（未翻译）：As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "title_en": "3. As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -242,8 +189,8 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
-        "title_en": "5. Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+        "title_cn": "4. 原文标题（未翻译）：Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
+        "title_en": "4. Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -293,6 +240,59 @@
         "source": "法国 24",
         "source_en": "France 24",
         "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Has Australia’s economic luck finally run out?",
+        "title_en": "5. Has Australia’s economic luck finally run out?",
+        "tag_cn": "财经 · AI",
+        "tag_en": "Markets · AI",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-21 08:40",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Has Australia’s economic luck finally run out?",
+          "来源摘要：Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027"
+        ],
+        "paragraphs_en": [
+          "Original headline: Has Australia’s economic luck finally run out?. Publisher timestamp (Asia/Shanghai): 2026-12-21 08:40. Summary: Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
       },
       {
         "title_cn": "6. 原文标题（未翻译）：Australia's Home Affairs Department hit in latest cyberattack",
@@ -348,19 +348,19 @@
         "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Europe warned of threat to tax revenues from AI revolution",
-        "title_en": "7. Europe warned of threat to tax revenues from AI revolution",
+        "title_cn": "7. 原文标题（未翻译）：Who is Iran’s new oil minister, Hamid Bovard?",
+        "title_en": "7. Who is Iran’s new oil minister, Hamid Bovard?",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-20 13:00",
+            "value": "2026-12-21 04:19",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -385,20 +385,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Europe warned of threat to tax revenues from AI revolution",
-          "来源摘要：Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn"
+          "原文标题：Who is Iran’s new oil minister, Hamid Bovard?",
+          "来源摘要：Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures."
         ],
         "paragraphs_en": [
-          "Original headline: Europe warned of threat to tax revenues from AI revolution. Publisher timestamp (Asia/Shanghai): 2026-12-20 13:00. Summary: Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+          "Original headline: Who is Iran’s new oil minister, Hamid Bovard?. Publisher timestamp (Asia/Shanghai): 2026-12-21 04:19. Summary: Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
       },
       {
         "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-21T04:06+08:00",
       "published": "2026-12-21 04:06",
-      "collectedAt": "2026-12-21T06:06:22+08:00",
+      "collectedAt": "2026-12-21T09:26:48+08:00",
       "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
     },
@@ -480,22 +480,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T18:56+08:00",
       "published": "2026-12-20 18:56",
-      "collectedAt": "2026-12-21T06:06:28+08:00",
+      "collectedAt": "2026-12-21T09:26:55+08:00",
       "summary": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
       "url": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack"
-    },
-    {
-      "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-20T23:29+08:00",
-      "published": "2026-12-20 23:29",
-      "collectedAt": "2026-12-21T06:06:27+08:00",
-      "summary": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss"
     },
     {
       "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
@@ -506,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T22:00+08:00",
       "published": "2026-12-20 22:00",
-      "collectedAt": "2026-12-21T06:06:23+08:00",
+      "collectedAt": "2026-12-21T09:26:50+08:00",
       "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing an application’s code and fixing bugs reported by researchers. Companies offer “bug bounty” programs…",
       "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
     },
@@ -519,9 +506,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T21:32+08:00",
       "published": "2026-12-20 21:32",
-      "collectedAt": "2026-12-21T06:06:28+08:00",
+      "collectedAt": "2026-12-21T09:26:55+08:00",
       "summary": "Two teenagers were placed under formal investigation on suspicion of planning an attack against several targets, Interior Minister Laurent Nuñez confirmed to France Inter on Sunday. The youths were arrested on November 18 after an alleged plot targeting political figures and media outlets was foiled by the authorities, anti-terrorist prosecutors said.",
       "url": "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets"
+    },
+    {
+      "title": "Has Australia’s economic luck finally run out?",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-21T08:40+08:00",
+      "published": "2026-12-21 08:40",
+      "collectedAt": "2026-12-21T09:26:47+08:00",
+      "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+      "url": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1"
     },
     {
       "title": "Australia's Home Affairs Department hit in latest cyberattack",
@@ -532,22 +532,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T15:13+08:00",
       "published": "2026-12-20 15:13",
-      "collectedAt": "2026-12-21T06:06:27+08:00",
+      "collectedAt": "2026-12-21T09:26:54+08:00",
       "summary": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
       "url": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "title": "Europe warned of threat to tax revenues from AI revolution",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 政策 · AI",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-20T13:00+08:00",
-      "published": "2026-12-20 13:00",
-      "collectedAt": "2026-12-21T06:06:21+08:00",
-      "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
-      "url": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-21T04:19+08:00",
+      "published": "2026-12-21 04:19",
+      "collectedAt": "2026-12-21T09:26:54+08:00",
+      "summary": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -558,7 +558,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-21T06:07:25+08:00",
+      "collectedAt": "2026-12-21T09:27:49+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
@@ -571,7 +571,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-21T05:05+08:00",
       "published": "2026-12-21 05:05",
-      "collectedAt": "2026-12-21T06:06:25+08:00",
+      "collectedAt": "2026-12-21T09:26:52+08:00",
       "summary": "The House could take up the bill on Monday.",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
     },
@@ -584,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T20:05+08:00",
       "published": "2026-12-20 20:05",
-      "collectedAt": "2026-12-21T06:06:26+08:00",
+      "collectedAt": "2026-12-21T09:26:53+08:00",
       "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
       "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/"
     },
@@ -597,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-20T19:59+08:00",
       "published": "2026-12-20 19:59",
-      "collectedAt": "2026-12-21T06:06:26+08:00",
+      "collectedAt": "2026-12-21T09:26:53+08:00",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
     },
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-21T06:06:23+08:00",
+      "collectedAt": "2026-12-21T09:26:49+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/spotlight/your-week-in-asia/japan-s-parliament-wraps-up-boj-governor-speech-thai-rate-decision"
     }
