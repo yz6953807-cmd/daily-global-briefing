@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:31:19+08:00",
-  "websiteUpdatedAt": "2026-12-22T14:33:26+08:00",
+  "generatedAt": "2026-12-22T22:46:38+08:00",
+  "websiteUpdatedAt": "2026-12-22T22:47:48+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-22",
   "report": {
@@ -30,8 +30,61 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：AI trade in focus as Senate passes bill to tighten chip export controls",
-        "title_en": "1. AI trade in focus as Senate passes bill to tighten chip export controls",
+        "title_cn": "1. 原文标题（未翻译）：US House approves chip export controls",
+        "title_en": "1. US House approves chip export controls",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 19:27",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US House approves chip export controls",
+          "来源摘要：Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has mor…"
+        ],
+        "paragraphs_en": [
+          "Original headline: US House approves chip export controls. Publisher timestamp (Asia/Shanghai): 2026-12-22 19:27. Summary: Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has mor…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：AI trade in focus as Senate passes bill to tighten chip export controls",
+        "title_en": "2. AI trade in focus as Senate passes bill to tighten chip export controls",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -81,59 +134,6 @@
         "source": "CNBC 世界新闻",
         "source_en": "CNBC World News",
         "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
-      },
-      {
-        "title_cn": "2. 原文标题（未翻译）：ECB warns people to keep emergency cash at home as cyberattacks surge",
-        "title_en": "2. ECB warns people to keep emergency cash at home as cyberattacks surge",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-22 01:50",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：ECB warns people to keep emergency cash at home as cyberattacks surge",
-          "来源摘要：People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks."
-        ],
-        "paragraphs_en": [
-          "Original headline: ECB warns people to keep emergency cash at home as cyberattacks surge. Publisher timestamp (Asia/Shanghai): 2026-12-22 01:50. Summary: People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
       },
       {
         "title_cn": "3. 原文标题（未翻译）：Nvidia scandal propels Congress to crack down on chip exports",
@@ -242,19 +242,19 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "title_en": "5. US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "title_cn": "5. 原文标题（未翻译）：How AI is raising cybersecurity risks for digital banking",
+        "title_en": "5. How AI is raising cybersecurity risks for digital banking",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "BBC 商业频道",
-            "value_en": "BBC Business",
+            "value": "德国之声",
+            "value_en": "DW News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-22 09:35",
+            "value": "2026-12-22 17:04",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -279,11 +279,117 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "来源摘要：The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
+          "原文标题：How AI is raising cybersecurity risks for digital banking",
+          "来源摘要：Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods."
         ],
         "paragraphs_en": [
-          "Original headline: US Congress passes AI chip export restrictions in wake of Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-22 09:35. Summary: The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+          "Original headline: How AI is raising cybersecurity risks for digital banking. Publisher timestamp (Asia/Shanghai): 2026-12-22 17:04. Summary: Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：European bank stocks set for worst year since 2022",
+        "title_en": "6. European bank stocks set for worst year since 2022",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 19:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：European bank stocks set for worst year since 2022",
+          "来源摘要：Concerns over rising public debt and AI cyber risk weigh on sector"
+        ],
+        "paragraphs_en": [
+          "Original headline: European bank stocks set for worst year since 2022. Publisher timestamp (Asia/Shanghai): 2026-12-22 19:00. Summary: Concerns over rising public debt and AI cyber risk weigh on sector",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：China and EU criticise US move to restrict AI chip exports",
+        "title_en": "7. China and EU criticise US move to restrict AI chip exports",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "BBC 商业频道",
+            "value_en": "BBC Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 22:38",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：China and EU criticise US move to restrict AI chip exports",
+          "来源摘要：Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+        ],
+        "paragraphs_en": [
+          "Original headline: China and EU criticise US move to restrict AI chip exports. Publisher timestamp (Asia/Shanghai): 2026-12-22 22:38. Summary: Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -295,19 +401,19 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：US lawmakers vote for sweeping controls on AI chip exports to China",
-        "title_en": "6. US lawmakers vote for sweeping controls on AI chip exports to China",
+        "title_cn": "8. 原文标题（未翻译）：Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+        "title_en": "8. Learning Action-Conditioned World Model through Point Trajectory Forecasting",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
-            "cn": "信息层级：媒体报道",
+            "value": "arXiv AI 论文库",
+            "value_en": "arXiv AI",
+            "cn": "信息层级：市场观点",
             "en": "information layer"
           },
           {
-            "value": "2026-12-22 08:55",
+            "value": "2026-12-22 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -332,132 +438,39 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：US lawmakers vote for sweeping controls on AI chip exports to China",
-          "来源摘要：Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal"
+          "原文标题：Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+          "来源摘要：arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted cameras undergo continuous viewpoint changes during robotic manipulation, unl…"
         ],
         "paragraphs_en": [
-          "Original headline: US lawmakers vote for sweeping controls on AI chip exports to China. Publisher timestamp (Asia/Shanghai): 2026-12-22 08:55. Summary: Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+          "Original headline: Learning Action-Conditioned World Model through Point Trajectory Forecasting. Publisher timestamp (Asia/Shanghai): 2026-12-22 13:00. Summary: arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted cameras undergo continuous viewpoint changes during robotic manipulation, unl…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：US Congress approves restrictions on chip exports",
-        "title_en": "7. US Congress approves restrictions on chip exports",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "德国之声",
-            "value_en": "DW News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-22 07:49",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：US Congress approves restrictions on chip exports",
-          "来源摘要：The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law."
-        ],
-        "paragraphs_en": [
-          "Original headline: US Congress approves restrictions on chip exports. Publisher timestamp (Asia/Shanghai): 2026-12-22 07:49. Summary: The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-        "title_en": "8. Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-22 12:15",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-          "来源摘要：Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running."
-        ],
-        "paragraphs_en": [
-          "Original headline: Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks. Publisher timestamp (Asia/Shanghai): 2026-12-22 12:15. Summary: Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+        "source": "arXiv AI 论文库",
+        "source_en": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.31674"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
   "sourceItems": [
+    {
+      "title": "US House approves chip export controls",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T19:27+08:00",
+      "published": "2026-12-22 19:27",
+      "collectedAt": "2026-12-22T22:46:48+08:00",
+      "summary": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has mor…",
+      "url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
+    },
     {
       "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
       "source": "CNBC World News",
@@ -467,22 +480,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-21T20:28+08:00",
       "published": "2026-12-21 20:28",
-      "collectedAt": "2026-12-22T14:31:21+08:00",
+      "collectedAt": "2026-12-22T22:46:40+08:00",
       "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
       "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
-    },
-    {
-      "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-22T01:50+08:00",
-      "published": "2026-12-22 01:50",
-      "collectedAt": "2026-12-22T14:31:27+08:00",
-      "summary": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
-      "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
     },
     {
       "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T07:05+08:00",
       "published": "2026-12-22 07:05",
-      "collectedAt": "2026-12-22T14:31:25+08:00",
+      "collectedAt": "2026-12-22T22:46:44+08:00",
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
     },
@@ -506,61 +506,74 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T05:56+08:00",
       "published": "2026-12-22 05:56",
-      "collectedAt": "2026-12-22T14:31:22+08:00",
+      "collectedAt": "2026-12-22T22:46:41+08:00",
       "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as so…",
       "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "source": "BBC Business",
-      "category": "财经",
+      "title": "How AI is raising cybersecurity risks for digital banking",
+      "source": "DW News",
+      "category": "政策",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T09:35+08:00",
-      "published": "2026-12-22 09:35",
-      "collectedAt": "2026-12-22T14:31:23+08:00",
-      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "publishedAt": "2026-12-22T17:04+08:00",
+      "published": "2026-12-22 17:04",
+      "collectedAt": "2026-12-22T22:46:47+08:00",
+      "summary": "Rapid advances in artificial intelligence are exposing vulnerabilities in online banking and cryptocurrencies, raising concerns about the security of financial systems and encryption methods.",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+      "title": "European bank stocks set for worst year since 2022",
       "source": "Financial Times",
       "category": "财经",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T08:55+08:00",
-      "published": "2026-12-22 08:55",
-      "collectedAt": "2026-12-22T14:31:20+08:00",
-      "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-      "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-22T19:00+08:00",
+      "published": "2026-12-22 19:00",
+      "collectedAt": "2026-12-22T22:46:39+08:00",
+      "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+      "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
     },
     {
-      "title": "US Congress approves restrictions on chip exports",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T07:49+08:00",
-      "published": "2026-12-22 07:49",
-      "collectedAt": "2026-12-22T14:31:27+08:00",
-      "summary": "The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law.",
-      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+      "publishedAt": "2026-12-22T22:38+08:00",
+      "published": "2026-12-22 22:38",
+      "collectedAt": "2026-12-22T22:46:42+08:00",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "market_view",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T13:00+08:00",
+      "published": "2026-12-22 13:00",
+      "collectedAt": "2026-12-22T22:47:03+08:00",
+      "summary": "arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted cameras undergo continuous viewpoint changes during robotic manipulation, unl…",
+      "url": "https://arxiv.org/abs/2612.31674"
+    },
+    {
+      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
       "source": "Al Jazeera",
       "category": "政策",
-      "categories": "科技 · 政策 · AI",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T12:15+08:00",
-      "published": "2026-12-22 12:15",
-      "collectedAt": "2026-12-22T14:31:26+08:00",
-      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+      "publishedAt": "2026-12-22T21:45+08:00",
+      "published": "2026-12-22 21:45",
+      "collectedAt": "2026-12-22T22:46:45+08:00",
+      "summary": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss"
     },
     {
       "title": "Asian tech stocks slump as US passes AI chip export control bill",
@@ -571,22 +584,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-22T14:31:22+08:00",
+      "collectedAt": "2026-12-22T22:46:41+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "source": "TechCrunch",
       "category": "科技",
-      "categories": "科技 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T00:42+08:00",
-      "published": "2026-12-22 00:42",
-      "collectedAt": "2026-12-22T14:31:25+08:00",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+      "publishedAt": "2026-12-22T21:33+08:00",
+      "published": "2026-12-22 21:33",
+      "collectedAt": "2026-12-22T22:46:43+08:00",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     },
     {
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
@@ -597,22 +610,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T00:52+08:00",
       "published": "2026-12-22 00:52",
-      "collectedAt": "2026-12-22T14:31:35+08:00",
+      "collectedAt": "2026-12-22T22:46:56+08:00",
       "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
-    },
-    {
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "source": "MIT Technology Review",
-      "category": "科技",
-      "categories": "财经 · 科技 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-21T21:10+08:00",
-      "published": "2026-12-21 21:10",
-      "collectedAt": "2026-12-22T14:31:25+08:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
     }
   ]
 }
