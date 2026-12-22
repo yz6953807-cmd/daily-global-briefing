@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:59:54+08:00",
-  "websiteUpdatedAt": "2026-12-22T08:01:52+08:00",
+  "generatedAt": "2026-12-22T14:31:19+08:00",
+  "websiteUpdatedAt": "2026-12-22T14:33:26+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-22",
   "report": {
@@ -254,7 +254,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-22 06:52",
+            "value": "2026-12-22 09:35",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -280,10 +280,10 @@
         ],
         "paragraphs_cn": [
           "原文标题：US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "来源摘要：Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+          "来源摘要：The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\"."
         ],
         "paragraphs_en": [
-          "Original headline: US Congress passes AI chip export restrictions in wake of Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-22 06:52. Summary: Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "Original headline: US Congress passes AI chip export restrictions in wake of Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-22 09:35. Summary: The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -295,61 +295,8 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-        "title_en": "6. Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "arXiv AI 论文库",
-            "value_en": "arXiv AI",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-21 13:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-          "来源摘要：arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…"
-        ],
-        "paragraphs_en": [
-          "Original headline: Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization. Publisher timestamp (Asia/Shanghai): 2026-12-21 13:00. Summary: arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "arXiv AI 论文库",
-        "source_en": "arXiv AI",
-        "url": "https://arxiv.org/abs/2612.29901"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：US lawmakers vote for sweeping controls on AI chip exports to China",
-        "title_en": "7. US lawmakers vote for sweeping controls on AI chip exports to China",
+        "title_cn": "6. 原文标题（未翻译）：US lawmakers vote for sweeping controls on AI chip exports to China",
+        "title_en": "6. US lawmakers vote for sweeping controls on AI chip exports to China",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -360,7 +307,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-22 07:11",
+            "value": "2026-12-22 08:55",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -389,7 +336,7 @@
           "来源摘要：Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal"
         ],
         "paragraphs_en": [
-          "Original headline: US lawmakers vote for sweeping controls on AI chip exports to China. Publisher timestamp (Asia/Shanghai): 2026-12-22 07:11. Summary: Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+          "Original headline: US lawmakers vote for sweeping controls on AI chip exports to China. Publisher timestamp (Asia/Shanghai): 2026-12-22 08:55. Summary: Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -401,19 +348,19 @@
         "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：US House votes to tighten AI chip exports to China amid Nvidia scandal",
-        "title_en": "8. US House votes to tighten AI chip exports to China amid Nvidia scandal",
+        "title_cn": "7. 原文标题（未翻译）：US Congress approves restrictions on chip exports",
+        "title_en": "7. US Congress approves restrictions on chip exports",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
+            "value": "德国之声",
+            "value_en": "DW News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-22 05:55",
+            "value": "2026-12-22 07:49",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,11 +385,64 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "来源摘要：The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips."
+          "原文标题：US Congress approves restrictions on chip exports",
+          "来源摘要：The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law."
         ],
         "paragraphs_en": [
-          "Original headline: US House votes to tighten AI chip exports to China amid Nvidia scandal. Publisher timestamp (Asia/Shanghai): 2026-12-22 05:55. Summary: The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+          "Original headline: US Congress approves restrictions on chip exports. Publisher timestamp (Asia/Shanghai): 2026-12-22 07:49. Summary: The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+        "title_en": "8. Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 12:15",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+          "来源摘要：Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running."
+        ],
+        "paragraphs_en": [
+          "Original headline: Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks. Publisher timestamp (Asia/Shanghai): 2026-12-22 12:15. Summary: Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -451,7 +451,7 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "半岛电视台",
         "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+        "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-21T20:28+08:00",
       "published": "2026-12-21 20:28",
-      "collectedAt": "2026-12-22T07:59:56+08:00",
+      "collectedAt": "2026-12-22T14:31:21+08:00",
       "summary": "More fallout from the Nvidia scandal after the U.S. Senate unanimously backed tighter controls on advanced artificial intelligence chips.",
       "url": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T01:50+08:00",
       "published": "2026-12-22 01:50",
-      "collectedAt": "2026-12-22T08:00:02+08:00",
+      "collectedAt": "2026-12-22T14:31:27+08:00",
       "summary": "People should keep \"a limited amount of cash at home\" for an emergency, the European Central Bank warned on Monday as it urged banks and other financial institutions to fix vulnerabilities after a surge in AI-powered cyberattacks.",
       "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T07:05+08:00",
       "published": "2026-12-22 07:05",
-      "collectedAt": "2026-12-22T08:00:00+08:00",
+      "collectedAt": "2026-12-22T14:31:25+08:00",
       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T05:56+08:00",
       "published": "2026-12-22 05:56",
-      "collectedAt": "2026-12-22T07:59:57+08:00",
+      "collectedAt": "2026-12-22T14:31:22+08:00",
       "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as so…",
       "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
     },
@@ -517,24 +517,11 @@
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T06:52+08:00",
-      "published": "2026-12-22 06:52",
-      "collectedAt": "2026-12-22T07:59:57+08:00",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "publishedAt": "2026-12-22T09:35+08:00",
+      "published": "2026-12-22 09:35",
+      "collectedAt": "2026-12-22T14:31:23+08:00",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Fast Reward Evaluation in Reinforcement Learning via Simulation Optimization",
-      "source": "arXiv AI",
-      "category": "AI",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-21T13:00+08:00",
-      "published": "2026-12-21 13:00",
-      "collectedAt": "2026-12-22T08:00:16+08:00",
-      "summary": "arXiv:2612.29901v1 Announce Type: new Abstract: Reinforcement learning (RL) plays an increasingly critical role in modern artificial intelligence, including decision-making tasks and large language model (LLM) training. In RL, the reward function determines what behavior the policy is optimized to learn. In practice, different candidate rewards can lead to substantially different policy performance, making \\emph{reward evaluation} crucial for selecting rewards that effectively guide policy optimization. However, e…",
-      "url": "https://arxiv.org/abs/2612.29901"
     },
     {
       "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
@@ -543,27 +530,14 @@
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T07:11+08:00",
-      "published": "2026-12-22 07:11",
-      "collectedAt": "2026-12-22T07:59:54+08:00",
+      "publishedAt": "2026-12-22T08:55+08:00",
+      "published": "2026-12-22 08:55",
+      "collectedAt": "2026-12-22T14:31:20+08:00",
       "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
       "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1"
     },
     {
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-22T05:55+08:00",
-      "published": "2026-12-22 05:55",
-      "collectedAt": "2026-12-22T08:00:01+08:00",
-      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
-    },
-    {
-      "title": "US: House approves restrictions on chip exports",
+      "title": "US Congress approves restrictions on chip exports",
       "source": "DW News",
       "category": "政策",
       "categories": "科技 · 政策 · AI",
@@ -571,9 +545,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T07:49+08:00",
       "published": "2026-12-22 07:49",
-      "collectedAt": "2026-12-22T08:00:02+08:00",
-      "summary": "The move is intended to prevent China from gaining access to chips vital for the artificial intelligence industry. The measures will now have to be signed by President Donald Trump.",
-      "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+      "collectedAt": "2026-12-22T14:31:27+08:00",
+      "summary": "The move aims to prevent China from gaining access to chips vital to the artificial intelligence industry. China has called the US measures \"egregious\" and vowed to take \"resolute measures\" if they become law.",
+      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T12:15+08:00",
+      "published": "2026-12-22 12:15",
+      "collectedAt": "2026-12-22T14:31:26+08:00",
+      "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss"
+    },
+    {
+      "title": "Asian tech stocks slump as US passes AI chip export control bill",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-22T14:31:22+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
     },
     {
       "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
@@ -584,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T00:42+08:00",
       "published": "2026-12-22 00:42",
-      "collectedAt": "2026-12-22T07:59:58+08:00",
+      "collectedAt": "2026-12-22T14:31:25+08:00",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
     },
@@ -597,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T00:52+08:00",
       "published": "2026-12-22 00:52",
-      "collectedAt": "2026-12-22T08:00:09+08:00",
+      "collectedAt": "2026-12-22T14:31:35+08:00",
       "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
     },
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-21T21:10+08:00",
       "published": "2026-12-21 21:10",
-      "collectedAt": "2026-12-22T07:59:59+08:00",
+      "collectedAt": "2026-12-22T14:31:25+08:00",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
       "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
     }
