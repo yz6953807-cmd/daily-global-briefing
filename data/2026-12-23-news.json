@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:39:53+08:00",
-  "websiteUpdatedAt": "2026-12-23T04:41:18+08:00",
+  "generatedAt": "2026-12-23T08:59:22+08:00",
+  "websiteUpdatedAt": "2026-12-23T09:01:35+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-23",
   "report": {
@@ -242,8 +242,61 @@
         "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：China and EU criticise US move to restrict AI chip exports",
-        "title_en": "5. China and EU criticise US move to restrict AI chip exports",
+        "title_cn": "5. 原文标题（未翻译）：Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+        "title_en": "5. Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "联合国新闻",
+            "value_en": "UN News",
+            "cn": "信息层级：官方原始信息",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-22 20:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+          "来源摘要：Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan."
+        ],
+        "paragraphs_en": [
+          "Original headline: Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN. Publisher timestamp (Asia/Shanghai): 2026-12-22 20:00. Summary: Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "联合国新闻",
+        "source_en": "UN News",
+        "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：China and EU criticise US move to restrict AI chip exports",
+        "title_en": "6. China and EU criticise US move to restrict AI chip exports",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -295,8 +348,8 @@
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Learning Action-Conditioned World Model through Point Trajectory Forecasting",
-        "title_en": "6. Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+        "title_cn": "7. 原文标题（未翻译）：Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+        "title_en": "7. Learning Action-Conditioned World Model through Point Trajectory Forecasting",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -348,8 +401,8 @@
         "url": "https://arxiv.org/abs/2612.31674"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Asian tech stocks slump as US passes AI chip export control bill",
-        "title_en": "7. Asian tech stocks slump as US passes AI chip export control bill",
+        "title_cn": "8. 原文标题（未翻译）：Asian tech stocks slump as US passes AI chip export control bill",
+        "title_en": "8. Asian tech stocks slump as US passes AI chip export control bill",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -399,59 +452,6 @@
         "source": "日经亚洲",
         "source_en": "Nikkei Asia",
         "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：What US chip export controls will mean for Nvidia and the world",
-        "title_en": "8. What US chip export controls will mean for Nvidia and the world",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "金融时报",
-            "value_en": "Financial Times",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-22 16:14",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：What US chip export controls will mean for Nvidia and the world",
-          "来源摘要：Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea"
-        ],
-        "paragraphs_en": [
-          "Original headline: What US chip export controls will mean for Nvidia and the world. Publisher timestamp (Asia/Shanghai): 2026-12-22 16:14. Summary: Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T19:27+08:00",
       "published": "2026-12-22 19:27",
-      "collectedAt": "2026-12-23T04:39:59+08:00",
+      "collectedAt": "2026-12-23T08:59:29+08:00",
       "summary": "Beijing is threatening to take “resolute measures” if a bill unanimously passed by US lawmakers to tighten export controls on semiconductors crucial to artificial intelligence becomes law. The proposed restrictions come amid controversy surrounding Nvidia, after its CEO, Jensen Huang, was reportedly linked to a woman accused of spying for China and circumventing existing export bans. US lawmakers say the new measures are essential to maintaining Washington’s technological lead over Beijing. Ellen Gainsford has mor…",
       "url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T22:55+08:00",
       "published": "2026-12-22 22:55",
-      "collectedAt": "2026-12-23T04:39:55+08:00",
+      "collectedAt": "2026-12-23T08:59:25+08:00",
       "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as so…",
       "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-23T01:04+08:00",
       "published": "2026-12-23 01:04",
-      "collectedAt": "2026-12-23T04:39:55+08:00",
+      "collectedAt": "2026-12-23T08:59:25+08:00",
       "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
       "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
     },
@@ -506,9 +506,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-23T03:35+08:00",
       "published": "2026-12-23 03:35",
-      "collectedAt": "2026-12-23T04:39:58+08:00",
+      "collectedAt": "2026-12-23T08:59:29+08:00",
       "summary": "The European Union has objected to new US legislation that compels its allies to tighten control over the global semiconductor supply chain. The bill is yet to be signed into law.",
       "url": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "source": "UN News",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-22T20:00+08:00",
+      "published": "2026-12-22 20:00",
+      "collectedAt": "2026-12-23T08:59:40+08:00",
+      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046"
     },
     {
       "title": "China and EU criticise US move to restrict AI chip exports",
@@ -519,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T22:38+08:00",
       "published": "2026-12-22 22:38",
-      "collectedAt": "2026-12-23T04:39:56+08:00",
+      "collectedAt": "2026-12-23T08:59:26+08:00",
       "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
@@ -532,7 +545,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-22T13:00+08:00",
       "published": "2026-12-22 13:00",
-      "collectedAt": "2026-12-23T04:40:11+08:00",
+      "collectedAt": "2026-12-23T08:59:42+08:00",
       "summary": "arXiv:2612.31674v1 Announce Type: new Abstract: Predicting how the dynamic world evolves in response to robotic actions is fundamental to policy learning and evaluation. In particular, accurate wrist-view prediction is essential for fine-gained manipulation. While recent video world models have explored joint prediction of external and wrist views, maintaining their geometric and temporal consistency remains challenging, as wrist-mounted cameras undergo continuous viewpoint changes during robotic manipulation, unl…",
       "url": "https://arxiv.org/abs/2612.31674"
     },
@@ -545,48 +558,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-23T04:39:55+08:00",
+      "collectedAt": "2026-12-23T08:59:25+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill"
     },
     {
-      "title": "What US chip export controls will mean for Nvidia and the world",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-22T16:14+08:00",
-      "published": "2026-12-22 16:14",
-      "collectedAt": "2026-12-23T04:39:53+08:00",
-      "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
-      "url": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
       "source": "Al Jazeera",
       "category": "政策",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T23:22+08:00",
-      "published": "2026-12-22 23:22",
-      "collectedAt": "2026-12-23T04:39:58+08:00",
-      "summary": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss"
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-22T21:33+08:00",
-      "published": "2026-12-22 21:33",
-      "collectedAt": "2026-12-23T04:39:57+08:00",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      "publishedAt": "2026-12-23T06:36+08:00",
+      "published": "2026-12-23 06:36",
+      "collectedAt": "2026-12-23T08:59:29+08:00",
+      "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -597,22 +584,35 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-23T04:41:18+08:00",
+      "collectedAt": "2026-12-23T09:01:35+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
-      "source": "SEC Press Releases",
-      "category": "财经",
-      "categories": "财经",
-      "layer": "official_raw",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-22T00:52+08:00",
-      "published": "2026-12-22 00:52",
-      "collectedAt": "2026-12-23T04:40:06+08:00",
-      "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+      "publishedAt": "2026-12-22T21:33+08:00",
+      "published": "2026-12-22 21:33",
+      "collectedAt": "2026-12-23T08:59:27+08:00",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+    },
+    {
+      "title": "Euro set for biggest yearly drop in more than a decade",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-23T00:20+08:00",
+      "published": "2026-12-23 00:20",
+      "collectedAt": "2026-12-23T08:59:23+08:00",
+      "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+      "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
     }
   ]
 }
