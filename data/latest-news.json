@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T09:07:48+08:00",
-  "websiteUpdatedAt": "2026-12-24T09:08:58+08:00",
+  "generatedAt": "2026-12-24T15:40:44+08:00",
+  "websiteUpdatedAt": "2026-12-24T15:41:49+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-24",
   "report": {
@@ -295,10 +295,10 @@
         "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
-        "title_en": "6. When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "6. 原文标题（未翻译）：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "title_en": "6. The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "tag_cn": "财经 · AI",
+        "tag_en": "Markets · AI",
         "points": [
           {
             "value": "arXiv AI 论文库",
@@ -307,7 +307,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-23 13:00",
+            "value": "2026-12-24 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -332,11 +332,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
-          "来源摘要：arXiv:2612.35957v1 Announce Type: new Abstract: Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs at full power. This paper presents a power model that predicts the speed…"
+          "原文标题：The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+          "来源摘要：arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-spec…"
         ],
         "paragraphs_en": [
-          "Original headline: When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs. Publisher timestamp (Asia/Shanghai): 2026-12-23 13:00. Summary: arXiv:2612.35957v1 Announce Type: new Abstract: Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs at full power. This paper presents a power model that predicts the speed…",
+          "Original headline: The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs. Publisher timestamp (Asia/Shanghai): 2026-12-24 13:00. Summary: arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-spec…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -345,64 +345,11 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "arXiv AI 论文库",
         "source_en": "arXiv AI",
-        "url": "https://arxiv.org/abs/2612.35957"
+        "url": "https://arxiv.org/abs/2612.37840"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "title_en": "7. Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "The Verge 科技媒体",
-            "value_en": "The Verge",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-24 00:07",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-          "来源摘要：Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]"
-        ],
-        "paragraphs_en": [
-          "Original headline: Anthropic’s AI models could get better at evading oversight, safety researchers warn. Publisher timestamp (Asia/Shanghai): 2026-12-24 00:07. Summary: Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "The Verge 科技媒体",
-        "source_en": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：SpaceX confirms it slowed satellite communication system in Ukraine",
-        "title_en": "8. SpaceX confirms it slowed satellite communication system in Ukraine",
+        "title_cn": "7. 原文标题（未翻译）：Wall Street buybacks hit record $1.2tn despite AI spending boom",
+        "title_en": "7. Wall Street buybacks hit record $1.2tn despite AI spending boom",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -413,7 +360,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-24 07:40",
+            "value": "2026-12-24 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,11 +385,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：SpaceX confirms it slowed satellite communication system in Ukraine",
-          "来源摘要：Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system"
+          "原文标题：Wall Street buybacks hit record $1.2tn despite AI spending boom",
+          "来源摘要：Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’"
         ],
         "paragraphs_en": [
-          "Original headline: SpaceX confirms it slowed satellite communication system in Ukraine. Publisher timestamp (Asia/Shanghai): 2026-12-24 07:40. Summary: Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+          "Original headline: Wall Street buybacks hit record $1.2tn despite AI spending boom. Publisher timestamp (Asia/Shanghai): 2026-12-24 13:00. Summary: Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -451,7 +398,60 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "金融时报",
         "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
+        "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+        "title_en": "8. Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-24 13:21",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+          "来源摘要：Student movement that won October's election names Soskic its prime minister designate."
+        ],
+        "paragraphs_en": [
+          "Original headline: Serbia’s ex-central bank chief Dejan Soskic asked to form next government. Publisher timestamp (Asia/Shanghai): 2026-12-24 13:21. Summary: Student movement that won October's election names Soskic its prime minister designate.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-23T22:38+08:00",
       "published": "2026-12-23 22:38",
-      "collectedAt": "2026-12-24T09:07:52+08:00",
+      "collectedAt": "2026-12-24T15:40:47+08:00",
       "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese spy resulted in the US’s Bureau of Industry and Security putting new export controls in force , designed to stop Chinese c…",
       "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-23T21:04+08:00",
       "published": "2026-12-23 21:04",
-      "collectedAt": "2026-12-24T09:08:01+08:00",
+      "collectedAt": "2026-12-24T15:40:52+08:00",
       "summary": "🚨 How could the Nvidia scandal jeopardise US national security? 🕵️ A romantic affair, an alleged spy and microchips smuggled to China... What began as an affair quickly spiralled into a much bigger story. It seems the future of US dominance in artificial intelligence is now at stake. 🇺🇸 🇨🇳 Is Nvidia the flaw in the US strategy against China? Discover our in depth-analysis on France 24's YouTube channel.",
       "url": "https://www.france24.com/en/video/20261223-nvidia-scandal-is-the-us-national-security-at-risk"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-23T16:46+08:00",
       "published": "2026-12-23 16:46",
-      "collectedAt": "2026-12-24T09:07:51+08:00",
+      "collectedAt": "2026-12-24T15:40:46+08:00",
       "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
       "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T00:43+08:00",
       "published": "2026-12-24 00:43",
-      "collectedAt": "2026-12-24T09:07:55+08:00",
+      "collectedAt": "2026-12-24T15:40:50+08:00",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
@@ -519,22 +519,48 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T02:15+08:00",
       "published": "2026-12-24 02:15",
-      "collectedAt": "2026-12-24T09:08:01+08:00",
+      "collectedAt": "2026-12-24T15:40:53+08:00",
       "summary": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
       "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
     },
     {
-      "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
       "source": "arXiv AI",
       "category": "AI",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "categories": "财经 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-23T13:00+08:00",
-      "published": "2026-12-23 13:00",
-      "collectedAt": "2026-12-24T09:08:14+08:00",
-      "summary": "arXiv:2612.35957v1 Announce Type: new Abstract: Data centers often hold GPUs below their rated power to stay within rack and site power limits. Under such a cap, the firmware lowers the GPU's clocks and workloads slow down. A serving stack tuned at full power can then miss its latency targets, and capacity plans made at full power no longer hold. The out-of-the-box deployments under a power budget are a uniform cap on every GPU or fewer GPUs at full power. This paper presents a power model that predicts the speed…",
-      "url": "https://arxiv.org/abs/2612.35957"
+      "publishedAt": "2026-12-24T13:00+08:00",
+      "published": "2026-12-24 13:00",
+      "collectedAt": "2026-12-24T15:41:06+08:00",
+      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-spec…",
+      "url": "https://arxiv.org/abs/2612.37840"
+    },
+    {
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-24T13:00+08:00",
+      "published": "2026-12-24 13:00",
+      "collectedAt": "2026-12-24T15:40:45+08:00",
+      "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5"
+    },
+    {
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-24T13:21+08:00",
+      "published": "2026-12-24 13:21",
+      "collectedAt": "2026-12-24T15:40:51+08:00",
+      "summary": "Student movement that won October's election names Soskic its prime minister designate.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
     },
     {
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -545,22 +571,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T00:07+08:00",
       "published": "2026-12-24 00:07",
-      "collectedAt": "2026-12-24T09:07:55+08:00",
+      "collectedAt": "2026-12-24T15:40:50+08:00",
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
-    },
-    {
-      "title": "SpaceX confirms it slowed satellite communication system in Ukraine",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-24T07:40+08:00",
-      "published": "2026-12-24 07:40",
-      "collectedAt": "2026-12-24T09:07:49+08:00",
-      "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
-      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1"
     },
     {
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -571,22 +584,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T01:22+08:00",
       "published": "2026-12-24 01:22",
-      "collectedAt": "2026-12-24T09:07:56+08:00",
+      "collectedAt": "2026-12-24T15:40:50+08:00",
       "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
     },
     {
-      "title": "‘Toyflation’ hits Christmas gift prices in US",
-      "source": "Al Jazeera",
+      "title": "US, China extend trade truce by six months amid AI chip tensions",
+      "source": "DW News",
       "category": "政策",
-      "categories": "财经 · 政策 · 能源",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-24T04:01+08:00",
-      "published": "2026-12-24 04:01",
-      "collectedAt": "2026-12-24T09:07:57+08:00",
-      "summary": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss"
+      "publishedAt": "2026-12-24T11:37+08:00",
+      "published": "2026-12-24 11:37",
+      "collectedAt": "2026-12-24T15:40:52+08:00",
+      "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+      "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -597,22 +610,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-24T09:08:58+08:00",
+      "collectedAt": "2026-12-24T15:41:49+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
-    },
-    {
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "source": "UN News",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-23T20:00+08:00",
-      "published": "2026-12-23 20:00",
-      "collectedAt": "2026-12-24T09:08:12+08:00",
-      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066"
     }
   ]
 }
