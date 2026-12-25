@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T09:02:09+08:00",
-  "websiteUpdatedAt": "2026-12-25T09:04:11+08:00",
+  "generatedAt": "2026-12-25T15:53:28+08:00",
+  "websiteUpdatedAt": "2026-12-25T15:54:47+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-25",
   "report": {
@@ -83,8 +83,114 @@
         "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：The controversial Rosebank oil field in Britain highlights a global energy tension",
-        "title_en": "2. The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "title_cn": "2. 原文标题（未翻译）：Trump doesn't rule out US military action against Cuba",
+        "title_en": "2. Trump doesn't rule out US military action against Cuba",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 12:29",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump doesn't rule out US military action against Cuba",
+          "来源摘要：Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump doesn't rule out US military action against Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-25 12:29. Summary: Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Energy-importing countries paid $680bn extra for fuel in 2026",
+        "title_en": "3. Energy-importing countries paid $680bn extra for fuel in 2026",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Energy-importing countries paid $680bn extra for fuel in 2026",
+          "来源摘要：Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs"
+        ],
+        "paragraphs_en": [
+          "Original headline: Energy-importing countries paid $680bn extra for fuel in 2026. Publisher timestamp (Asia/Shanghai): 2026-12-25 13:00. Summary: Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "title_en": "4. The controversial Rosebank oil field in Britain highlights a global energy tension",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -136,24 +242,24 @@
         "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Trump set to impose export controls on AI chips to China",
-        "title_en": "3. Trump set to impose export controls on AI chips to China",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "5. 原文标题（未翻译）：Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+        "title_en": "5. Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-25 06:09",
+            "value": "2026-12-25 14:47",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
           {
-            "value": "财经",
+            "value": "科技",
             "cn": "主要主题",
             "en": "primary theme"
           }
@@ -173,24 +279,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Trump set to impose export controls on AI chips to China",
-          "来源摘要：President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce"
+          "原文标题：Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+          "来源摘要：Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports."
         ],
         "paragraphs_en": [
-          "Original headline: Trump set to impose export controls on AI chips to China. Publisher timestamp (Asia/Shanghai): 2026-12-25 06:09. Summary: President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+          "Original headline: Did Iran use smuggled Nvidia chips on its drones to target US bases?. Publisher timestamp (Asia/Shanghai): 2026-12-25 14:47. Summary: Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-        "title_en": "4. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "title_cn": "6. 原文标题（未翻译）：Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "title_en": "6. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -242,8 +348,8 @@
         "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
-        "title_en": "5. Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+        "title_cn": "7. 原文标题（未翻译）：Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
+        "title_en": "7. Bethlehem celebrates Christmas with hope of better future for occupied West Bank",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -295,8 +401,8 @@
         "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
-        "title_en": "6. Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+        "title_cn": "8. 原文标题（未翻译）：Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
+        "title_en": "8. Hezbollah plans further escalation amid Israeli warnings, sources tell Euronews",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -346,112 +452,6 @@
         "source": "欧洲新闻台",
         "source_en": "Euronews",
         "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：AI is giving people an extreme case of future shock",
-        "title_en": "7. AI is giving people an extreme case of future shock",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "MIT 科技评论",
-            "value_en": "MIT Technology Review",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-24 18:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：AI is giving people an extreme case of future shock",
-          "来源摘要：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
-        ],
-        "paragraphs_en": [
-          "Original headline: AI is giving people an extreme case of future shock. Publisher timestamp (Asia/Shanghai): 2026-12-24 18:00. Summary: Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "MIT 科技评论",
-        "source_en": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：UN urges ratification of cybercrime treaty as threat grows",
-        "title_en": "8. UN urges ratification of cybercrime treaty as threat grows",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "联合国新闻",
-            "value_en": "UN News",
-            "cn": "信息层级：官方原始信息",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-24 20:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：UN urges ratification of cybercrime treaty as threat grows",
-          "来源摘要：Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday."
-        ],
-        "paragraphs_en": [
-          "Original headline: UN urges ratification of cybercrime treaty as threat grows. Publisher timestamp (Asia/Shanghai): 2026-12-24 20:00. Summary: Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "联合国新闻",
-        "source_en": "UN News",
-        "url": "https://news.un.org/feed/view/en/story/2026/12/1169069"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,9 +467,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-25T08:33+08:00",
       "published": "2026-12-25 08:33",
-      "collectedAt": "2026-12-25T09:02:12+08:00",
+      "collectedAt": "2026-12-25T15:53:31+08:00",
       "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T12:29+08:00",
+      "published": "2026-12-25 12:29",
+      "collectedAt": "2026-12-25T15:53:35+08:00",
+      "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T13:00+08:00",
+      "published": "2026-12-25 13:00",
+      "collectedAt": "2026-12-25T15:53:28+08:00",
+      "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1"
     },
     {
       "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -480,22 +506,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T14:07+08:00",
       "published": "2026-12-24 14:07",
-      "collectedAt": "2026-12-25T09:02:11+08:00",
+      "collectedAt": "2026-12-25T15:53:29+08:00",
       "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
       "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html"
     },
     {
-      "title": "Trump set to impose export controls on AI chips to China",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-25T06:09+08:00",
-      "published": "2026-12-25 06:09",
-      "collectedAt": "2026-12-25T09:02:09+08:00",
-      "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
-      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-25T14:47+08:00",
+      "published": "2026-12-25 14:47",
+      "collectedAt": "2026-12-25T15:53:35+08:00",
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss"
     },
     {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -506,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T00:43+08:00",
       "published": "2026-12-24 00:43",
-      "collectedAt": "2026-12-25T09:02:14+08:00",
+      "collectedAt": "2026-12-25T15:53:33+08:00",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
@@ -519,7 +545,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T21:07+08:00",
       "published": "2026-12-24 21:07",
-      "collectedAt": "2026-12-25T09:02:17+08:00",
+      "collectedAt": "2026-12-25T15:53:36+08:00",
       "summary": "Bethlehem kicked off its Christmas celebrations Thursday with hopes for better days ahead, following a year marked by a resurgence of violence in the West Bank, ongoing Israeli strikes on Gaza and the US-Israeli war against Iran. The holiday comes two weeks after the creation of a new Israeli government under Prime Minister Gadi Eisenkot, who promised to crack down on settler violence in the occupied Palestinian territory.",
       "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
     },
@@ -532,7 +558,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T02:15+08:00",
       "published": "2026-12-24 02:15",
-      "collectedAt": "2026-12-25T09:02:17+08:00",
+      "collectedAt": "2026-12-25T15:53:36+08:00",
       "summary": "Sources close to Hezbollah told Euronews that the group launched its mobilisation against the Lebanese authorities on 1 December after receiving assurances from Iran that Tehran would not stand idly by in the event of Israeli military intervention.",
       "url": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
     },
@@ -545,35 +571,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-24T18:00+08:00",
       "published": "2026-12-24 18:00",
-      "collectedAt": "2026-12-25T09:02:14+08:00",
+      "collectedAt": "2026-12-25T15:53:33+08:00",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "source": "UN News",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-24T20:00+08:00",
-      "published": "2026-12-24 20:00",
-      "collectedAt": "2026-12-25T09:02:27+08:00",
-      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069"
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
       "source": "arXiv AI",
       "category": "AI",
-      "categories": "财经 · AI",
+      "categories": "政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-24T13:00+08:00",
-      "published": "2026-12-24 13:00",
-      "collectedAt": "2026-12-25T09:02:30+08:00",
-      "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-spec…",
-      "url": "https://arxiv.org/abs/2612.37840"
+      "publishedAt": "2026-12-25T13:00+08:00",
+      "published": "2026-12-25 13:00",
+      "collectedAt": "2026-12-25T15:53:50+08:00",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet acc…",
+      "url": "https://arxiv.org/abs/2612.39780"
     },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -584,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-25T02:00+08:00",
       "published": "2026-12-25 02:00",
-      "collectedAt": "2026-12-25T09:02:14+08:00",
+      "collectedAt": "2026-12-25T15:53:34+08:00",
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
@@ -597,22 +610,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-25T09:04:11+08:00",
+      "collectedAt": "2026-12-25T15:54:47+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "source": "BBC Technology",
-      "category": "科技",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-24T20:52+08:00",
-      "published": "2026-12-24 20:52",
-      "collectedAt": "2026-12-25T09:02:13+08:00",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
