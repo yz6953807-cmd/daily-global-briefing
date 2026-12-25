@@ -1,0 +1,618 @@
+{
+  "generatedAt": "2026-12-26T04:45:10+08:00",
+  "websiteUpdatedAt": "2026-12-26T04:47:08+08:00",
+  "timezone": "Asia/Shanghai",
+  "date": "2026-12-26",
+  "report": {
+    "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
+    "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
+    "metrics": [
+      {
+        "value": "8",
+        "cn": "今日入选重点条目",
+        "en": "selected items"
+      },
+      {
+        "value": "8",
+        "cn": "覆盖公开来源数量",
+        "en": "public sources covered"
+      },
+      {
+        "value": "Asia/Shanghai",
+        "cn": "统一显示时区",
+        "en": "display timezone"
+      },
+      {
+        "value": "原始链接",
+        "cn": "逐条可追溯",
+        "en": "source traceability"
+      }
+    ],
+    "articles": [
+      {
+        "title_cn": "1. 原文标题（未翻译）：AI is accelerating cyberattacks. The playbook looks familiar",
+        "title_en": "1. AI is accelerating cyberattacks. The playbook looks familiar",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 20:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：AI is accelerating cyberattacks. The playbook looks familiar",
+          "来源摘要：Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics."
+        ],
+        "paragraphs_en": [
+          "Original headline: AI is accelerating cyberattacks. The playbook looks familiar. Publisher timestamp (Asia/Shanghai): 2026-12-25 20:00. Summary: Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "title_en": "2. Trump says he will approve crackdown on Chinese access to advanced AI chips",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 08:33",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "来源摘要：President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading..."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump says he will approve crackdown on Chinese access to advanced AI chips. Publisher timestamp (Asia/Shanghai): 2026-12-25 08:33. Summary: President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+        "title_en": "3. US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-26 02:18",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+          "来源摘要：Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce"
+        ],
+        "paragraphs_en": [
+          "Original headline: US chip controls would cause ‘massive shocks’ to supply chains, warns China. Publisher timestamp (Asia/Shanghai): 2026-12-26 02:18. Summary: Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Trump doesn't rule out US military action against Cuba",
+        "title_en": "4. Trump doesn't rule out US military action against Cuba",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 12:29",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump doesn't rule out US military action against Cuba",
+          "来源摘要：Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump doesn't rule out US military action against Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-25 12:29. Summary: Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Supply chain ‘chaos’: China warns US against signing export bill",
+        "title_en": "5. Supply chain ‘chaos’: China warns US against signing export bill",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 23:02",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Supply chain ‘chaos’: China warns US against signing export bill",
+          "来源摘要：Beijing says the US export control bill risks creating chaos in international industrial and supply chains."
+        ],
+        "paragraphs_en": [
+          "Original headline: Supply chain ‘chaos’: China warns US against signing export bill. Publisher timestamp (Asia/Shanghai): 2026-12-25 23:02. Summary: Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Trump refuses to rule out military action against Cuba",
+        "title_en": "6. Trump refuses to rule out military action against Cuba",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 17:37",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump refuses to rule out military action against Cuba",
+          "来源摘要：Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of State Marco Rubio was i…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump refuses to rule out military action against Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-25 17:37. Summary: Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of State Marco Rubio was i…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：China warns of global economic chaos over US chip law",
+        "title_en": "7. China warns of global economic chaos over US chip law",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "BBC 科技频道",
+            "value_en": "BBC Technology",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 22:01",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：China warns of global economic chaos over US chip law",
+          "来源摘要：Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+        ],
+        "paragraphs_en": [
+          "Original headline: China warns of global economic chaos over US chip law. Publisher timestamp (Asia/Shanghai): 2026-12-25 22:01. Summary: Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 科技频道",
+        "source_en": "BBC Technology",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "title_en": "8. What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
+        "points": [
+          {
+            "value": "arXiv AI 论文库",
+            "value_en": "arXiv AI",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-25 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "来源摘要：arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet acc…"
+        ],
+        "paragraphs_en": [
+          "Original headline: What Language Model Agents Can Infer from the Weights of DNA and Protein Models. Publisher timestamp (Asia/Shanghai): 2026-12-25 13:00. Summary: arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet acc…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "arXiv AI 论文库",
+        "source_en": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.39780"
+      }
+    ],
+    "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+    "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
+  },
+  "sourceItems": [
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T20:00+08:00",
+      "published": "2026-12-25 20:00",
+      "collectedAt": "2026-12-26T04:45:12+08:00",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+    },
+    {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T08:33+08:00",
+      "published": "2026-12-25 08:33",
+      "collectedAt": "2026-12-26T04:45:14+08:00",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "title": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-26T02:18+08:00",
+      "published": "2026-12-26 02:18",
+      "collectedAt": "2026-12-26T04:45:11+08:00",
+      "summary": "Beijing’s commerce ministry responds to Donald Trump’s decision to sign curbs despite trade truce",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T12:29+08:00",
+      "published": "2026-12-25 12:29",
+      "collectedAt": "2026-12-26T04:45:19+08:00",
+      "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threaten US security.",
+      "url": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T23:02+08:00",
+      "published": "2026-12-25 23:02",
+      "collectedAt": "2026-12-26T04:45:18+08:00",
+      "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
+      "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+    },
+    {
+      "title": "Trump refuses to rule out military action against Cuba",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T17:37+08:00",
+      "published": "2026-12-25 17:37",
+      "collectedAt": "2026-12-26T04:45:19+08:00",
+      "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal, Trump replied: “We’ll see what happens.” He also told NBC he would decide within the “next couple of weeks” whether military operations were necessary, while insisting Cuba could not possess offensive weapons capable of threatening the United States. Trump added that Secretary of State Marco Rubio was i…",
+      "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "source": "BBC Technology",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T22:01+08:00",
+      "published": "2026-12-25 22:01",
+      "collectedAt": "2026-12-26T04:45:15+08:00",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T13:00+08:00",
+      "published": "2026-12-25 13:00",
+      "collectedAt": "2026-12-26T04:45:33+08:00",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet acc…",
+      "url": "https://arxiv.org/abs/2612.39780"
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T02:00+08:00",
+      "published": "2026-12-25 02:00",
+      "collectedAt": "2026-12-26T04:45:16+08:00",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-26T04:47:08+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "Chinese, Western firms eye East Timor gas field, oil minister says",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-26T04:45:13+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/energy/chinese-western-firms-eye-east-timor-gas-field-oil-minister-says"
+    },
+    {
+      "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
+      "source": "European Commission Press Releases",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-25T19:29+08:00",
+      "published": "2026-12-25 19:29",
+      "collectedAt": "2026-12-26T04:45:30+08:00",
+      "summary": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+    }
+  ]
+}
