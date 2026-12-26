@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T21:58:54+08:00",
-  "websiteUpdatedAt": "2026-12-26T22:01:16+08:00",
+  "generatedAt": "2026-12-27T02:43:28+08:00",
+  "websiteUpdatedAt": "2026-12-27T02:44:32+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -136,61 +136,8 @@
         "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：War and inflation define uncertain future prospects for Iranians",
-        "title_en": "3. War and inflation define uncertain future prospects for Iranians",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-26 14:26",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：War and inflation define uncertain future prospects for Iranians",
-          "来源摘要：Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability."
-        ],
-        "paragraphs_en": [
-          "Original headline: War and inflation define uncertain future prospects for Iranians. Publisher timestamp (Asia/Shanghai): 2026-12-26 14:26. Summary: Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
-      },
-      {
-        "title_cn": "4. 原文标题（未翻译）：US warship spotted off the coast of Cuba amid mounting tensions",
-        "title_en": "4. US warship spotted off the coast of Cuba amid mounting tensions",
+        "title_cn": "3. 原文标题（未翻译）：US warship spotted off the coast of Cuba amid mounting tensions",
+        "title_en": "3. US warship spotted off the coast of Cuba amid mounting tensions",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -242,8 +189,220 @@
         "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-        "title_en": "5. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_cn": "4. 原文标题（未翻译）：Fact check: Did you fall for these viral fakes in 2026?",
+        "title_en": "4. Fact check: Did you fall for these viral fakes in 2026?",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "德国之声",
+            "value_en": "DW News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-26 23:50",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Fact check: Did you fall for these viral fakes in 2026?",
+          "来源摘要：From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year."
+        ],
+        "paragraphs_en": [
+          "Original headline: Fact check: Did you fall for these viral fakes in 2026?. Publisher timestamp (Asia/Shanghai): 2026-12-26 23:50. Summary: From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "title_en": "5. Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "BBC 世界新闻",
+            "value_en": "BBC World",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-27 00:48",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "来源摘要：Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+        ],
+        "paragraphs_en": [
+          "Original headline: Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Publisher timestamp (Asia/Shanghai): 2026-12-27 00:48. Summary: Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 世界新闻",
+        "source_en": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：US lawmakers increasingly warn Trump against taking military action in Cuba",
+        "title_en": "6. US lawmakers increasingly warn Trump against taking military action in Cuba",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-27 00:39",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "来源摘要：President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America."
+        ],
+        "paragraphs_en": [
+          "Original headline: US lawmakers increasingly warn Trump against taking military action in Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-27 00:39. Summary: President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Global real house prices suffer longest losing streak since 2008",
+        "title_en": "7. Global real house prices suffer longest losing streak since 2008",
+        "tag_cn": "财经 · AI",
+        "tag_en": "Markets · AI",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-26 22:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Global real house prices suffer longest losing streak since 2008",
+          "来源摘要：Rises in interest rates and strains on household budgets have put pressure on property markets in many economies"
+        ],
+        "paragraphs_en": [
+          "Original headline: Global real house prices suffer longest losing streak since 2008. Publisher timestamp (Asia/Shanghai): 2026-12-26 22:00. Summary: Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+        "title_en": "8. HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -293,165 +452,6 @@
         "source": "香港金融管理局",
         "source_en": "HKMA Press Releases",
         "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：Boxing Day sales off to steady start, early data suggests",
-        "title_en": "6. Boxing Day sales off to steady start, early data suggests",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "BBC 商业频道",
-            "value_en": "BBC Business",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-26 21:45",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Boxing Day sales off to steady start, early data suggests",
-          "来源摘要：Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level."
-        ],
-        "paragraphs_en": [
-          "Original headline: Boxing Day sales off to steady start, early data suggests. Publisher timestamp (Asia/Shanghai): 2026-12-26 21:45. Summary: Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 商业频道",
-        "source_en": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Pope Leo XIV marks Christmas with AI warning, hope for peace",
-        "title_en": "7. Pope Leo XIV marks Christmas with AI warning, hope for peace",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
-        "points": [
-          {
-            "value": "德国之声",
-            "value_en": "DW News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-25 20:30",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Pope Leo XIV marks Christmas with AI warning, hope for peace",
-          "来源摘要：The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence."
-        ],
-        "paragraphs_en": [
-          "Original headline: Pope Leo XIV marks Christmas with AI warning, hope for peace. Publisher timestamp (Asia/Shanghai): 2026-12-25 20:30. Summary: The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：2026 was the year AI pace-quitting became a thing",
-        "title_en": "8. 2026 was the year AI pace-quitting became a thing",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "TechCrunch 科技媒体",
-            "value_en": "TechCrunch",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-26 07:25",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：2026 was the year AI pace-quitting became a thing",
-          "来源摘要：Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
-        ],
-        "paragraphs_en": [
-          "Original headline: 2026 was the year AI pace-quitting became a thing. Publisher timestamp (Asia/Shanghai): 2026-12-26 07:25. Summary: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "TechCrunch 科技媒体",
-        "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T14:00+08:00",
       "published": "2026-12-26 14:00",
-      "collectedAt": "2026-12-26T21:58:56+08:00",
+      "collectedAt": "2026-12-27T02:43:30+08:00",
       "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
     },
@@ -480,22 +480,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T16:08+08:00",
       "published": "2026-12-26 16:08",
-      "collectedAt": "2026-12-26T21:58:58+08:00",
+      "collectedAt": "2026-12-27T02:43:31+08:00",
       "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largel…",
       "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
-    },
-    {
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-26T14:26+08:00",
-      "published": "2026-12-26 14:26",
-      "collectedAt": "2026-12-26T21:59:02+08:00",
-      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
     },
     {
       "title": "US warship spotted off the coast of Cuba amid mounting tensions",
@@ -506,9 +493,61 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T19:11+08:00",
       "published": "2026-12-26 19:11",
-      "collectedAt": "2026-12-26T21:59:03+08:00",
+      "collectedAt": "2026-12-27T02:43:36+08:00",
       "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
       "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+    },
+    {
+      "title": "Fact check: Did you fall for these viral fakes in 2026?",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-26T23:50+08:00",
+      "published": "2026-12-26 23:50",
+      "collectedAt": "2026-12-27T02:43:35+08:00",
+      "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
+      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "source": "BBC World",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-27T00:48+08:00",
+      "published": "2026-12-27 00:48",
+      "collectedAt": "2026-12-27T02:43:33+08:00",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-27T00:39+08:00",
+      "published": "2026-12-27 00:39",
+      "collectedAt": "2026-12-27T02:43:35+08:00",
+      "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+    },
+    {
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-26T22:00+08:00",
+      "published": "2026-12-26 22:00",
+      "collectedAt": "2026-12-27T02:43:29+08:00",
+      "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -519,74 +558,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-26T22:01:16+08:00",
+      "collectedAt": "2026-12-27T02:44:32+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "source": "BBC Business",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-26T21:45+08:00",
-      "published": "2026-12-26 21:45",
-      "collectedAt": "2026-12-26T21:58:59+08:00",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-25T20:30+08:00",
-      "published": "2026-12-25 20:30",
-      "collectedAt": "2026-12-26T21:59:03+08:00",
-      "summary": "The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence.",
-      "url": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "source": "TechCrunch",
       "category": "科技",
       "categories": "科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-26T07:25+08:00",
-      "published": "2026-12-26 07:25",
-      "collectedAt": "2026-12-26T21:59:00+08:00",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
-    },
-    {
-      "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-26T21:23+08:00",
-      "published": "2026-12-26 21:23",
-      "collectedAt": "2026-12-26T21:58:55+08:00",
-      "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
-      "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-25T02:00+08:00",
-      "published": "2026-12-25 02:00",
-      "collectedAt": "2026-12-26T21:59:01+08:00",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "publishedAt": "2026-12-27T02:25+08:00",
+      "published": "2026-12-27 02:25",
+      "collectedAt": "2026-12-27T02:43:33+08:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     },
     {
       "title": "Japan's ANA seeks domestic flight profit boost with regional airline buyout",
@@ -597,22 +584,35 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-26T21:58:57+08:00",
+      "collectedAt": "2026-12-27T02:43:31+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-s-ana-seeks-domestic-flight-profit-boost-with-regional-airline-buyout"
     },
     {
-      "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
-      "source": "European Commission Press Releases",
-      "category": "政策",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "source": "The Verge",
+      "category": "科技",
       "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-26T21:00+08:00",
+      "published": "2026-12-26 21:00",
+      "collectedAt": "2026-12-27T02:43:34+08:00",
+      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+    },
+    {
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
+      "source": "UN News",
+      "category": "政策",
+      "categories": "政策 · AI",
       "layer": "official_raw",
       "eventTime": null,
-      "publishedAt": "2026-12-25T19:29+08:00",
-      "published": "2026-12-25 19:29",
-      "collectedAt": "2026-12-26T21:59:14+08:00",
-      "summary": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      "publishedAt": "2026-12-26T20:00+08:00",
+      "published": "2026-12-26 20:00",
+      "collectedAt": "2026-12-27T02:43:49+08:00",
+      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
     }
   ]
 }
