@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T10:13:14+08:00",
-  "websiteUpdatedAt": "2026-12-27T10:14:16+08:00",
+  "generatedAt": "2026-12-27T17:10:55+08:00",
+  "websiteUpdatedAt": "2026-12-27T17:12:55+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-27",
   "report": {
@@ -83,8 +83,61 @@
         "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：Western public opinion towards AI defined by distrust, survey finds",
-        "title_en": "2. Western public opinion towards AI defined by distrust, survey finds",
+        "title_cn": "2. 原文标题（未翻译）：Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+        "title_en": "2. Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "欧洲新闻台",
+            "value_en": "Euronews",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-27 13:15",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+          "来源摘要：Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact."
+        ],
+        "paragraphs_en": [
+          "Original headline: Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns. Publisher timestamp (Asia/Shanghai): 2026-12-27 13:15. Summary: Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "欧洲新闻台",
+        "source_en": "Euronews",
+        "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Western public opinion towards AI defined by distrust, survey finds",
+        "title_en": "3. Western public opinion towards AI defined by distrust, survey finds",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -136,8 +189,8 @@
         "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：US warship spotted off the coast of Cuba amid mounting tensions",
-        "title_en": "3. US warship spotted off the coast of Cuba amid mounting tensions",
+        "title_cn": "4. 原文标题（未翻译）：US warship spotted off the coast of Cuba amid mounting tensions",
+        "title_en": "4. US warship spotted off the coast of Cuba amid mounting tensions",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -189,8 +242,8 @@
         "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-        "title_en": "4. Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+        "title_cn": "5. 原文标题（未翻译）：Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+        "title_en": "5. Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -242,8 +295,61 @@
         "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Hezbollah blocks roads to Beirut airport, flights canceled",
-        "title_en": "5. Hezbollah blocks roads to Beirut airport, flights canceled",
+        "title_cn": "6. 原文标题（未翻译）：New ECB president faces ‘baptism of fire’ over public debt and inflation",
+        "title_en": "6. New ECB president faces ‘baptism of fire’ over public debt and inflation",
+        "tag_cn": "财经",
+        "tag_en": "Markets",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-27 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：New ECB president faces ‘baptism of fire’ over public debt and inflation",
+          "来源摘要：Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February"
+        ],
+        "paragraphs_en": [
+          "Original headline: New ECB president faces ‘baptism of fire’ over public debt and inflation. Publisher timestamp (Asia/Shanghai): 2026-12-27 13:00. Summary: Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Hezbollah blocks roads to Beirut airport, flights canceled",
+        "title_en": "7. Hezbollah blocks roads to Beirut airport, flights canceled",
         "tag_cn": "政策 · AI",
         "tag_en": "Policy · AI",
         "points": [
@@ -293,112 +399,6 @@
         "source": "德国之声",
         "source_en": "DW News",
         "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "6. 原文标题（未翻译）：Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "title_en": "6. Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "BBC 世界新闻",
-            "value_en": "BBC World",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-27 00:48",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-          "来源摘要：Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
-        ],
-        "paragraphs_en": [
-          "Original headline: Finland accuses Russia of new airspace violation, days after shooting down suspected missile. Publisher timestamp (Asia/Shanghai): 2026-12-27 00:48. Summary: Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 世界新闻",
-        "source_en": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "title_en": "7. North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "tag_cn": "科技 · 能源",
-        "tag_en": "Technology · Energy",
-        "points": [
-          {
-            "value": "TechCrunch 科技媒体",
-            "value_en": "TechCrunch",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-27 05:30",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "来源摘要：vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
-        ],
-        "paragraphs_en": [
-          "Original headline: North Korean crypto hacks are reportedly powered by AI and social engineering. Publisher timestamp (Asia/Shanghai): 2026-12-27 05:30. Summary: vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "TechCrunch 科技媒体",
-        "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
       },
       {
         "title_cn": "8. 原文标题（未翻译）：HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -467,9 +467,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T14:00+08:00",
       "published": "2026-12-26 14:00",
-      "collectedAt": "2026-12-27T10:13:16+08:00",
+      "collectedAt": "2026-12-27T17:10:57+08:00",
       "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    },
+    {
+      "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-27T13:15+08:00",
+      "published": "2026-12-27 13:15",
+      "collectedAt": "2026-12-27T17:11:04+08:00",
+      "summary": "Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact.",
+      "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co"
     },
     {
       "title": "Western public opinion towards AI defined by distrust, survey finds",
@@ -480,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T16:08+08:00",
       "published": "2026-12-26 16:08",
-      "collectedAt": "2026-12-27T10:13:17+08:00",
+      "collectedAt": "2026-12-27T17:10:58+08:00",
       "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largel…",
       "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
     },
@@ -493,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T19:11+08:00",
       "published": "2026-12-26 19:11",
-      "collectedAt": "2026-12-27T10:13:22+08:00",
+      "collectedAt": "2026-12-27T17:11:04+08:00",
       "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US President Donald Trump said on Thursday that he would decide “in the next couple of weeks” whether to launch military operations against the communist-run island.",
       "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
     },
@@ -506,9 +519,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-27T07:53+08:00",
       "published": "2026-12-27 07:53",
-      "collectedAt": "2026-12-27T10:13:21+08:00",
+      "collectedAt": "2026-12-27T17:11:02+08:00",
       "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
       "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+    },
+    {
+      "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-27T13:00+08:00",
+      "published": "2026-12-27 13:00",
+      "collectedAt": "2026-12-27T17:10:56+08:00",
+      "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+      "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1"
     },
     {
       "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
@@ -519,35 +545,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-27T07:28+08:00",
       "published": "2026-12-27 07:28",
-      "collectedAt": "2026-12-27T10:13:21+08:00",
+      "collectedAt": "2026-12-27T17:11:03+08:00",
       "summary": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
       "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "source": "BBC World",
-      "category": "政策",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-27T00:48+08:00",
-      "published": "2026-12-27 00:48",
-      "collectedAt": "2026-12-27T10:13:19+08:00",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "科技 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-27T05:30+08:00",
-      "published": "2026-12-27 05:30",
-      "collectedAt": "2026-12-27T10:13:19+08:00",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -558,22 +558,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-27T10:14:16+08:00",
+      "collectedAt": "2026-12-27T17:12:54+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "Global real house prices suffer longest losing streak since 2008",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-26T22:00+08:00",
-      "published": "2026-12-26 22:00",
-      "collectedAt": "2026-12-27T10:13:15+08:00",
-      "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
-      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-27T05:30+08:00",
+      "published": "2026-12-27 05:30",
+      "collectedAt": "2026-12-27T17:11:01+08:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
     },
     {
       "title": "One company says Congress just gave it a green light for deep-sea mining",
@@ -584,7 +584,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T21:00+08:00",
       "published": "2026-12-26 21:00",
-      "collectedAt": "2026-12-27T10:13:20+08:00",
+      "collectedAt": "2026-12-27T17:11:01+08:00",
       "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
     },
@@ -597,12 +597,12 @@
       "eventTime": null,
       "publishedAt": "2026-12-26T20:00+08:00",
       "published": "2026-12-26 20:00",
-      "collectedAt": "2026-12-27T10:13:33+08:00",
+      "collectedAt": "2026-12-27T17:11:15+08:00",
       "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169068"
     },
     {
-      "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+      "title": "Young Chinese turn back to handwritten notebooks in age of AI",
       "source": "Nikkei Asia",
       "category": "财经",
       "categories": "财经 · AI",
@@ -610,9 +610,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-27T10:13:17+08:00",
+      "collectedAt": "2026-12-27T17:10:58+08:00",
       "summary": "",
-      "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire"
+      "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai"
     }
   ]
 }
