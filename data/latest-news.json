@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T04:53:36+08:00",
-  "websiteUpdatedAt": "2026-12-28T04:56:17+08:00",
+  "generatedAt": "2026-12-28T08:32:58+08:00",
+  "websiteUpdatedAt": "2026-12-28T08:35:20+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-28",
   "report": {
@@ -30,8 +30,114 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
-        "title_en": "1. Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+        "title_cn": "1. 原文标题（未翻译）：Trump says he will not sign bill tightening AI chip export restrictions",
+        "title_en": "1. Trump says he will not sign bill tightening AI chip export restrictions",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 06:38",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump says he will not sign bill tightening AI chip export restrictions",
+          "来源摘要：US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump says he will not sign bill tightening AI chip export restrictions. Publisher timestamp (Asia/Shanghai): 2026-12-28 06:38. Summary: US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "title_en": "2. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 06:15",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "来源摘要：A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’. Publisher timestamp (Asia/Shanghai): 2026-12-28 06:15. Summary: A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
+        "title_en": "3. Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -83,72 +189,19 @@
         "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：US warship spotted off Cuba, Cuban president promises he will not surrender",
-        "title_en": "2. US warship spotted off Cuba, Cuban president promises he will not surrender",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-27 21:15",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：US warship spotted off Cuba, Cuban president promises he will not surrender",
-          "来源摘要：Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more."
-        ],
-        "paragraphs_en": [
-          "Original headline: US warship spotted off Cuba, Cuban president promises he will not surrender. Publisher timestamp (Asia/Shanghai): 2026-12-27 21:15. Summary: Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
-      },
-      {
-        "title_cn": "3. 原文标题（未翻译）：Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-        "title_en": "3. Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+        "title_cn": "4. 原文标题（未翻译）：Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+        "title_en": "4. Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "半岛电视台",
-            "value_en": "Al Jazeera",
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-27 23:06",
+            "value": "2026-12-28 06:45",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -173,24 +226,77 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-          "来源摘要：Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack."
+          "原文标题：Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+          "来源摘要：Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts."
         ],
         "paragraphs_en": [
-          "Original headline: Sailors killed and oil spills mount as Iran war engulfs Hormuz. Publisher timestamp (Asia/Shanghai): 2026-12-27 23:06. Summary: Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+          "Original headline: Lawmakers recoil from potential war with Cuba, as Trump intensifies threats. Publisher timestamp (Asia/Shanghai): 2026-12-28 06:45. Summary: Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-        "title_en": "4. Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "title_cn": "5. 原文标题（未翻译）：Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "title_en": "5. Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "BBC 商业频道",
+            "value_en": "BBC Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 06:57",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "来源摘要：Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump says he will not sign bill that puts tight limits on AI chip exports. Publisher timestamp (Asia/Shanghai): 2026-12-28 06:57. Summary: Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 商业频道",
+        "source_en": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+        "title_en": "6. Can we just not? A manifesto on defeating the AI apocalypse with laziness",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -242,19 +348,19 @@
         "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Asia-Pacific ends 2026 on high cyber alert",
-        "title_en": "5. Asia-Pacific ends 2026 on high cyber alert",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "7. 原文标题（未翻译）：Wartime budget leaves Iranian workers facing runaway inflation",
+        "title_en": "7. Wartime budget leaves Iranian workers facing runaway inflation",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "TechCrunch 科技媒体",
-            "value_en": "TechCrunch",
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-28 01:00",
+            "value": "2026-12-28 01:54",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -279,77 +385,24 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Asia-Pacific ends 2026 on high cyber alert",
-          "来源摘要：Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+          "原文标题：Wartime budget leaves Iranian workers facing runaway inflation",
+          "来源摘要：Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world."
         ],
         "paragraphs_en": [
-          "Original headline: Asia-Pacific ends 2026 on high cyber alert. Publisher timestamp (Asia/Shanghai): 2026-12-28 01:00. Summary: Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "Original headline: Wartime budget leaves Iranian workers facing runaway inflation. Publisher timestamp (Asia/Shanghai): 2026-12-28 01:54. Summary: Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "TechCrunch 科技媒体",
-        "source_en": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Hezbollah blocks roads to Beirut airport, flights canceled",
-        "title_en": "6. Hezbollah blocks roads to Beirut airport, flights canceled",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
-        "points": [
-          {
-            "value": "德国之声",
-            "value_en": "DW News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-27 07:28",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Hezbollah blocks roads to Beirut airport, flights canceled",
-          "来源摘要：The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities."
-        ],
-        "paragraphs_en": [
-          "Original headline: Hezbollah blocks roads to Beirut airport, flights canceled. Publisher timestamp (Asia/Shanghai): 2026-12-27 07:28. Summary: The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-        "title_en": "7. China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+        "title_cn": "8. 原文标题（未翻译）：China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+        "title_en": "8. China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -399,65 +452,38 @@
         "source": "日经亚洲",
         "source_en": "Nikkei Asia",
         "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "title_en": "8. Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "CNBC 头条新闻",
-            "value_en": "CNBC Top News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-27 21:42",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-          "来源摘要：The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors."
-        ],
-        "paragraphs_en": [
-          "Original headline: Iran's nuclear activities are 'stronger than before,' atomic energy chief says. Publisher timestamp (Asia/Shanghai): 2026-12-27 21:42. Summary: The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 头条新闻",
-        "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
   "sourceItems": [
+    {
+      "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T06:38+08:00",
+      "published": "2026-12-28 06:38",
+      "collectedAt": "2026-12-28T08:33:05+08:00",
+      "summary": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties.",
+      "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T06:15+08:00",
+      "published": "2026-12-28 06:15",
+      "collectedAt": "2026-12-28T08:33:03+08:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
     {
       "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
       "source": "Euronews",
@@ -467,35 +493,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-27T13:15+08:00",
       "published": "2026-12-27 13:15",
-      "collectedAt": "2026-12-28T04:53:45+08:00",
+      "collectedAt": "2026-12-28T08:33:06+08:00",
       "summary": "Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact.",
       "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co"
     },
     {
-      "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "政策 · AI",
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-27T21:15+08:00",
-      "published": "2026-12-27 21:15",
-      "collectedAt": "2026-12-28T04:53:44+08:00",
-      "summary": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper Granma, Díaz-Canel said Havana was “fully aware of the challenges” it faces. Tensions have escalated in recent weeks as the US military conducts amphibious and maritime training exercises in the Caribbean Sea. Jack Pownall has more.",
-      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+      "publishedAt": "2026-12-28T06:45+08:00",
+      "published": "2026-12-28 06:45",
+      "collectedAt": "2026-12-28T08:33:00+08:00",
+      "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html"
     },
     {
-      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-27T23:06+08:00",
-      "published": "2026-12-27 23:06",
-      "collectedAt": "2026-12-28T04:53:43+08:00",
-      "summary": "Al Jazeera’s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+      "publishedAt": "2026-12-28T06:57+08:00",
+      "published": "2026-12-28 06:57",
+      "collectedAt": "2026-12-28T08:33:02+08:00",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
@@ -506,35 +532,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-27T22:00+08:00",
       "published": "2026-12-27 22:00",
-      "collectedAt": "2026-12-28T04:53:40+08:00",
+      "collectedAt": "2026-12-28T08:33:01+08:00",
       "summary": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is unstoppable, we have long understood, as though the cotton gin and silicon chips and Pokémon Go were formed spontaneously accordin…",
       "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-28T01:00+08:00",
-      "published": "2026-12-28 01:00",
-      "collectedAt": "2026-12-28T04:53:42+08:00",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-    },
-    {
-      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
-      "source": "DW News",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "source": "Al Jazeera",
       "category": "政策",
-      "categories": "政策 · AI",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-27T07:28+08:00",
-      "published": "2026-12-27 07:28",
-      "collectedAt": "2026-12-28T04:53:44+08:00",
-      "summary": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its ​military activities.",
-      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf"
+      "publishedAt": "2026-12-28T01:54+08:00",
+      "published": "2026-12-28 01:54",
+      "collectedAt": "2026-12-28T08:33:04+08:00",
+      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss"
     },
     {
       "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
@@ -545,22 +558,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-28T04:53:39+08:00",
+      "collectedAt": "2026-12-28T08:33:01+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
-    },
-    {
-      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-      "source": "CNBC Top News",
-      "category": "财经",
-      "categories": "财经 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-27T21:42+08:00",
-      "published": "2026-12-27 21:42",
-      "collectedAt": "2026-12-28T04:53:38+08:00",
-      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
-      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html"
     },
     {
       "title": "US builds up military presence near Cuba as speculation of strike mounts",
@@ -569,9 +569,9 @@
       "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-28T04:13+08:00",
-      "published": "2026-12-28 04:13",
-      "collectedAt": "2026-12-28T04:53:37+08:00",
+      "publishedAt": "2026-12-28T06:38+08:00",
+      "published": "2026-12-28 06:38",
+      "collectedAt": "2026-12-28T08:32:59+08:00",
       "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
       "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1"
     },
@@ -584,22 +584,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-28T04:56:17+08:00",
+      "collectedAt": "2026-12-28T08:35:20+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "Escalating violence forces thousands to flee in Sudan",
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
       "source": "UN News",
       "category": "政策",
-      "categories": "政策 · AI",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "official_raw",
       "eventTime": null,
       "publishedAt": "2026-12-27T20:00+08:00",
       "published": "2026-12-27 20:00",
-      "collectedAt": "2026-12-28T04:53:56+08:00",
-      "summary": "An apparent escalation of conflict between rival militaries in the Gedaref state in Sudan poses a direct threat to the safety and wellbeing of the civilian population in those areas, the top UN official in the country said on Sunday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169076"
+      "collectedAt": "2026-12-28T08:33:16+08:00",
+      "summary": "Heavy rains associated with El Niño have already affected more than 373,000 people in Ecuador, triggered an oil spill and left more than 100 dead as UN agencies mobilised emergency assistance on Sunday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077"
     },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-27T13:05+08:00",
       "published": "2026-12-27 13:05",
-      "collectedAt": "2026-12-28T04:54:00+08:00",
+      "collectedAt": "2026-12-28T08:33:18+08:00",
       "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
       "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
     }
