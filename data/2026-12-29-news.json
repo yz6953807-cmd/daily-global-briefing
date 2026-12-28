@@ -1,0 +1,618 @@
+{
+  "generatedAt": "2026-12-29T02:29:39+08:00",
+  "websiteUpdatedAt": "2026-12-29T02:31:06+08:00",
+  "timezone": "Asia/Shanghai",
+  "date": "2026-12-29",
+  "report": {
+    "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
+    "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
+    "metrics": [
+      {
+        "value": "8",
+        "cn": "今日入选重点条目",
+        "en": "selected items"
+      },
+      {
+        "value": "8",
+        "cn": "覆盖公开来源数量",
+        "en": "public sources covered"
+      },
+      {
+        "value": "Asia/Shanghai",
+        "cn": "统一显示时区",
+        "en": "display timezone"
+      },
+      {
+        "value": "原始链接",
+        "cn": "逐条可追溯",
+        "en": "source traceability"
+      }
+    ],
+    "articles": [
+      {
+        "title_cn": "1. 原文标题（未翻译）：Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "title_en": "1. Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 22:15",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+          "来源摘要：Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Was 2026 the year that bitcoin ran out of hype? | Nils Pratley. Publisher timestamp (Asia/Shanghai): 2026-12-28 22:15. Summary: Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "title_en": "2. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "BBC 商业频道",
+            "value_en": "BBC Business",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 11:37",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "来源摘要：The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+        ],
+        "paragraphs_en": [
+          "Original headline: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. Publisher timestamp (Asia/Shanghai): 2026-12-28 11:37. Summary: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 商业频道",
+        "source_en": "BBC Business",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "title_en": "3. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "TechCrunch 科技媒体",
+            "value_en": "TechCrunch",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 06:15",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "来源摘要：A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’. Publisher timestamp (Asia/Shanghai): 2026-12-28 06:15. Summary: A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "TechCrunch 科技媒体",
+        "source_en": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：US launches long-threatened attack on Cuban military targets",
+        "title_en": "4. US launches long-threatened attack on Cuban military targets",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 23:02",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US launches long-threatened attack on Cuban military targets",
+          "来源摘要：US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership. We discuss that with France 24 international Affairs editor Jamie Smith-Maillet and our guest David Dunn, professor in International politics at the University of Birmingham."
+        ],
+        "paragraphs_en": [
+          "Original headline: US launches long-threatened attack on Cuban military targets. Publisher timestamp (Asia/Shanghai): 2026-12-28 23:02. Summary: US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership. We discuss that with France 24 international Affairs editor Jamie Smith-Maillet and our guest David Dunn, professor in International politics at the University of Birmingham.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+        "title_en": "5. How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 22:33",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+          "来源摘要：Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year."
+        ],
+        "paragraphs_en": [
+          "Original headline: How months of oil blockades, rhetoric preceded the US strikes on Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-28 22:33. Summary: Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "title_en": "6. Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 23:13",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "来源摘要：President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump refuses to sign tougher AI export control bill — but will let it become law. Publisher timestamp (Asia/Shanghai): 2026-12-28 23:13. Summary: President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "title_en": "7. From AI bets to oil shocks: Turbulent 2026 in six charts",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-29 01:31",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "来源摘要：A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026."
+        ],
+        "paragraphs_en": [
+          "Original headline: From AI bets to oil shocks: Turbulent 2026 in six charts. Publisher timestamp (Asia/Shanghai): 2026-12-29 01:31. Summary: A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+        "title_en": "8. Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "欧洲新闻台",
+            "value_en": "Euronews",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-28 22:56",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+          "来源摘要：The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine."
+        ],
+        "paragraphs_en": [
+          "Original headline: Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv. Publisher timestamp (Asia/Shanghai): 2026-12-28 22:56. Summary: The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "欧洲新闻台",
+        "source_en": "Euronews",
+        "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+      }
+    ],
+    "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+    "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
+  },
+  "sourceItems": [
+    {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T22:15+08:00",
+      "published": "2026-12-28 22:15",
+      "collectedAt": "2026-12-29T02:29:42+08:00",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…",
+      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+    },
+    {
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T11:37+08:00",
+      "published": "2026-12-28 11:37",
+      "collectedAt": "2026-12-29T02:29:43+08:00",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T06:15+08:00",
+      "published": "2026-12-28 06:15",
+      "collectedAt": "2026-12-29T02:29:44+08:00",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+      "title": "US launches long-threatened attack on Cuban military targets",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T23:02+08:00",
+      "published": "2026-12-28 23:02",
+      "collectedAt": "2026-12-29T02:29:46+08:00",
+      "summary": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to ​destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership. We discuss that with France 24 international Affairs editor Jamie Smith-Maillet and our guest David Dunn, professor in International politics at the University of Birmingham.",
+      "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets"
+    },
+    {
+      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T22:33+08:00",
+      "published": "2026-12-28 22:33",
+      "collectedAt": "2026-12-29T02:29:46+08:00",
+      "summary": "Trump warned Cuba repeatedly in 2026, calling it a 'failed state' and hinting at military action throughout the year.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T23:13+08:00",
+      "published": "2026-12-28 23:13",
+      "collectedAt": "2026-12-29T02:29:45+08:00",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T01:31+08:00",
+      "published": "2026-12-29 01:31",
+      "collectedAt": "2026-12-29T02:29:41+08:00",
+      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
+    },
+    {
+      "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T22:56+08:00",
+      "published": "2026-12-28 22:56",
+      "collectedAt": "2026-12-29T02:29:47+08:00",
+      "summary": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
+      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+    },
+    {
+      "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T01:30+08:00",
+      "published": "2026-12-29 01:30",
+      "collectedAt": "2026-12-29T02:29:40+08:00",
+      "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+      "url": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1"
+    },
+    {
+      "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-29T02:29:42+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-29T02:31:06+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "source": "UN News",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": "2026-12-28T20:00+08:00",
+      "published": "2026-12-28 20:00",
+      "collectedAt": "2026-12-29T02:29:57+08:00",
+      "summary": "World leaders must make investing in peace and protecting young lives affected by war top priorities in 2027, the Special Representative of the UN Secretary-General for Children and Armed Conflict said in a new year’s message published on Monday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169079"
+    }
+  ]
+}
