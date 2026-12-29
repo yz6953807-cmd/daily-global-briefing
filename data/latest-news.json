@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T17:50:47+08:00",
-  "websiteUpdatedAt": "2026-12-29T17:51:52+08:00",
+  "generatedAt": "2026-12-30T01:41:37+08:00",
+  "websiteUpdatedAt": "2026-12-30T01:42:46+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -95,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-29 14:20",
+            "value": "2026-12-29 20:03",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -124,7 +124,7 @@
           "来源摘要：From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026."
         ],
         "paragraphs_en": [
-          "Original headline: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets. Publisher timestamp (Asia/Shanghai): 2026-12-29 14:20. Summary: From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+          "Original headline: From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets. Publisher timestamp (Asia/Shanghai): 2026-12-29 20:03. Summary: From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -136,19 +136,19 @@
         "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-        "title_en": "3. Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+        "title_cn": "3. 原文标题（未翻译）：Four predictions for cybersecurity in 2027",
+        "title_en": "3. Four predictions for cybersecurity in 2027",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
+            "value": "MIT 科技评论",
+            "value_en": "MIT Technology Review",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-28 22:15",
+            "value": "2026-12-29 18:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -173,26 +173,79 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-          "来源摘要：Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…"
+          "原文标题：Four predictions for cybersecurity in 2027",
+          "来源摘要：In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…"
         ],
         "paragraphs_en": [
-          "Original headline: Was 2026 the year that bitcoin ran out of hype? | Nils Pratley. Publisher timestamp (Asia/Shanghai): 2026-12-28 22:15. Summary: Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…",
+          "Original headline: Four predictions for cybersecurity in 2027. Publisher timestamp (Asia/Shanghai): 2026-12-29 18:00. Summary: In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+        "source": "MIT 科技评论",
+        "source_en": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：European IPOs buck global trend to shrink in 2026",
-        "title_en": "4. European IPOs buck global trend to shrink in 2026",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "4. 原文标题（未翻译）：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+        "title_en": "4. 'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-29 20:08",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+          "来源摘要：US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada."
+        ],
+        "paragraphs_en": [
+          "Original headline: 'A war in search of justification': Trump offers shifting explanations for Cuba strikes. Publisher timestamp (Asia/Shanghai): 2026-12-29 20:08. Summary: US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Wall Street banks shrug off IPO trading weakness with fee bonanza",
+        "title_en": "5. Wall Street banks shrug off IPO trading weakness with fee bonanza",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
             "value": "金融时报",
@@ -201,7 +254,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-29 13:00",
+            "value": "2026-12-29 22:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -226,11 +279,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：European IPOs buck global trend to shrink in 2026",
-          "来源摘要：Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence"
+          "原文标题：Wall Street banks shrug off IPO trading weakness with fee bonanza",
+          "来源摘要：Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn"
         ],
         "paragraphs_en": [
-          "Original headline: European IPOs buck global trend to shrink in 2026. Publisher timestamp (Asia/Shanghai): 2026-12-29 13:00. Summary: Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+          "Original headline: Wall Street banks shrug off IPO trading weakness with fee bonanza. Publisher timestamp (Asia/Shanghai): 2026-12-29 22:00. Summary: Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -239,27 +292,27 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "金融时报",
         "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
+        "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "title_en": "5. Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "6. 原文标题（未翻译）：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+        "title_en": "6. Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
         "points": [
           {
-            "value": "BBC 商业频道",
-            "value_en": "BBC Business",
+            "value": "德国之声",
+            "value_en": "DW News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-28 11:37",
+            "value": "2026-12-30 01:33",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
           {
-            "value": "财经",
+            "value": "政策",
             "cn": "主要主题",
             "en": "primary theme"
           }
@@ -279,26 +332,26 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-          "来源摘要：The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang."
+          "原文标题：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+          "来源摘要：In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?"
         ],
         "paragraphs_en": [
-          "Original headline: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal. Publisher timestamp (Asia/Shanghai): 2026-12-28 11:37. Summary: The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "Original headline: Can Iraq's crackdown on Kataib Hezbollah help Lebanon?. Publisher timestamp (Asia/Shanghai): 2026-12-30 01:33. Summary: In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 商业频道",
-        "source_en": "BBC Business",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+        "source": "德国之声",
+        "source_en": "DW News",
+        "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：UK watchdog warns consumers against sharing bank logins with AI agents",
-        "title_en": "6. UK watchdog warns consumers against sharing bank logins with AI agents",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "7. 原文标题（未翻译）：Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+        "title_en": "7. Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
         "points": [
           {
             "value": "半岛电视台",
@@ -307,60 +360,7 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-29 11:57",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：UK watchdog warns consumers against sharing bank logins with AI agents",
-          "来源摘要：The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services."
-        ],
-        "paragraphs_en": [
-          "Original headline: UK watchdog warns consumers against sharing bank logins with AI agents. Publisher timestamp (Asia/Shanghai): 2026-12-29 11:57. Summary: The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "半岛电视台",
-        "source_en": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "title_en": "7. Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "The Verge 科技媒体",
-            "value_en": "The Verge",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-28 23:13",
+            "value": "2026-12-29 21:49",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -385,35 +385,35 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "来源摘要：President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]"
+          "原文标题：Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+          "来源摘要：China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 ."
         ],
         "paragraphs_en": [
-          "Original headline: Trump refuses to sign tougher AI export control bill — but will let it become law. Publisher timestamp (Asia/Shanghai): 2026-12-28 23:13. Summary: President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+          "Original headline: Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?. Publisher timestamp (Asia/Shanghai): 2026-12-29 21:49. Summary: China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "The Verge 科技媒体",
-        "source_en": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
       },
       {
-        "title_cn": "8. 原文标题（未翻译）：Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-        "title_en": "8. Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
+        "title_cn": "8. 原文标题（未翻译）：Misinformation quickly circulates online in hours after US attack on Cuba",
+        "title_en": "8. Misinformation quickly circulates online in hours after US attack on Cuba",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "法国 24",
-            "value_en": "France 24",
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-29 01:07",
+            "value": "2026-12-29 21:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,20 +438,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-          "来源摘要：Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week."
+          "原文标题：Misinformation quickly circulates online in hours after US attack on Cuba",
+          "来源摘要：Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what m…"
         ],
         "paragraphs_en": [
-          "Original headline: Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire. Publisher timestamp (Asia/Shanghai): 2026-12-29 01:07. Summary: Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
+          "Original headline: Misinformation quickly circulates online in hours after US attack on Cuba. Publisher timestamp (Asia/Shanghai): 2026-12-29 21:00. Summary: Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what m…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T05:24+08:00",
       "published": "2026-12-29 05:24",
-      "collectedAt": "2026-12-29T17:50:52+08:00",
+      "collectedAt": "2026-12-30T01:41:43+08:00",
       "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
     },
@@ -478,102 +478,128 @@
       "categories": "财经 · 科技 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-29T14:20+08:00",
-      "published": "2026-12-29 14:20",
-      "collectedAt": "2026-12-29T17:50:48+08:00",
+      "publishedAt": "2026-12-29T20:03+08:00",
+      "published": "2026-12-29 20:03",
+      "collectedAt": "2026-12-30T01:41:39+08:00",
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
     },
     {
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "source": "The Guardian Technology",
+      "title": "Four predictions for cybersecurity in 2027",
+      "source": "MIT Technology Review",
       "category": "科技",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-28T22:15+08:00",
-      "published": "2026-12-28 22:15",
-      "collectedAt": "2026-12-29T17:50:50+08:00",
-      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of value in this uncertain world of currency debasement, inflation, reckless government spending and general geopolitical turmoil, the newsflow was excellent. The International Monetary Fund continued to warn of the profligate ways of the US government and said global debt-to-GDP ratio…",
-      "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+      "publishedAt": "2026-12-29T18:00+08:00",
+      "published": "2026-12-29 18:00",
+      "collectedAt": "2026-12-30T01:41:43+08:00",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
     },
     {
-      "title": "European IPOs buck global trend to shrink in 2026",
+      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T20:08+08:00",
+      "published": "2026-12-29 20:08",
+      "collectedAt": "2026-12-30T01:41:46+08:00",
+      "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
+      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+    },
+    {
+      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
       "source": "Financial Times",
       "category": "财经",
-      "categories": "财经 · 科技 · 政策 · 能源",
+      "categories": "财经 · 政策",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T22:00+08:00",
+      "published": "2026-12-29 22:00",
+      "collectedAt": "2026-12-30T01:41:38+08:00",
+      "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+      "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "source": "DW News",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T01:33+08:00",
+      "published": "2026-12-30 01:33",
+      "collectedAt": "2026-12-30T01:41:46+08:00",
+      "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T21:49+08:00",
+      "published": "2026-12-29 21:49",
+      "collectedAt": "2026-12-30T01:41:45+08:00",
+      "summary": "China has warned of retaliation and Taiwan has hit back, as new US chip rules are set to take effect on January 1 .",
+      "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss"
+    },
+    {
+      "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-29T21:00+08:00",
+      "published": "2026-12-29 21:00",
+      "collectedAt": "2026-12-30T01:41:40+08:00",
+      "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the US launched a military strike on Cuba on Monday. Social media users shared AI-generated videos and misattributed footage that included fake fiery explosions of the attack and of Cubans celebrating in Havana waving flags and wearing identical white T-shirts that said “Libertad”. “Thank you [Donald Trump] and [Marco Rubio] for doing what m…",
+      "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba"
+    },
+    {
+      "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+      "source": "arXiv AI",
+      "category": "AI",
+      "categories": "科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-29T13:00+08:00",
       "published": "2026-12-29 13:00",
-      "collectedAt": "2026-12-29T17:50:47+08:00",
-      "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
-      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
+      "collectedAt": "2026-12-30T01:42:00+08:00",
+      "summary": "arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overa…",
+      "url": "https://arxiv.org/abs/2612.41847"
     },
     {
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "source": "BBC Business",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-28T11:37+08:00",
-      "published": "2026-12-28 11:37",
-      "collectedAt": "2026-12-29T17:50:51+08:00",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-29T11:57+08:00",
-      "published": "2026-12-29 11:57",
-      "collectedAt": "2026-12-29T17:50:54+08:00",
-      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "source": "The Verge",
-      "category": "科技",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-28T23:13+08:00",
-      "published": "2026-12-28 23:13",
-      "collectedAt": "2026-12-29T17:50:53+08:00",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "source": "France 24",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "source": "BBC World",
       "category": "政策",
       "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-29T01:07+08:00",
-      "published": "2026-12-29 01:07",
-      "collectedAt": "2026-12-29T17:50:55+08:00",
-      "summary": "Russian strikes on Ukraine killed at least four people and caused blackouts in the capital Kyiv, officials said Monday, ahead of the second of three planned holiday truces. Ukrainian President Volodymyr Zelensky warned that intelligence reports showed that Moscow was preparing \"a new massive strike\" later this week.",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+      "publishedAt": "2026-12-29T08:02+08:00",
+      "published": "2026-12-29 08:02",
+      "collectedAt": "2026-12-30T01:41:43+08:00",
+      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-      "source": "Euronews",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "source": "UN News",
       "category": "政策",
-      "categories": "科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
+      "categories": "财经 · 政策 · AI",
+      "layer": "official_raw",
       "eventTime": null,
-      "publishedAt": "2026-12-28T22:56+08:00",
-      "published": "2026-12-28 22:56",
-      "collectedAt": "2026-12-29T17:50:56+08:00",
-      "summary": "The Ukrainian Armed Forces have, in turn, launched several strikes on Russian defence and industrial sites, including the Smolensk aircraft plant producing missiles used in the war against Ukraine.",
-      "url": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
+      "publishedAt": "2026-12-29T20:00+08:00",
+      "published": "2026-12-29 20:00",
+      "collectedAt": "2026-12-30T01:41:58+08:00",
+      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
     },
     {
       "title": "China's Moore Threads unveil new chips for AI model training",
@@ -584,35 +610,9 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-29T17:50:49+08:00",
+      "collectedAt": "2026-12-30T01:41:40+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
-    },
-    {
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "source": "UN News",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": "2026-12-28T20:00+08:00",
-      "published": "2026-12-28 20:00",
-      "collectedAt": "2026-12-29T17:51:07+08:00",
-      "summary": "More than 16 million people in Afghanistan are expected to need humanitarian assistance in 2027, 7.5 million of them with extreme, overlapping needs, the UN aid coordination office (OCHA) has warned.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169082"
-    },
-    {
-      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-      "source": "HKMA Press Releases",
-      "category": "财经",
-      "categories": "财经 · 政策",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-29T17:51:52+08:00",
-      "summary": "",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     }
   ]
 }
