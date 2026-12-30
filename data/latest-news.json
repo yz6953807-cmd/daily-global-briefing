@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:37:03+08:00",
-  "websiteUpdatedAt": "2026-12-30T11:39:06+08:00",
+  "generatedAt": "2026-12-30T19:31:25+08:00",
+  "websiteUpdatedAt": "2026-12-30T19:33:30+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-30",
   "report": {
@@ -242,19 +242,19 @@
         "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Anthropic disables hidden Claude fraud test after spyware accusations",
-        "title_en": "5. Anthropic disables hidden Claude fraud test after spyware accusations",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "5. 原文标题（未翻译）：Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+        "title_en": "5. Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "金融时报",
-            "value_en": "Financial Times",
+            "value": "arXiv 机器学习论文库",
+            "value_en": "arXiv Machine Learning",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-30 01:50",
+            "value": "2026-12-30 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -279,132 +279,26 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Anthropic disables hidden Claude fraud test after spyware accusations",
-          "来源摘要：The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China"
+          "原文标题：Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+          "来源摘要：arXiv:2612.45579v1 Announce Type: new Abstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on 6.8B more, then given supervised fine-tuning and reinforcement learning with verifiable rewards. The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh. A…"
         ],
         "paragraphs_en": [
-          "Original headline: Anthropic disables hidden Claude fraud test after spyware accusations. Publisher timestamp (Asia/Shanghai): 2026-12-30 01:50. Summary: The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+          "Original headline: Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU. Publisher timestamp (Asia/Shanghai): 2026-12-30 13:00. Summary: arXiv:2612.45579v1 Announce Type: new Abstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on 6.8B more, then given supervised fine-tuning and reinforcement learning with verifiable rewards. The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh. A…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
+        "source": "arXiv 机器学习论文库",
+        "source_en": "arXiv Machine Learning",
+        "url": "https://arxiv.org/abs/2612.45579"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-        "title_en": "6. 'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
-        "points": [
-          {
-            "value": "法国 24",
-            "value_en": "France 24",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-29 20:08",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-          "来源摘要：US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada."
-        ],
-        "paragraphs_en": [
-          "Original headline: 'A war in search of justification': Trump offers shifting explanations for Cuba strikes. Publisher timestamp (Asia/Shanghai): 2026-12-29 20:08. Summary: US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-        "title_en": "7. Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-30 05:57",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-          "来源摘要：Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…"
-        ],
-        "paragraphs_en": [
-          "Original headline: Anthropic turns off cybersecurity test after AI scanned users’ desktops. Publisher timestamp (Asia/Shanghai): 2026-12-30 05:57. Summary: Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-        "title_en": "8. Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
+        "title_cn": "6. 原文标题（未翻译）：Google's Gemini AI code stolen by unknown hacker",
+        "title_en": "6. Google's Gemini AI code stolen by unknown hacker",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
         "points": [
           {
             "value": "德国之声",
@@ -413,12 +307,12 @@
             "en": "information layer"
           },
           {
-            "value": "2026-12-30 01:33",
+            "value": "2026-12-30 18:06",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
           {
-            "value": "政策",
+            "value": "科技",
             "cn": "主要主题",
             "en": "primary theme"
           }
@@ -438,11 +332,11 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-          "来源摘要：In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?"
+          "原文标题：Google's Gemini AI code stolen by unknown hacker",
+          "来源摘要：The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack."
         ],
         "paragraphs_en": [
-          "Original headline: Can Iraq's crackdown on Kataib Hezbollah help Lebanon?. Publisher timestamp (Asia/Shanghai): 2026-12-30 01:33. Summary: In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
+          "Original headline: Google's Gemini AI code stolen by unknown hacker. Publisher timestamp (Asia/Shanghai): 2026-12-30 18:06. Summary: The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -451,7 +345,113 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "德国之声",
         "source_en": "DW News",
-        "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
+        "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：Hacker copied code for two Gemini AI models, Google says",
+        "title_en": "7. Hacker copied code for two Gemini AI models, Google says",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-30 16:16",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Hacker copied code for two Gemini AI models, Google says",
+          "来源摘要：Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic."
+        ],
+        "paragraphs_en": [
+          "Original headline: Hacker copied code for two Gemini AI models, Google says. Publisher timestamp (Asia/Shanghai): 2026-12-30 16:16. Summary: Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：A7’s route to becoming the Kremlin’s favourite money launderer",
+        "title_en": "8. A7’s route to becoming the Kremlin’s favourite money launderer",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-30 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：A7’s route to becoming the Kremlin’s favourite money launderer",
+          "来源摘要：Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions"
+        ],
+        "paragraphs_en": [
+          "Original headline: A7’s route to becoming the Kremlin’s favourite money launderer. Publisher timestamp (Asia/Shanghai): 2026-12-30 13:00. Summary: Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T07:24+08:00",
       "published": "2026-12-30 07:24",
-      "collectedAt": "2026-12-30T11:37:10+08:00",
+      "collectedAt": "2026-12-30T19:31:30+08:00",
       "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T05:24+08:00",
       "published": "2026-12-29 05:24",
-      "collectedAt": "2026-12-30T11:37:09+08:00",
+      "collectedAt": "2026-12-30T19:31:30+08:00",
       "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T20:03+08:00",
       "published": "2026-12-29 20:03",
-      "collectedAt": "2026-12-30T11:37:05+08:00",
+      "collectedAt": "2026-12-30T19:31:27+08:00",
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
     },
@@ -506,61 +506,87 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T18:00+08:00",
       "published": "2026-12-29 18:00",
-      "collectedAt": "2026-12-30T11:37:09+08:00",
+      "collectedAt": "2026-12-30T19:31:30+08:00",
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
     },
     {
-      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+      "source": "arXiv Machine Learning",
+      "category": "AI",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T01:50+08:00",
-      "published": "2026-12-30 01:50",
-      "collectedAt": "2026-12-30T11:37:04+08:00",
-      "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
-      "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
+      "publishedAt": "2026-12-30T13:00+08:00",
+      "published": "2026-12-30 13:00",
+      "collectedAt": "2026-12-30T19:31:45+08:00",
+      "summary": "arXiv:2612.45579v1 Announce Type: new Abstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on 6.8B more, then given supervised fine-tuning and reinforcement learning with verifiable rewards. The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh. A…",
+      "url": "https://arxiv.org/abs/2612.45579"
     },
     {
-      "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-29T20:08+08:00",
-      "published": "2026-12-29 20:08",
-      "collectedAt": "2026-12-30T11:37:14+08:00",
-      "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
-      "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
-    },
-    {
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "source": "The Guardian Technology",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-30T05:57+08:00",
-      "published": "2026-12-30 05:57",
-      "collectedAt": "2026-12-30T11:37:07+08:00",
-      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
-    },
-    {
-      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "title": "Google's Gemini AI code stolen by unknown hacker",
       "source": "DW News",
       "category": "政策",
-      "categories": "政策 · AI",
+      "categories": "科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T01:33+08:00",
-      "published": "2026-12-30 01:33",
-      "collectedAt": "2026-12-30T11:37:14+08:00",
-      "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
-      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
+      "publishedAt": "2026-12-30T18:06+08:00",
+      "published": "2026-12-30 18:06",
+      "collectedAt": "2026-12-30T19:31:31+08:00",
+      "summary": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
+      "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Hacker copied code for two Gemini AI models, Google says",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T16:16+08:00",
+      "published": "2026-12-30 16:16",
+      "collectedAt": "2026-12-30T19:31:31+08:00",
+      "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have grown over the past several months in the wake of high-profile security incidents involving models built by OpenAI and Anthropic.",
+      "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+    },
+    {
+      "title": "A7’s route to becoming the Kremlin’s favourite money launderer",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T13:00+08:00",
+      "published": "2026-12-30 13:00",
+      "collectedAt": "2026-12-30T19:31:26+08:00",
+      "summary": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
+      "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1"
+    },
+    {
+      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+      "source": "The Guardian Technology",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T14:00+08:00",
+      "published": "2026-12-30 14:00",
+      "collectedAt": "2026-12-30T19:31:28+08:00",
+      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East. Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age , an AI-driven investment boom and resilience in consumer spending eased the impact. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war"
+    },
+    {
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T14:28+08:00",
+      "published": "2026-12-30 14:28",
+      "collectedAt": "2026-12-30T19:31:31+08:00",
+      "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss"
     },
     {
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -569,50 +595,24 @@
       "categories": "财经 · 科技 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T11:24+08:00",
-      "published": "2026-12-30 11:24",
-      "collectedAt": "2026-12-30T11:37:08+08:00",
+      "publishedAt": "2026-12-30T18:47+08:00",
+      "published": "2026-12-30 18:47",
+      "collectedAt": "2026-12-30T19:31:29+08:00",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
-      "source": "arXiv AI",
-      "category": "AI",
-      "categories": "科技 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-29T13:00+08:00",
-      "published": "2026-12-29 13:00",
-      "collectedAt": "2026-12-30T11:37:28+08:00",
-      "summary": "arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overa…",
-      "url": "https://arxiv.org/abs/2612.41847"
-    },
-    {
-      "title": "China's Moore Threads unveil new chips for AI model training",
-      "source": "Nikkei Asia",
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
       "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
-      "layer": "media_report",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-30T11:37:06+08:00",
+      "collectedAt": "2026-12-30T19:33:30+08:00",
       "summary": "",
-      "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
-    },
-    {
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-30T07:42+08:00",
-      "published": "2026-12-30 07:42",
-      "collectedAt": "2026-12-30T11:37:11+08:00",
-      "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     }
   ]
 }
