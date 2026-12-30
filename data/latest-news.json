@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T07:01:59+08:00",
-  "websiteUpdatedAt": "2026-12-30T07:05:07+08:00",
+  "generatedAt": "2026-12-30T11:37:03+08:00",
+  "websiteUpdatedAt": "2026-12-30T11:39:06+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-30",
   "report": {
@@ -30,8 +30,61 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Megaspeed now faces criminal charges in Singapore",
-        "title_en": "1. Megaspeed now faces criminal charges in Singapore",
+        "title_cn": "1. 原文标题（未翻译）：Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "title_en": "1. Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "The Verge 科技媒体",
+            "value_en": "The Verge",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-30 07:24",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "来源摘要：The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]"
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump’s strikes on Cuba put key energy shipping routes at risk. Publisher timestamp (Asia/Shanghai): 2026-12-30 07:24. Summary: The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "The Verge 科技媒体",
+        "source_en": "The Verge",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Megaspeed now faces criminal charges in Singapore",
+        "title_en": "2. Megaspeed now faces criminal charges in Singapore",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -83,14 +136,14 @@
         "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
       },
       {
-        "title_cn": "2. 原文标题（未翻译）：From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-        "title_en": "2. From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "title_cn": "3. 原文标题（未翻译）：From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+        "title_en": "3. From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "CNBC 头条新闻",
-            "value_en": "CNBC Top News",
+            "value": "CNBC 世界新闻",
+            "value_en": "CNBC World News",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
@@ -131,13 +184,13 @@
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 头条新闻",
-        "source_en": "CNBC Top News",
+        "source": "CNBC 世界新闻",
+        "source_en": "CNBC World News",
         "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Four predictions for cybersecurity in 2027",
-        "title_en": "3. Four predictions for cybersecurity in 2027",
+        "title_cn": "4. 原文标题（未翻译）：Four predictions for cybersecurity in 2027",
+        "title_en": "4. Four predictions for cybersecurity in 2027",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -189,8 +242,8 @@
         "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：Anthropic disables hidden Claude fraud test after spyware accusations",
-        "title_en": "4. Anthropic disables hidden Claude fraud test after spyware accusations",
+        "title_cn": "5. 原文标题（未翻译）：Anthropic disables hidden Claude fraud test after spyware accusations",
+        "title_en": "5. Anthropic disables hidden Claude fraud test after spyware accusations",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -242,8 +295,8 @@
         "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-        "title_en": "5. 'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+        "title_cn": "6. 原文标题（未翻译）：'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+        "title_en": "6. 'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
         "tag_cn": "政策 · AI",
         "tag_en": "Policy · AI",
         "points": [
@@ -295,8 +348,8 @@
         "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-        "title_en": "6. Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+        "title_cn": "7. 原文标题（未翻译）：Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+        "title_en": "7. Anthropic turns off cybersecurity test after AI scanned users’ desktops",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -333,10 +386,10 @@
         ],
         "paragraphs_cn": [
           "原文标题：Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-          "来源摘要：Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…"
+          "来源摘要：Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…"
         ],
         "paragraphs_en": [
-          "Original headline: Anthropic turns off cybersecurity test after AI scanned users’ desktops. Publisher timestamp (Asia/Shanghai): 2026-12-30 05:57. Summary: Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
+          "Original headline: Anthropic turns off cybersecurity test after AI scanned users’ desktops. Publisher timestamp (Asia/Shanghai): 2026-12-30 05:57. Summary: Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -348,8 +401,8 @@
         "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-        "title_en": "7. Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+        "title_cn": "8. 原文标题（未翻译）：Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+        "title_en": "8. Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
         "tag_cn": "政策 · AI",
         "tag_en": "Policy · AI",
         "points": [
@@ -399,65 +452,25 @@
         "source": "德国之声",
         "source_en": "DW News",
         "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
-        "title_en": "8. Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "arXiv AI 论文库",
-            "value_en": "arXiv AI",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-29 13:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
-          "来源摘要：arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overa…"
-        ],
-        "paragraphs_en": [
-          "Original headline: Rethinking Rubric-Based Reinforcement Learning through Process Supervision. Publisher timestamp (Asia/Shanghai): 2026-12-29 13:00. Summary: arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overa…",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "arXiv AI 论文库",
-        "source_en": "arXiv AI",
-        "url": "https://arxiv.org/abs/2612.41847"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
     "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
   },
   "sourceItems": [
+    {
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "财经 · 科技 · 政策 · 能源",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T07:24+08:00",
+      "published": "2026-12-30 07:24",
+      "collectedAt": "2026-12-30T11:37:10+08:00",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+    },
     {
       "title": "Megaspeed now faces criminal charges in Singapore",
       "source": "TechCrunch",
@@ -467,20 +480,20 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T05:24+08:00",
       "published": "2026-12-29 05:24",
-      "collectedAt": "2026-12-30T07:02:04+08:00",
+      "collectedAt": "2026-12-30T11:37:09+08:00",
       "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
     },
     {
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "source": "CNBC Top News",
-      "category": "财经",
+      "source": "CNBC World News",
+      "category": "政策",
       "categories": "财经 · 科技 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
       "publishedAt": "2026-12-29T20:03+08:00",
       "published": "2026-12-29 20:03",
-      "collectedAt": "2026-12-30T07:02:01+08:00",
+      "collectedAt": "2026-12-30T11:37:05+08:00",
       "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
       "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html"
     },
@@ -493,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T18:00+08:00",
       "published": "2026-12-29 18:00",
-      "collectedAt": "2026-12-30T07:02:04+08:00",
+      "collectedAt": "2026-12-30T11:37:09+08:00",
       "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
     },
@@ -506,7 +519,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T01:50+08:00",
       "published": "2026-12-30 01:50",
-      "collectedAt": "2026-12-30T07:02:00+08:00",
+      "collectedAt": "2026-12-30T11:37:04+08:00",
       "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
       "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1"
     },
@@ -519,7 +532,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T20:08+08:00",
       "published": "2026-12-29 20:08",
-      "collectedAt": "2026-12-30T07:02:06+08:00",
+      "collectedAt": "2026-12-30T11:37:14+08:00",
       "summary": "US President Donald Trump sought to justify Monday’s airstrikes on a naval shipyard in the Cuban capital, Havana, claiming at a news conference that Cuba possessed drones capable of reaching the United States “in a matter of minutes”. He offered no evidence to support the claim, and military officials have not publicly identified any such threat. For more analysis, FRANCE 24’s Sharon Gaffney is joined by Isaac Saney, professor and Cuba specialist at Dalhousie University in Halifax, Canada.",
       "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
     },
@@ -532,8 +545,8 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T05:57+08:00",
       "published": "2026-12-30 05:57",
-      "collectedAt": "2026-12-30T07:02:02+08:00",
-      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
+      "collectedAt": "2026-12-30T11:37:07+08:00",
+      "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users’ computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from some Claude accounts. Anthropic also disclosed that it was deleting the data accumulated as a result…",
       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
     },
     {
@@ -545,9 +558,22 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T01:33+08:00",
       "published": "2026-12-30 01:33",
-      "collectedAt": "2026-12-30T07:02:06+08:00",
+      "collectedAt": "2026-12-30T11:37:14+08:00",
       "summary": "In both Iraq and Lebanon, a paramilitary group with the name Hezbollah, supported by Iran, is challenging the government. Can the two be compared and if so, could one country offer lessons for the actors in the other?",
       "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC Business",
+      "category": "财经",
+      "categories": "财经 · 科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-30T11:24+08:00",
+      "published": "2026-12-30 11:24",
+      "collectedAt": "2026-12-30T11:37:08+08:00",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
@@ -558,22 +584,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-29T13:00+08:00",
       "published": "2026-12-29 13:00",
-      "collectedAt": "2026-12-30T07:02:20+08:00",
+      "collectedAt": "2026-12-30T11:37:28+08:00",
       "summary": "arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria. We propose a process-level rubric reward that segments responses, matches segments to query-specific step rubrics, and evaluates them alongside an overa…",
       "url": "https://arxiv.org/abs/2612.41847"
-    },
-    {
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "source": "BBC World",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-29T08:02+08:00",
-      "published": "2026-12-29 08:02",
-      "collectedAt": "2026-12-30T07:02:04+08:00",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
     },
     {
       "title": "China's Moore Threads unveil new chips for AI model training",
@@ -584,35 +597,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-30T07:02:02+08:00",
+      "collectedAt": "2026-12-30T11:37:06+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
     },
     {
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "source": "UN News",
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "source": "Al Jazeera",
       "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "official_raw",
+      "categories": "政策 · 能源 · AI",
+      "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-29T20:00+08:00",
-      "published": "2026-12-29 20:00",
-      "collectedAt": "2026-12-30T07:02:17+08:00",
-      "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
-    },
-    {
-      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
-      "source": "HKMA Press Releases",
-      "category": "财经",
-      "categories": "财经 · 政策",
-      "layer": "official_raw",
-      "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-30T07:05:07+08:00",
-      "summary": "",
-      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+      "publishedAt": "2026-12-30T07:42+08:00",
+      "published": "2026-12-30 07:42",
+      "collectedAt": "2026-12-30T11:37:11+08:00",
+      "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
     }
   ]
 }
