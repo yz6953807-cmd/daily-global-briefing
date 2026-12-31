@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T23:35:28+08:00",
-  "websiteUpdatedAt": "2026-12-31T23:36:35+08:00",
+  "generatedAt": "2027-01-01T05:42:19+08:00",
+  "websiteUpdatedAt": "2027-01-01T05:44:15+08:00",
   "timezone": "Asia/Shanghai",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "report": {
     "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
     "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
@@ -30,19 +30,19 @@
     ],
     "articles": [
       {
-        "title_cn": "1. 原文标题（未翻译）：Greek cabinet ministers barred from testifying in Predator spyware trial",
-        "title_en": "1. Greek cabinet ministers barred from testifying in Predator spyware trial",
+        "title_cn": "1. 原文标题（未翻译）：FTSE 100 ends the year 10% up despite war and rising interest rates",
+        "title_en": "1. FTSE 100 ends the year 10% up despite war and rising interest rates",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
           {
-            "value": "卫报商业频道",
-            "value_en": "The Guardian Business",
+            "value": "卫报科技频道",
+            "value_en": "The Guardian Technology",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-31 14:00",
+            "value": "2026-12-31 23:45",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -67,20 +67,20 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Greek cabinet ministers barred from testifying in Predator spyware trial",
-          "来源摘要：Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful…"
+          "原文标题：FTSE 100 ends the year 10% up despite war and rising interest rates",
+          "来源摘要：UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading..."
         ],
         "paragraphs_en": [
-          "Original headline: Greek cabinet ministers barred from testifying in Predator spyware trial. Publisher timestamp (Asia/Shanghai): 2026-12-31 14:00. Summary: Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful…",
+          "Original headline: FTSE 100 ends the year 10% up despite war and rising interest rates. Publisher timestamp (Asia/Shanghai): 2026-12-31 23:45. Summary: UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报商业频道",
-        "source_en": "The Guardian Business",
-        "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+        "source": "卫报科技频道",
+        "source_en": "The Guardian Technology",
+        "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
       },
       {
         "title_cn": "2. 原文标题（未翻译）：2026’s biggest power play",
@@ -136,8 +136,114 @@
         "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
       },
       {
-        "title_cn": "3. 原文标题（未翻译）：Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-        "title_en": "3. Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+        "title_cn": "3. 原文标题（未翻译）：Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "title_en": "3. Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-01 01:45",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+          "来源摘要：The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement."
+        ],
+        "paragraphs_en": [
+          "Original headline: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says. Publisher timestamp (Asia/Shanghai): 2027-01-01 01:45. Summary: The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+        "title_en": "4. Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+        "tag_cn": "科技 · 政策",
+        "tag_en": "Technology · Policy",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-01 00:26",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "科技",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+          "来源摘要：Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game."
+        ],
+        "paragraphs_en": [
+          "Original headline: Why Putin finally admitted that a Russian cruise missile entered NATO territory. Publisher timestamp (Asia/Shanghai): 2027-01-01 00:26. Summary: Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+        "title_en": "5. Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
         "tag_cn": "科技 · 政策",
         "tag_en": "Technology · Policy",
         "points": [
@@ -189,61 +295,8 @@
         "url": "https://arxiv.org/abs/2612.47202"
       },
       {
-        "title_cn": "4. 原文标题（未翻译）：10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-        "title_en": "4. 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "CNBC 世界新闻",
-            "value_en": "CNBC World News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-31 22:42",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-          "来源摘要：The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk."
-        ],
-        "paragraphs_en": [
-          "Original headline: 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report. Publisher timestamp (Asia/Shanghai): 2026-12-31 22:42. Summary: The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 世界新闻",
-        "source_en": "CNBC World News",
-        "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-      },
-      {
-        "title_cn": "5. 原文标题（未翻译）：Trump reportedly considering fresh wave of military strikes on Iran, US media say",
-        "title_en": "5. Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+        "title_cn": "6. 原文标题（未翻译）：Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+        "title_en": "6. Trump reportedly considering fresh wave of military strikes on Iran, US media say",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -295,125 +348,19 @@
         "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Cuba strikes: Trump's military action faces backlash at home",
-        "title_en": "6. Cuba strikes: Trump's military action faces backlash at home",
-        "tag_cn": "政策 · AI",
-        "tag_en": "Policy · AI",
+        "title_cn": "7. 原文标题（未翻译）：Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "title_en": "7. Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "法国 24",
-            "value_en": "France 24",
+            "value": "日经亚洲",
+            "value_en": "Nikkei Asia",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-31 22:51",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "政策",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Cuba strikes: Trump's military action faces backlash at home",
-          "来源摘要：Donald Trump has formally notified Congress of the strikes on Cuba, describing them as limited, measured and planned. But Monday's attacks remain highly controversial and unpopular, both in Cuba and in the United States. Holding signs reading “Hands off Cuba” and “No war on Cuba”, protesters took to the streets across the US to voice their anger and concern over Trump's strikes on the island."
-        ],
-        "paragraphs_en": [
-          "Original headline: Cuba strikes: Trump's military action faces backlash at home. Publisher timestamp (Asia/Shanghai): 2026-12-31 22:51. Summary: Donald Trump has formally notified Congress of the strikes on Cuba, describing them as limited, measured and planned. But Monday's attacks remain highly controversial and unpopular, both in Cuba and in the United States. Holding signs reading “Hands off Cuba” and “No war on Cuba”, protesters took to the streets across the US to voice their anger and concern over Trump's strikes on the island.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "法国 24",
-        "source_en": "France 24",
-        "url": "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-        "title_en": "7. France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "德国之声",
-            "value_en": "DW News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-31 09:31",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-          "来源摘要：AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections."
-        ],
-        "paragraphs_en": [
-          "Original headline: France under 'unprecedented' wave of AI-powered cyberattacks — PM. Publisher timestamp (Asia/Shanghai): 2026-12-31 09:31. Summary: AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "德国之声",
-        "source_en": "DW News",
-        "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：US urges companies to accelerate efforts to upgrade encryption",
-        "title_en": "8. US urges companies to accelerate efforts to upgrade encryption",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
-        "points": [
-          {
-            "value": "金融时报",
-            "value_en": "Financial Times",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-31 06:27",
+            "value": "未知",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -438,11 +385,64 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：US urges companies to accelerate efforts to upgrade encryption",
-          "来源摘要：Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security"
+          "原文标题：Takaichi's reelection bid tested by inflation, local elections, scandals",
+          "来源摘要：来源未提供摘要；请打开原文核对。"
         ],
         "paragraphs_en": [
-          "Original headline: US urges companies to accelerate efforts to upgrade encryption. Publisher timestamp (Asia/Shanghai): 2026-12-31 06:27. Summary: Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+          "Original headline: Takaichi's reelection bid tested by inflation, local elections, scandals. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "日经亚洲",
+        "source_en": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Copper surges after Trump imposes new tariff",
+        "title_en": "8. Copper surges after Trump imposes new tariff",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-01 04:31",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Copper surges after Trump imposes new tariff",
+          "来源摘要：15% levy on refined metal imports due to take effect from January 1"
+        ],
+        "paragraphs_en": [
+          "Original headline: Copper surges after Trump imposes new tariff. Publisher timestamp (Asia/Shanghai): 2027-01-01 04:31. Summary: 15% levy on refined metal imports due to take effect from January 1",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -451,7 +451,7 @@
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
         "source": "金融时报",
         "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+        "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -459,17 +459,17 @@
   },
   "sourceItems": [
     {
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "source": "The Guardian Business",
-      "category": "财经",
+      "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+      "source": "The Guardian Technology",
+      "category": "科技",
       "categories": "财经 · 科技 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-31T14:00+08:00",
-      "published": "2026-12-31 14:00",
-      "collectedAt": "2026-12-31T23:35:30+08:00",
-      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful…",
-      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+      "publishedAt": "2026-12-31T23:45+08:00",
+      "published": "2026-12-31 23:45",
+      "collectedAt": "2027-01-01T05:42:22+08:00",
+      "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
+      "url": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates"
     },
     {
       "title": "2026’s biggest power play",
@@ -480,9 +480,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-31T20:00+08:00",
       "published": "2026-12-31 20:00",
-      "collectedAt": "2026-12-31T23:35:33+08:00",
+      "collectedAt": "2027-01-01T05:42:25+08:00",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-01T01:45+08:00",
+      "published": "2027-01-01 01:45",
+      "collectedAt": "2027-01-01T05:42:20+08:00",
+      "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    },
+    {
+      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-01T00:26+08:00",
+      "published": "2027-01-01 00:26",
+      "collectedAt": "2027-01-01T05:42:26+08:00",
+      "summary": "Russian President Vladimir Putin admitted for the first time this week that a Russian missile entered NATO territory by crossing into Finland’s airspace. While he told Finnish President Alexander Stubb that the wayward missile had been caused by a “technical malfunction”, his later remarks to Russian journalists that such a missile could easily carry a nuclear warhead suggest Putin is playing a complicated game.",
+      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
     },
     {
       "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
@@ -493,22 +519,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-31T13:00+08:00",
       "published": "2026-12-31 13:00",
-      "collectedAt": "2026-12-31T23:35:49+08:00",
+      "collectedAt": "2027-01-01T05:42:40+08:00",
       "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents'…",
       "url": "https://arxiv.org/abs/2612.47202"
-    },
-    {
-      "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "source": "CNBC World News",
-      "category": "政策",
-      "categories": "财经 · 政策 · 能源",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-31T22:42+08:00",
-      "published": "2026-12-31 22:42",
-      "collectedAt": "2026-12-31T23:35:30+08:00",
-      "summary": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
     },
     {
       "title": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
@@ -519,48 +532,48 @@
       "eventTime": null,
       "publishedAt": "2026-12-31T17:38+08:00",
       "published": "2026-12-31 17:38",
-      "collectedAt": "2026-12-31T23:35:37+08:00",
+      "collectedAt": "2027-01-01T05:42:27+08:00",
       "summary": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones.",
       "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
     },
     {
-      "title": "Cuba strikes: Trump's military action faces backlash at home",
-      "source": "France 24",
-      "category": "政策",
-      "categories": "政策 · AI",
+      "title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-31T22:51+08:00",
-      "published": "2026-12-31 22:51",
-      "collectedAt": "2026-12-31T23:35:36+08:00",
-      "summary": "Donald Trump has formally notified Congress of the strikes on Cuba, describing them as limited, measured and planned. But Monday's attacks remain highly controversial and unpopular, both in Cuba and in the United States. Holding signs reading “Hands off Cuba” and “No war on Cuba”, protesters took to the streets across the US to voice their anger and concern over Trump's strikes on the island.",
-      "url": "https://www.france24.com/en/video/20261231-cuba-strikes-trump-s-military-action-faces-backlash-at-home"
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2027-01-01T05:42:22+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
     },
     {
-      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "source": "DW News",
-      "category": "政策",
-      "categories": "科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-31T09:31+08:00",
-      "published": "2026-12-31 09:31",
-      "collectedAt": "2026-12-31T23:35:36+08:00",
-      "summary": "AI was enabling cyberattacks on an \"industrial scale,\" according to French Prime Minister Sebastien Lecornu. The latest targets were the websites of the French National Assembly and a page on parliamentary elections.",
-      "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "title": "Copper surges after Trump imposes new tariff",
       "source": "Financial Times",
       "category": "财经",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "categories": "财经 · 科技 · 政策",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-31T06:27+08:00",
-      "published": "2026-12-31 06:27",
-      "collectedAt": "2026-12-31T23:35:29+08:00",
-      "summary": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
-      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1"
+      "publishedAt": "2027-01-01T04:31+08:00",
+      "published": "2027-01-01 04:31",
+      "collectedAt": "2027-01-01T05:42:20+08:00",
+      "summary": "15% levy on refined metal imports due to take effect from January 1",
+      "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+    },
+    {
+      "title": "What’s next for the global economy in 2027?",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-01T01:00+08:00",
+      "published": "2027-01-01 01:00",
+      "collectedAt": "2027-01-01T05:42:26+08:00",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -571,48 +584,35 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-31T23:36:35+08:00",
+      "collectedAt": "2027-01-01T05:44:15+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "What’s next for the global economy in 2027?",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 科技 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-31T17:56+08:00",
-      "published": "2026-12-31 17:56",
-      "collectedAt": "2026-12-31T23:35:34+08:00",
-      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
-    },
-    {
-      "title": "AI's massive funding needs test Japan's penchant for bank deposits",
-      "source": "Nikkei Asia",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "source": "BBC Business",
       "category": "财经",
-      "categories": "财经 · 政策 · AI",
+      "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": null,
-      "published": "未知",
-      "collectedAt": "2026-12-31T23:35:30+08:00",
-      "summary": "",
-      "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits"
+      "publishedAt": "2026-12-31T08:07+08:00",
+      "published": "2026-12-31 08:07",
+      "collectedAt": "2027-01-01T05:42:23+08:00",
+      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "source": "TechCrunch",
       "category": "科技",
       "categories": "科技 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T00:05+08:00",
-      "published": "2026-12-30 00:05",
-      "collectedAt": "2026-12-31T23:35:32+08:00",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      "publishedAt": "2027-01-01T02:30+08:00",
+      "published": "2027-01-01 02:30",
+      "collectedAt": "2027-01-01T05:42:24+08:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
     }
   ]
 }
