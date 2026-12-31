@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T02:59:13+08:00",
-  "websiteUpdatedAt": "2026-12-31T03:00:33+08:00",
+  "generatedAt": "2026-12-31T08:24:09+08:00",
+  "websiteUpdatedAt": "2026-12-31T08:25:18+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2026-12-31",
   "report": {
@@ -295,19 +295,19 @@
         "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Gigs, AI and the hellish job hunt in today’s San Francisco",
-        "title_en": "6. Gigs, AI and the hellish job hunt in today’s San Francisco",
-        "tag_cn": "财经 · 科技",
-        "tag_en": "Markets · Technology",
+        "title_cn": "6. 原文标题（未翻译）：Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "title_en": "6. Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
         "points": [
           {
-            "value": "卫报科技频道",
-            "value_en": "The Guardian Technology",
+            "value": "卫报商业频道",
+            "value_en": "The Guardian Business",
             "cn": "信息层级：媒体报道",
             "en": "information layer"
           },
           {
-            "value": "2026-12-30 20:00",
+            "value": "2026-12-31 05:20",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -332,24 +332,77 @@
           }
         ],
         "paragraphs_cn": [
-          "原文标题：Gigs, AI and the hellish job hunt in today’s San Francisco",
-          "来源摘要：The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in…"
+          "原文标题：Fed officials see further rate hikes amid US inflation concern, minutes show",
+          "来源摘要：‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its la…"
         ],
         "paragraphs_en": [
-          "Original headline: Gigs, AI and the hellish job hunt in today’s San Francisco. Publisher timestamp (Asia/Shanghai): 2026-12-30 20:00. Summary: The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in…",
+          "Original headline: Fed officials see further rate hikes amid US inflation concern, minutes show. Publisher timestamp (Asia/Shanghai): 2026-12-31 05:20. Summary: ‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its la…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
         "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
         "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
         "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "卫报科技频道",
-        "source_en": "The Guardian Technology",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+        "source": "卫报商业频道",
+        "source_en": "The Guardian Business",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
       },
       {
-        "title_cn": "7. 原文标题（未翻译）：Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "title_en": "7. Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "title_cn": "7. 原文标题（未翻译）：Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "title_en": "7. Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2026-12-31 04:40",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "来源摘要：The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found."
+        ],
+        "paragraphs_en": [
+          "Original headline: Israeli strike in Tripoli marks first attack in northern Lebanon since June. Publisher timestamp (Asia/Shanghai): 2026-12-31 04:40. Summary: The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+        "title_en": "8. Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
         "tag_cn": "财经 · 科技",
         "tag_en": "Markets · Technology",
         "points": [
@@ -399,59 +452,6 @@
         "source": "CNBC 头条新闻",
         "source_en": "CNBC Top News",
         "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "title_en": "8. Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "tag_cn": "科技 · 政策",
-        "tag_en": "Technology · Policy",
-        "points": [
-          {
-            "value": "BBC 世界新闻",
-            "value_en": "BBC World",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2026-12-31 00:12",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "科技",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Cuba 'will not kneel before the empire', President Díaz-Canel says",
-          "来源摘要：The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana."
-        ],
-        "paragraphs_en": [
-          "Original headline: Cuba 'will not kneel before the empire', President Díaz-Canel says. Publisher timestamp (Asia/Shanghai): 2026-12-31 00:12. Summary: The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "BBC 世界新闻",
-        "source_en": "BBC World",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T07:24+08:00",
       "published": "2026-12-30 07:24",
-      "collectedAt": "2026-12-31T02:59:20+08:00",
+      "collectedAt": "2026-12-31T08:24:15+08:00",
       "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
       "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
     },
@@ -480,7 +480,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-31T00:12+08:00",
       "published": "2026-12-31 00:12",
-      "collectedAt": "2026-12-31T02:59:22+08:00",
+      "collectedAt": "2026-12-31T08:24:17+08:00",
       "summary": "Artificial intelligence is enabling hackers to carry out cyberattacks \"on an industrial scale\", French Prime Minister Sébastien Lecornu warned on Wednesday, hours after the website of France's National Assembly became the latest casualty of a wave of hacks targeting French companies and institutions.",
       "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T13:00+08:00",
       "published": "2026-12-30 13:00",
-      "collectedAt": "2026-12-31T02:59:36+08:00",
+      "collectedAt": "2026-12-31T08:24:31+08:00",
       "summary": "arXiv:2612.45579v1 Announce Type: new Abstract: We report the complete training of Rootstock-1B, a 1.084B-parameter English and Python language model, on a single RTX 3090 over about six months. A 681M-parameter model was pretrained on 39.8B tokens, grown in depth to 1.084B parameters and trained on 6.8B more, then given supervised fine-tuning and reinforcement learning with verifiable rewards. The whole project, including evaluations, discarded runs and data generation, used 2,689 GPU-hours and about 1,548 kWh. A…",
       "url": "https://arxiv.org/abs/2612.45579"
     },
@@ -506,7 +506,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T18:06+08:00",
       "published": "2026-12-30 18:06",
-      "collectedAt": "2026-12-31T02:59:21+08:00",
+      "collectedAt": "2026-12-31T08:24:17+08:00",
       "summary": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
       "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf"
     },
@@ -519,22 +519,35 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T23:27+08:00",
       "published": "2026-12-30 23:27",
-      "collectedAt": "2026-12-31T02:59:14+08:00",
+      "collectedAt": "2026-12-31T08:24:10+08:00",
       "summary": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
       "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1"
     },
     {
-      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-      "source": "The Guardian Technology",
-      "category": "科技",
-      "categories": "财经 · 科技 · 政策 · AI",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "source": "The Guardian Business",
+      "category": "财经",
+      "categories": "财经 · 政策",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T20:00+08:00",
-      "published": "2026-12-30 20:00",
-      "collectedAt": "2026-12-31T02:59:17+08:00",
-      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to have a robot do my makeup for $50, but was canceled on when a software update caused it to glitch. I passed on another listing to walk a robot dog because I didn’t feel like commuting. This is what the job hunt in San Francisco looks like in…",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco"
+      "publishedAt": "2026-12-31T05:20+08:00",
+      "published": "2026-12-31 05:20",
+      "collectedAt": "2026-12-31T08:24:12+08:00",
+      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its la…",
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2026-12-31T04:40+08:00",
+      "published": "2026-12-31 04:40",
+      "collectedAt": "2026-12-31T08:24:16+08:00",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
     },
     {
       "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
@@ -545,7 +558,7 @@
       "eventTime": null,
       "publishedAt": "2026-12-30T21:33+08:00",
       "published": "2026-12-30 21:33",
-      "collectedAt": "2026-12-31T02:59:15+08:00",
+      "collectedAt": "2026-12-31T08:24:11+08:00",
       "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
     },
@@ -558,35 +571,9 @@
       "eventTime": null,
       "publishedAt": "2026-12-31T00:12+08:00",
       "published": "2026-12-31 00:12",
-      "collectedAt": "2026-12-31T02:59:19+08:00",
+      "collectedAt": "2026-12-31T08:24:14+08:00",
       "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
       "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-      "source": "Al Jazeera",
-      "category": "政策",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-30T22:26+08:00",
-      "published": "2026-12-30 22:26",
-      "collectedAt": "2026-12-31T02:59:21+08:00",
-      "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "category": "科技",
-      "categories": "科技 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2026-12-30T00:05+08:00",
-      "published": "2026-12-30 00:05",
-      "collectedAt": "2026-12-31T02:59:19+08:00",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -597,22 +584,35 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2026-12-31T03:00:33+08:00",
+      "collectedAt": "2026-12-31T08:25:18+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "source": "Ars Technica",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
       "category": "科技",
-      "categories": "科技 · 政策 · AI",
+      "categories": "科技 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2026-12-30T21:00+08:00",
-      "published": "2026-12-30 21:00",
-      "collectedAt": "2026-12-31T02:59:20+08:00",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+      "publishedAt": "2026-12-30T00:05+08:00",
+      "published": "2026-12-30 00:05",
+      "collectedAt": "2026-12-31T08:24:15+08:00",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+    },
+    {
+      "title": "AI's massive funding needs test Japan's penchant for bank deposits",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2026-12-31T08:24:12+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits"
     }
   ]
 }
