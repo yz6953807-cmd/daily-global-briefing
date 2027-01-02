@@ -1,0 +1,618 @@
+{
+  "generatedAt": "2027-01-03T02:50:15+08:00",
+  "websiteUpdatedAt": "2027-01-03T02:52:54+08:00",
+  "timezone": "Asia/Shanghai",
+  "date": "2027-01-03",
+  "report": {
+    "summary_cn": "展示公开来源原始标题与摘要，时间统一为北京时间；未提供发布时间的条目标记为未知。AI 分析未启用时不改写或推断新闻内容。",
+    "summary_en": "Public source headlines and summaries are shown as provided. Missing publication times are marked unknown.",
+    "metrics": [
+      {
+        "value": "8",
+        "cn": "今日入选重点条目",
+        "en": "selected items"
+      },
+      {
+        "value": "8",
+        "cn": "覆盖公开来源数量",
+        "en": "public sources covered"
+      },
+      {
+        "value": "Asia/Shanghai",
+        "cn": "统一显示时区",
+        "en": "display timezone"
+      },
+      {
+        "value": "原始链接",
+        "cn": "逐条可追溯",
+        "en": "source traceability"
+      }
+    ],
+    "articles": [
+      {
+        "title_cn": "1. 原文标题（未翻译）：Iran war escalation threatens oil price surge and inflation shock",
+        "title_en": "1. Iran war escalation threatens oil price surge and inflation shock",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "欧洲新闻台",
+            "value_en": "Euronews",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-03 02:16",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Iran war escalation threatens oil price surge and inflation shock",
+          "来源摘要：Analysts warn that disruption to oil and gas exports could push up fuel costs, drive inflation higher and force central banks to delay interest rate cuts."
+        ],
+        "paragraphs_en": [
+          "Original headline: Iran war escalation threatens oil price surge and inflation shock. Publisher timestamp (Asia/Shanghai): 2027-01-03 02:16. Summary: Analysts warn that disruption to oil and gas exports could push up fuel costs, drive inflation higher and force central banks to delay interest rate cuts.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "欧洲新闻台",
+        "source_en": "Euronews",
+        "url": "https://www.euronews.com/2027/01/02/iran-war-escalation-threatens-oil-price-surge-and-inflation-shock"
+      },
+      {
+        "title_cn": "2. 原文标题（未翻译）：Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+        "title_en": "2. Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+        "tag_cn": "财经 · 能源",
+        "tag_en": "Markets · Energy",
+        "points": [
+          {
+            "value": "卫报环境频道",
+            "value_en": "The Guardian Environment",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 16:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+          "来源摘要：UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says. Publisher timestamp (Asia/Shanghai): 2027-01-02 16:00. Summary: UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "卫报环境频道",
+        "source_en": "The Guardian Environment",
+        "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says"
+      },
+      {
+        "title_cn": "3. 原文标题（未翻译）：Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+        "title_en": "3. Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "arXiv 机器学习论文库",
+            "value_en": "arXiv Machine Learning",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 13:00",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+          "来源摘要：arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…"
+        ],
+        "paragraphs_en": [
+          "Original headline: Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility. Publisher timestamp (Asia/Shanghai): 2027-01-02 13:00. Summary: arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "arXiv 机器学习论文库",
+        "source_en": "arXiv Machine Learning",
+        "url": "https://arxiv.org/abs/2612.49577"
+      },
+      {
+        "title_cn": "4. 原文标题（未翻译）：Iran war will continue until U.S. has ‘total victory,’ Trump says",
+        "title_en": "4. Iran war will continue until U.S. has ‘total victory,’ Trump says",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-03 00:47",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Iran war will continue until U.S. has ‘total victory,’ Trump says",
+          "来源摘要：\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago."
+        ],
+        "paragraphs_en": [
+          "Original headline: Iran war will continue until U.S. has ‘total victory,’ Trump says. Publisher timestamp (Asia/Shanghai): 2027-01-03 00:47. Summary: \"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html"
+      },
+      {
+        "title_cn": "5. 原文标题（未翻译）：Iran: Trump vows to continue Iran war despite Democrats’ gains",
+        "title_en": "5. Iran: Trump vows to continue Iran war despite Democrats’ gains",
+        "tag_cn": "政策 · AI",
+        "tag_en": "Policy · AI",
+        "points": [
+          {
+            "value": "法国 24",
+            "value_en": "France 24",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-03 00:31",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "政策",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Iran: Trump vows to continue Iran war despite Democrats’ gains",
+          "来源摘要：During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks."
+        ],
+        "paragraphs_en": [
+          "Original headline: Iran: Trump vows to continue Iran war despite Democrats’ gains. Publisher timestamp (Asia/Shanghai): 2027-01-03 00:31. Summary: During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "法国 24",
+        "source_en": "France 24",
+        "url": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Trump says military strikes on Iran will continue until ‘total victory’",
+        "title_en": "6. Trump says military strikes on Iran will continue until ‘total victory’",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "半岛电视台",
+            "value_en": "Al Jazeera",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 22:43",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump says military strikes on Iran will continue until ‘total victory’",
+          "来源摘要：Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump says military strikes on Iran will continue until ‘total victory’. Publisher timestamp (Asia/Shanghai): 2027-01-02 22:43. Summary: Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "半岛电视台",
+        "source_en": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss"
+      },
+      {
+        "title_cn": "7. 原文标题（未翻译）：David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "title_en": "7. David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "BBC 世界新闻",
+            "value_en": "BBC World",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 14:01",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+          "来源摘要：The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+        ],
+        "paragraphs_en": [
+          "Original headline: David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'. Publisher timestamp (Asia/Shanghai): 2027-01-02 14:01. Summary: The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "BBC 世界新闻",
+        "source_en": "BBC World",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "title_en": "8. Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "tag_cn": "财经 · 政策",
+        "tag_en": "Markets · Policy",
+        "points": [
+          {
+            "value": "日经亚洲",
+            "value_en": "Nikkei Asia",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "未知",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Takaichi's reelection bid tested by inflation, local elections, scandals",
+          "来源摘要：来源未提供摘要；请打开原文核对。"
+        ],
+        "paragraphs_en": [
+          "Original headline: Takaichi's reelection bid tested by inflation, local elections, scandals. Publisher timestamp (Asia/Shanghai): 未知. Summary: 来源未提供摘要；请打开原文核对。",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "日经亚洲",
+        "source_en": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+      }
+    ],
+    "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
+    "footnote_en": "Event time, original publication time, collection time, and page generation time are separate. Missing source times remain unknown."
+  },
+  "sourceItems": [
+    {
+      "title": "Iran war escalation threatens oil price surge and inflation shock",
+      "source": "Euronews",
+      "category": "政策",
+      "categories": "财经 · 政策 · 能源",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-03T02:16+08:00",
+      "published": "2027-01-03 02:16",
+      "collectedAt": "2027-01-03T02:50:25+08:00",
+      "summary": "Analysts warn that disruption to oil and gas exports could push up fuel costs, drive inflation higher and force central banks to delay interest rate cuts.",
+      "url": "https://www.euronews.com/2027/01/02/iran-war-escalation-threatens-oil-price-surge-and-inflation-shock"
+    },
+    {
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "source": "The Guardian Environment",
+      "category": "能源",
+      "categories": "财经 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T16:00+08:00",
+      "published": "2027-01-02 16:00",
+      "collectedAt": "2027-01-03T02:50:20+08:00",
+      "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken…",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says"
+    },
+    {
+      "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+      "source": "arXiv Machine Learning",
+      "category": "AI",
+      "categories": "财经 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T13:00+08:00",
+      "published": "2027-01-02 13:00",
+      "collectedAt": "2027-01-03T02:50:40+08:00",
+      "summary": "arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…",
+      "url": "https://arxiv.org/abs/2612.49577"
+    },
+    {
+      "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-03T00:47+08:00",
+      "published": "2027-01-03 00:47",
+      "collectedAt": "2027-01-03T02:50:18+08:00",
+      "summary": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+      "url": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html"
+    },
+    {
+      "title": "Iran: Trump vows to continue Iran war despite Democrats’ gains",
+      "source": "France 24",
+      "category": "政策",
+      "categories": "政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-03T00:31+08:00",
+      "published": "2027-01-03 00:31",
+      "collectedAt": "2027-01-03T02:50:25+08:00",
+      "summary": "During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks.",
+      "url": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains"
+    },
+    {
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "source": "Al Jazeera",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T22:43+08:00",
+      "published": "2027-01-02 22:43",
+      "collectedAt": "2027-01-03T02:50:24+08:00",
+      "summary": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss"
+    },
+    {
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "source": "BBC World",
+      "category": "政策",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T14:01+08:00",
+      "published": "2027-01-02 14:01",
+      "collectedAt": "2027-01-03T02:50:22+08:00",
+      "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+      "source": "Nikkei Asia",
+      "category": "财经",
+      "categories": "财经 · 政策 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2027-01-03T02:50:19+08:00",
+      "summary": "",
+      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+    },
+    {
+      "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 政策 · 能源",
+      "layer": "market_view",
+      "eventTime": null,
+      "publishedAt": "2027-01-03T01:20+08:00",
+      "published": "2027-01-03 01:20",
+      "collectedAt": "2027-01-03T02:50:16+08:00",
+      "summary": "Renewed US-Israeli strikes and Iranian retaliation threaten to disrupt oil and gas exports from the region",
+      "url": "https://www.ft.com/content/32152138-c1ff-4e6a-ab8b-721b7742223d?syn-25a6b1a6=1"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "source": "The Verge",
+      "category": "科技",
+      "categories": "科技 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T05:08+08:00",
+      "published": "2027-01-02 05:08",
+      "collectedAt": "2027-01-03T02:50:23+08:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
+    {
+      "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
+      "source": "HKMA Press Releases",
+      "category": "财经",
+      "categories": "财经 · 政策",
+      "layer": "official_raw",
+      "eventTime": null,
+      "publishedAt": null,
+      "published": "未知",
+      "collectedAt": "2027-01-03T02:52:54+08:00",
+      "summary": "",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
+    },
+    {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "source": "TechCrunch",
+      "category": "科技",
+      "categories": "财经 · 科技",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T01:00+08:00",
+      "published": "2027-01-02 01:00",
+      "collectedAt": "2027-01-03T02:50:22+08:00",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/"
+    }
+  ]
+}
