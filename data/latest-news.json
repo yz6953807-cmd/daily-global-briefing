@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T07:56:38+08:00",
-  "websiteUpdatedAt": "2027-01-02T07:57:38+08:00",
+  "generatedAt": "2027-01-02T13:01:38+08:00",
+  "websiteUpdatedAt": "2027-01-02T13:02:55+08:00",
   "timezone": "Asia/Shanghai",
   "date": "2027-01-02",
   "report": {
@@ -95,7 +95,7 @@
             "en": "information layer"
           },
           {
-            "value": "2027-01-01 13:00",
+            "value": "2027-01-02 13:00",
             "cn": "原始发布时间（北京时间）",
             "en": "original publication time (Beijing)"
           },
@@ -124,7 +124,7 @@
           "来源摘要：arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…"
         ],
         "paragraphs_en": [
-          "Original headline: Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility. Publisher timestamp (Asia/Shanghai): 2027-01-01 13:00. Summary: arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…",
+          "Original headline: Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility. Publisher timestamp (Asia/Shanghai): 2027-01-02 13:00. Summary: arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…",
           "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
         ],
         "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
@@ -242,8 +242,61 @@
         "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
       },
       {
-        "title_cn": "5. 原文标题（未翻译）：Plaud says a hacker may have accessed your private recordings and conversations",
-        "title_en": "5. Plaud says a hacker may have accessed your private recordings and conversations",
+        "title_cn": "5. 原文标题（未翻译）：Trump says the U.S. has launched airstrikes against Iran",
+        "title_en": "5. Trump says the U.S. has launched airstrikes against Iran",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "CNBC 头条新闻",
+            "value_en": "CNBC Top News",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 09:47",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：Trump says the U.S. has launched airstrikes against Iran",
+          "来源摘要：President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets."
+        ],
+        "paragraphs_en": [
+          "Original headline: Trump says the U.S. has launched airstrikes against Iran. Publisher timestamp (Asia/Shanghai): 2027-01-02 09:47. Summary: President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "CNBC 头条新闻",
+        "source_en": "CNBC Top News",
+        "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+      },
+      {
+        "title_cn": "6. 原文标题（未翻译）：Plaud says a hacker may have accessed your private recordings and conversations",
+        "title_en": "6. Plaud says a hacker may have accessed your private recordings and conversations",
         "tag_cn": "科技 · AI",
         "tag_en": "Technology · AI",
         "points": [
@@ -295,114 +348,8 @@
         "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
       },
       {
-        "title_cn": "6. 原文标题（未翻译）：Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-        "title_en": "6. Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "金融时报",
-            "value_en": "Financial Times",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2027-01-01 13:00",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-          "来源摘要：Military action against Havana revives hopes that the island’s communist government can be overthrown"
-        ],
-        "paragraphs_en": [
-          "Original headline: Miami’s Cuban exiles fear another disappointment after Trump air strikes. Publisher timestamp (Asia/Shanghai): 2027-01-01 13:00. Summary: Military action against Havana revives hopes that the island’s communist government can be overthrown",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "金融时报",
-        "source_en": "Financial Times",
-        "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
-      },
-      {
-        "title_cn": "7. 原文标题（未翻译）：Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "title_en": "7. Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-        "tag_cn": "财经 · 政策",
-        "tag_en": "Markets · Policy",
-        "points": [
-          {
-            "value": "CNBC 头条新闻",
-            "value_en": "CNBC Top News",
-            "cn": "信息层级：媒体报道",
-            "en": "information layer"
-          },
-          {
-            "value": "2027-01-01 01:45",
-            "cn": "原始发布时间（北京时间）",
-            "en": "original publication time (Beijing)"
-          },
-          {
-            "value": "财经",
-            "cn": "主要主题",
-            "en": "primary theme"
-          }
-        ],
-        "readouts": [
-          {
-            "label_cn": "原始信息",
-            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
-            "label_en": "Signal",
-            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
-          },
-          {
-            "label_cn": "阅读方式",
-            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
-            "label_en": "How to read it",
-            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
-          }
-        ],
-        "paragraphs_cn": [
-          "原文标题：Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-          "来源摘要：The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement."
-        ],
-        "paragraphs_en": [
-          "Original headline: Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says. Publisher timestamp (Asia/Shanghai): 2027-01-01 01:45. Summary: The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
-        ],
-        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
-        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
-        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
-        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
-        "source": "CNBC 头条新闻",
-        "source_en": "CNBC Top News",
-        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
-      },
-      {
-        "title_cn": "8. 原文标题（未翻译）：Takaichi's reelection bid tested by inflation, local elections, scandals",
-        "title_en": "8. Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "title_cn": "7. 原文标题（未翻译）：Takaichi's reelection bid tested by inflation, local elections, scandals",
+        "title_en": "7. Takaichi's reelection bid tested by inflation, local elections, scandals",
         "tag_cn": "财经 · 政策",
         "tag_en": "Markets · Policy",
         "points": [
@@ -452,6 +399,59 @@
         "source": "日经亚洲",
         "source_en": "Nikkei Asia",
         "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+      },
+      {
+        "title_cn": "8. 原文标题（未翻译）：US and Israel launch new strikes on Iran as Middle East war reignites",
+        "title_en": "8. US and Israel launch new strikes on Iran as Middle East war reignites",
+        "tag_cn": "财经 · 科技",
+        "tag_en": "Markets · Technology",
+        "points": [
+          {
+            "value": "金融时报",
+            "value_en": "Financial Times",
+            "cn": "信息层级：媒体报道",
+            "en": "information layer"
+          },
+          {
+            "value": "2027-01-02 07:14",
+            "cn": "原始发布时间（北京时间）",
+            "en": "original publication time (Beijing)"
+          },
+          {
+            "value": "财经",
+            "cn": "主要主题",
+            "en": "primary theme"
+          }
+        ],
+        "readouts": [
+          {
+            "label_cn": "原始信息",
+            "text_cn": "模型分析未启用。以下保留来源原文标题及可获取摘要，不对新闻事件作未经核实的中文改写。",
+            "label_en": "Signal",
+            "text_en": "This item is included because it connects to market pricing, policy change, technology infrastructure, or global risk transmission."
+          },
+          {
+            "label_cn": "阅读方式",
+            "text_cn": "市场影响与后续观察需结合原文及市场数据判断；本条目未生成 AI 分析。",
+            "label_en": "How to read it",
+            "text_en": "Read the source, timestamp, and transmission path before judging whether it changes asset prices, corporate decisions, or policy expectations."
+          }
+        ],
+        "paragraphs_cn": [
+          "原文标题：US and Israel launch new strikes on Iran as Middle East war reignites",
+          "来源摘要：Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil"
+        ],
+        "paragraphs_en": [
+          "Original headline: US and Israel launch new strikes on Iran as Middle East war reignites. Publisher timestamp (Asia/Shanghai): 2027-01-02 07:14. Summary: Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+          "AI analysis is disabled; no event-specific market impact or follow-up claim has been generated. Open the original source for details."
+        ],
+        "why_cn": "为什么重要：AI 分析未启用，当前只展示可验证的来源信息；请以原文为准。",
+        "why_en": "Why it matters: AI analysis is disabled; only verifiable source information is shown.",
+        "watch_cn": "继续观察：查看原文后续更新、相关官方公告及市场价格数据。",
+        "watch_en": "Watch: updates to the original source, related official notices, and market data.",
+        "source": "金融时报",
+        "source_en": "Financial Times",
+        "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
       }
     ],
     "footnote_cn": "时间字段分别记录事件时间、原始发布时间、采集时间和页面生成时间。未从来源获得时间时显示未知，不以采集时间代替。请查看原始链接。",
@@ -467,7 +467,7 @@
       "eventTime": null,
       "publishedAt": "2027-01-01T13:00+08:00",
       "published": "2027-01-01 13:00",
-      "collectedAt": "2027-01-02T07:56:40+08:00",
+      "collectedAt": "2027-01-02T13:01:42+08:00",
       "summary": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry…",
       "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy"
     },
@@ -478,9 +478,9 @@
       "categories": "财经 · 政策 · 能源 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2027-01-01T13:00+08:00",
-      "published": "2027-01-01 13:00",
-      "collectedAt": "2027-01-02T07:56:56+08:00",
+      "publishedAt": "2027-01-02T13:00+08:00",
+      "published": "2027-01-02 13:00",
+      "collectedAt": "2027-01-02T13:02:01+08:00",
       "summary": "arXiv:2612.49577v1 Announce Type: new Abstract: Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time. For this work, we define a target policy categorizing input queries by their risk levels and their corresponding ideal responses: direct answers for benign requests,…",
       "url": "https://arxiv.org/abs/2612.49577"
     },
@@ -493,7 +493,7 @@
       "eventTime": null,
       "publishedAt": "2027-01-01T12:10+08:00",
       "published": "2027-01-01 12:10",
-      "collectedAt": "2027-01-02T07:56:41+08:00",
+      "collectedAt": "2027-01-02T13:01:43+08:00",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
@@ -506,9 +506,22 @@
       "eventTime": null,
       "publishedAt": "2027-01-01T22:33+08:00",
       "published": "2027-01-01 22:33",
-      "collectedAt": "2027-01-02T07:56:44+08:00",
+      "collectedAt": "2027-01-02T13:01:47+08:00",
       "summary": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
       "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "source": "CNBC Top News",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · 能源 · AI",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T09:47+08:00",
+      "published": "2027-01-02 09:47",
+      "collectedAt": "2027-01-02T13:01:41+08:00",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
     },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -519,35 +532,9 @@
       "eventTime": null,
       "publishedAt": "2027-01-02T05:08+08:00",
       "published": "2027-01-02 05:08",
-      "collectedAt": "2027-01-02T07:56:42+08:00",
+      "collectedAt": "2027-01-02T13:01:45+08:00",
       "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
-    },
-    {
-      "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-      "source": "Financial Times",
-      "category": "财经",
-      "categories": "财经 · 政策 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2027-01-01T13:00+08:00",
-      "published": "2027-01-01 13:00",
-      "collectedAt": "2027-01-02T07:56:38+08:00",
-      "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
-      "url": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1"
-    },
-    {
-      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-      "source": "CNBC Top News",
-      "category": "财经",
-      "categories": "财经 · 政策 · 能源 · AI",
-      "layer": "media_report",
-      "eventTime": null,
-      "publishedAt": "2027-01-01T01:45+08:00",
-      "published": "2027-01-01 01:45",
-      "collectedAt": "2027-01-02T07:56:39+08:00",
-      "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
     },
     {
       "title": "Takaichi's reelection bid tested by inflation, local elections, scandals",
@@ -558,9 +545,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2027-01-02T07:56:40+08:00",
+      "collectedAt": "2027-01-02T13:01:42+08:00",
       "summary": "",
       "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals"
+    },
+    {
+      "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+      "source": "Financial Times",
+      "category": "财经",
+      "categories": "财经 · 科技 · 政策 · 能源",
+      "layer": "media_report",
+      "eventTime": null,
+      "publishedAt": "2027-01-02T07:14+08:00",
+      "published": "2027-01-02 07:14",
+      "collectedAt": "2027-01-02T13:01:40+08:00",
+      "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+      "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b"
     },
     {
       "title": "HKMA advances Project Ensemble pilot phase to 24/7 settlement in tokenised Central Bank Money",
@@ -571,22 +571,22 @@
       "eventTime": null,
       "publishedAt": null,
       "published": "未知",
-      "collectedAt": "2027-01-02T07:57:38+08:00",
+      "collectedAt": "2027-01-02T13:02:55+08:00",
       "summary": "",
       "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-5/"
     },
     {
-      "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
-      "source": "Euronews",
+      "title": "Cuba marks revolution anniversary amid questions over US strikes",
+      "source": "DW News",
       "category": "政策",
-      "categories": "科技 · 政策 · AI",
+      "categories": "政策 · AI",
       "layer": "media_report",
       "eventTime": null,
-      "publishedAt": "2027-01-02T07:43+08:00",
-      "published": "2027-01-02 07:43",
-      "collectedAt": "2027-01-02T07:56:44+08:00",
-      "summary": "Iranian state media and eyewitnesses report massive explosions across the country. Israel sounds sirens across country.",
-      "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+      "publishedAt": "2027-01-02T04:48+08:00",
+      "published": "2027-01-02 04:48",
+      "collectedAt": "2027-01-02T13:01:47+08:00",
+      "summary": "Cuban officials said a US-struck facility made drones for defense. A US intelligence assessment found Cuba received Chinese and Russian support for drone development but no evidence it was preparing to attack the US.",
+      "url": "https://www.dw.com/en/cuba-marks-revolution-anniversary-amid-questions-over-us-strikes/a-80332345?maca=en-rss-en-all-1573-rdf"
     },
     {
       "title": "Physical AI’s big year came with warning signs of a possible slowdown",
@@ -597,7 +597,7 @@
       "eventTime": null,
       "publishedAt": "2027-01-01T20:00+08:00",
       "published": "2027-01-01 20:00",
-      "collectedAt": "2027-01-02T07:56:43+08:00",
+      "collectedAt": "2027-01-02T13:01:45+08:00",
       "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
     },
@@ -610,7 +610,7 @@
       "eventTime": null,
       "publishedAt": "2027-01-02T06:32+08:00",
       "published": "2027-01-02 06:32",
-      "collectedAt": "2027-01-02T07:56:43+08:00",
+      "collectedAt": "2027-01-02T13:01:46+08:00",
       "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
       "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
     }
